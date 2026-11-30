@@ -3027,5 +3027,29 @@
   "offer": "founding $29/mo for life + first week free",
   "status": "sent",
   "id": "01a21e6e-a838-79a4-b3eb-5aeced7b1000"
+ },
+ {
+  "key": "backlink-calyban",
+  "site": "Calyban (calyban.com)",
+  "to": "hello@calyban.com",
+  "email": "hello@calyban.com",
+  "subject": "Your 25 best MCP servers post",
+  "time": "2026-11-30T10:07:31",
+  "date": "2026-11-30",
+  "target_page": "https://calyban.com/blog/best-mcp-servers-2026",
+  "link": "https://pickaplugin.com",
+  "status": "sent",
+  "id": "01a22da3-fbec-7905-b99e-7f89a0990597"
+ },
+ {
+  "key": "submission-reply-hermoso",
+  "to": "andrew@hermoso.ai",
+  "email": "andrew@hermoso.ai",
+  "subject": "Re: Hermoso for PickAPlugin",
+  "time": "2026-11-30T13:32:55",
+  "date": "2026-11-30",
+  "type": "submission-reply",
+  "status": "sent",
+  "id": "01a22e60-0a2c-7ceb-ab80-c95bdf7b8a8c"
  }
 ]

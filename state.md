@@ -1,6 +1,6 @@
 # PickAPlugin state (read first, update last)
 
-Updated: 2026-11-30 12:52 PM PT
+Updated: 2026-11-30 1:33 PM PT
 
 ## Status
 - Site: https://pickaplugin.com on Cloudflare Worker "pickaplugin" (deploy: scripts/deploy_notes.md + scripts/upload_buckets.py via user-Cloudflare execute, truncate:false). www 301s to apex.
@@ -28,27 +28,13 @@ Updated: 2026-11-30 12:52 PM PT
 - ToolSkipper listing is live (https://toolskipper.com/services/pickaplugin, per their Nov 27 email); claiming it from hello@ is still open.
 - Bitpont (partnerships@bitpont.com, Nov 21) asked whether a hosted-only remote MCP with no public repo can get a free listing. Precedent says yes (NodeRings and Agent Flights are listed from website and endpoint). Suggested reply from hello@: 'Yes. Send the endpoint, the docs URL and a one-line description, and we'll list it from your official site and docs.' Not sent; waiting on the hello@ reply policy.
 - Agent Flights (babacar@lowest.flights) is now listed. Add them to the pending 'you're listed' notes.
-- Pending "you're listed" notes (Starpop, IPGeolocation, Kling, StalkChain, Agent Flights, Hermoso) and new free-listing yeses (ClawCall, Lockstep, A Good Sign). Drafts only, waiting on Aaron's OK. Hermoso was listed Nov 30 after Andrew Donatello (andrew@hermoso.ai, cc hello@hermoso.ai) asked; not emailed, because the hello@ reply policy is still waiting on Aaron. Draft:
-
-  To: Andrew Donatello <andrew@hermoso.ai>
-  Cc: hello@hermoso.ai
-  Subject: Re: Hermoso for PickAPlugin
-
-  Hi Andrew,
-
-  Hermoso is listed on PickAPlugin: https://pickaplugin.com/p/hermoso
-
-  I used the ChatGPT app directory install and the Codex plugin line from your docs. If anything on the page should be tweaked, just reply and I'll fix it.
-
-  If you want a free badge for the README or the docs, paste this in:
-
-  [![Hermoso PickAPlugin](https://pickaplugin.com/badge/hermoso.svg)](https://pickaplugin.com/p/hermoso)
-
-  Aaron, PickAPlugin
+- Pending "you're listed" notes (Starpop, IPGeolocation, Kling, StalkChain, Agent Flights) and new free-listing yeses (ClawCall, Lockstep, A Good Sign). Drafts only, waiting on Aaron's OK.
+- Hermoso you're-listed email: SENT Nov 30 ~1:32 PM PT from PickAPlugin <hello@pickaplugin.com> to Andrew Donatello <andrew@hermoso.ai> only (no Cc), subject Re: Hermoso for PickAPlugin, Resend 01a22e60-0a2c-7ceb-ab80-c95bdf7b8a8c. Aaron approved via Ghost ("Yes, Wolf can send Andrew the you're listed email"). Could not set In-Reply-To/References: the bot inbox did not expose Andrew's RFC Message-ID.
 - Nov 22 sprint: 2 MCP guides shipped and live (e20bf69). Other sprint work (listing-quality, leads/outreach drafts) is separate.
 - Older: browser-only MCP directory forms (launch/mcp-server-submissions.md), Bing Webmaster signed out, LaunchList under manual review.
 
 ## Last run results
+- hermoso you're-listed email (Nov 30 ~1:32 PM PT): sent once via Resend from hello@pickaplugin.com to andrew@hermoso.ai (no Cc). Resend 01a22e60-0a2c-7ceb-ab80-c95bdf7b8a8c. Cooldown and do-not-contact were clear before send. Logged in launch/resend-send-log.json (key submission-reply-hermoso), which is also the cooldown log.
 - hermoso listing (Nov 30 ~12:51 PM PT): added free listing from Andrew Donatello's hello@ request (thread 13d85132-a538-4987-a236-447988c8aa2d). Verified from hermoso.ai, docs/quickstart, and github.com/hermoso-ai/hermoso (also listed in the ChatGPT app directory as Hermoso: AI Marketing Agent). Commit 4dcdfa6, source editor-added, fields also in listing_overrides.json so refresh.py keeps them. Live https://pickaplugin.com/p/hermoso 200, home 200 (750+), www 301, IndexNow 200 for 1 URL. Reply not sent; draft in Open items.
 - weekly CEO review (Nov 30 ~8:15 AM PT): Stripe unavailable (all Stripe connectors need re-auth, so revenue/subs not checked; no Stripe receipts or buyer emails at hello@ this week). X @PickAPlugin: 0 mentions since Nov 23, 0 DM conversations active since Nov 23, 0 message requests; one organic mention by @grok (Nov 28) listing PickAPlugin as a free place to submit, no reply needed. GSC via connector: 0 clicks / 0 impressions Nov 23–29 (non-brand and total); indexing unchanged (see seo-log). No title changes. Shipped December roundup a169470, deployed with 47cfc39 (Cloudflare ok:true): /, /blog, /blog/best-codex-plugins-december-2026, /blog/best-codex-plugins-november-2026, /llms.txt, /p/captae, /p/unprompted all 200, www 301, home shows 772. IndexNow 200 for 132 changed URLs + 2 (December page, /blog). Sitemap resubmitted to GSC (204). SEO log b0b4ff0.
 - lead finder (Nov 30 ~8:20 AM PT): 10 leads, 10 free listings added (762 -> 772), commit 47cfc39 (pushed; deployed Nov 30 ~8:07 AM PT with the December roundup). Top 3: Captae 4.7 (Sol@ailora.pro, 1,499 stars in 4 days), PhishStats MCP 4.3 (contact@phishstats.info), Viddo MCP 4.0 (contact@viddo.ai; tied with unprompted, no email, and make-the-film). Pitch drafts in launch/lead-pitches.md (## 2026-11-30), NOT sent (cold pitching paused). Others: unprompted, ratchet, Agent Computer Use, declaude, make-the-film, Herd, idea-lab. Skipped crypto/DEX (nyxsynth, M2MCent, POPA, EdgeRadar, SolNook, Lighter MCP clones, ccxt-plugins, coregold spam repos), X-DM-in-your-voice bot, and likely star-farmed day-one repos (footgun-guard, ai-security-gate, mcp-bench: 40-70 stars, 0 forks, 1-follower owners). X search and GitHub (gh api, unauthenticated search hits rate limit fast) both worked.
@@ -78,6 +64,7 @@ Updated: 2026-11-30 12:52 PM PT
 - cross-posting (Nov 20): Bluesky, dev.to and Hashnode posted.
 
 ## Change log (what changed, how to undo)
+- 2026-11-30 ~1:32 PM PT: sent Hermoso you're-listed reply from hello@pickaplugin.com to andrew@hermoso.ai, Resend 01a22e60-0a2c-7ceb-ab80-c95bdf7b8a8c, logged in launch/resend-send-log.json. Undo of the email is not possible once sent; if he asks to stop, add him to launch/do-not-contact.json. To roll back the log line only, remove the submission-reply-hermoso entry from launch/resend-send-log.json.
 - 2026-11-30 ~12:51 PM PT 4dcdfa6: added /p/hermoso (editor-added, Docs, Content & SEO; homepage hermoso.ai, repo github.com/hermoso-ai/hermoso, plus a listing_overrides.json pin so the daily refresh keeps the hand-written description, install, homepage and docs). Before: 772 plugins (47cfc39). After: 773 live, page 200, IndexNow 1 URL. Undo: remove the hermoso entry from data/plugins.json and data/listing_overrides.json, run python3 scripts/build.py, commit, then deploy per scripts/deploy_notes.md and run python3 scripts/indexnow.py /p/hermoso (git revert 4dcdfa6 works if nothing has landed on top).
 - 2026-11-30 ~8:07 AM PT a169470 (deployed with 47cfc39): new /blog/best-codex-plugins-december-2026 from frozen snapshot data/roundups/2026-12.json (made by scripts/make_roundup.py 2026-12 c34641a 2026-11-30: top 3 per category, star growth vs Nov 1, most-starred additions, who left the top 3). scripts/build_roundup.py renders it; build.py execs it after build_tools.py; blog index, llms.txt and a 'Newer edition' line on the November roundup link to it. Before: December URL 404, live catalog 762 (c590d53). After: 200, catalog 772. Undo: git revert a169470 (the lead-finder commit 47cfc39 is independent), python3 scripts/build.py, deploy per scripts/deploy_notes.md.
 - 2026-11-30 GSC sitemap resubmitted (https://pickaplugin.com/sitemap.xml). Undo: not needed (harmless re-fetch).
