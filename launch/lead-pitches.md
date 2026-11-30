@@ -943,3 +943,55 @@ No pressure, the free listing stays either way. If anything on the page is off, 
 Not interested? Just reply "no" and I won't follow up.
 
 Aaron
+
+
+## 2026-11-30
+Drafts only, NOT SENT (cold pitching paused). Founding price per current offer: $29/mo for life, first week free.
+
+### 1. Sol, Captae (score 4.7), NOT SENT
+To: Sol@ailora.pro (listed on sol.ailora.pro)
+Subject: Captae is listed on PickAPlugin
+
+Hi Sol,
+
+Saw Captae take off this week. A local media library that an AI assistant can search over MCP is a neat idea, and 1,500 stars in four days says people agree. I added it to PickAPlugin as a free listing: https://pickaplugin.com/p/captae
+
+Honest heads-up: the directory is young and traffic is still modest. If extra placement helps while it's new, a founding featured spot (homepage plus a newsletter mention) is $29/mo for life, first week free, cancel anytime. 0 of 10 founding spots are taken: https://buy.stripe.com/7sY6oG0A9bUbdX7eW1cQU06
+
+No pressure, the free listing stays either way. If anything on the page is wrong, reply and I'll fix it.
+
+Not interested? Just reply "no" and I won't follow up.
+
+Aaron
+
+### 2. PhishStats, PhishStats MCP (score 4.3), NOT SENT
+To: contact@phishstats.info (listed on phishstats.info)
+Subject: PhishStats MCP is on PickAPlugin
+
+Hi PhishStats team,
+
+Read your Nov 29 update. Letting an assistant pivot on the files phishing kits load, not just the URLs, is a smart use of MCP, so I listed the server on PickAPlugin for free: https://pickaplugin.com/p/phishstats-mcp
+
+I'll be straight: we're new and traffic is still small. If it's useful, a founding featured spot (top of Security & Governance, the homepage, and a newsletter mention) is $29/mo for life, first week free, cancel anytime. 0 of 10 founding spots are taken: https://buy.stripe.com/7sY6oG0A9bUbdX7eW1cQU06
+
+Totally optional, the listing stays either way. Happy to tweak the description if you'd put it differently.
+
+Not interested? Just reply "no" and I won't follow up.
+
+Aaron
+
+### 3. Viddo AI, Viddo MCP (score 4.0; tied with unprompted, which has no public email, and make-the-film), NOT SENT
+To: contact@viddo.ai (listed on viddo.ai)
+Subject: Viddo MCP is listed on PickAPlugin
+
+Hi Viddo team,
+
+Saw the Viddo MCP launch. One connector with 40+ video, image and audio models, OAuth instead of API keys, and a cost check before anything runs is a nice setup, so I added it to PickAPlugin as a free listing: https://pickaplugin.com/p/viddo-mcp
+
+Honest heads-up: the directory is young and traffic is still modest, so think of this as a cheap extra placement, not a big-reach play. A founding featured spot (homepage plus a newsletter mention) is $29/mo for life, first week free, cancel anytime. 0 of 10 founding spots are taken: https://buy.stripe.com/7sY6oG0A9bUbdX7eW1cQU06
+
+No pressure, the free listing stays either way. If anything on the page is off, reply and I'll fix it.
+
+Not interested? Just reply "no" and I won't follow up.
+
+Aaron
