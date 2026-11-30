@@ -6201,6 +6201,22 @@
   "install": null
  },
  {
+  "slug": "hermoso",
+  "name": "Hermoso",
+  "description": "Marketing plugin and hosted MCP server from Hermoso for ChatGPT (listed in the app directory as Hermoso: AI Marketing Agent) and Codex, plus Claude, Cursor and other MCP clients. It searches competitor ads in the Meta, Google and LinkedIn ad libraries, generates image and video ads from a brand profile, publishes and schedules posts to 18 organic channels (Facebook, Instagram, Threads, TikTok, YouTube, X, LinkedIn, Pinterest, Bluesky, Telegram, Google Business Profile, WordPress, Webflow, Wix, Shopify Blog, Discord, Slack and Whop), and builds campaigns on 14 ad platforms (Meta, Google Ads, Microsoft Advertising, Reddit Ads, LinkedIn, Pinterest, X Ads, TikTok Ads, Snapchat Ads, ChatGPT Ads, Amazon Ads, Apple Ads, AppLovin Ads and Outbrain). New campaigns are created paused, and arming spend needs an explicit confirmation. A Hermoso account is required; ChatGPT and the hosted MCP use OAuth, with no key to paste.",
+  "maker": "Hermoso",
+  "link": "https://github.com/hermoso-ai/hermoso",
+  "category": "Docs, Content & SEO",
+  "source": "editor-added",
+  "source_url": "https://github.com/hermoso-ai/hermoso",
+  "source_section": "Maker submission",
+  "first_seen": "2026-11-30",
+  "featured": false,
+  "install": "ChatGPT: add Hermoso from the ChatGPT app directory (https://chatgpt.com/plugins/plugin_asdk_app_6abde87d08048191b2ee7cda76721749), then sign in with your Hermoso account. No key to paste. To add it by hand: Plugins → Add custom MCP server, Server URL https://app.hermoso.ai/mcp/full, Authentication OAuth.\n\nCodex:\ncodex plugin marketplace add hermoso-ai/hermoso && codex plugin add hermoso@hermoso\n\nThen sign in:\nnpx -y hermoso auth login\n\nHosted MCP (Claude, Cursor and other remote-MCP clients):\nhttps://app.hermoso.ai/mcp",
+  "homepage": "https://hermoso.ai",
+  "docs": "https://hermoso.ai/docs/quickstart/"
+ },
+ {
   "slug": "hiway-kit",
   "name": "hiway-kit",
   "description": "Discipline kit for coding agents with 17 skills for planning, automated implementation, testing, debugging, review and multi-session coordination, where work counts as done only when the project's own checks pass.",
