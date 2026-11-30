@@ -1,0 +1,809 @@
+{
+ "month": "2026-12",
+ "as_of": "2026-11-30",
+ "baseline_rev": "c34641a",
+ "baseline_date": "2026-11-01",
+ "catalog_now": 762,
+ "catalog_baseline": 386,
+ "added_since_baseline": 377,
+ "filter": "install command in README, not archived, commit in the last 60 days; ranked by GitHub stars; 'Other' skipped",
+ "top3": {
+  "Agent Workflows": [
+   {
+    "slug": "claude-code-skills",
+    "name": "Claude Code Skills",
+    "description": "223 production-ready skills, 23 agents, and 298 Python tools across 9 domains — engineering, marketing, product, compliance, and more.",
+    "category": "Agent Workflows",
+    "stars": 30685,
+    "pushed_at": "2026-11-30",
+    "license": "MIT",
+    "install": "/plugin marketplace add alirezarezvani/claude-skills",
+    "link": "https://github.com/alirezarezvani/claude-skills",
+    "was_top3": true,
+    "in_baseline": true
+   },
+   {
+    "slug": "claude-octopus",
+    "name": "Claude Octopus",
+    "description": "Multi-LLM orchestration dispatching to 8 providers (Codex, Gemini, Copilot, Qwen, Perplexity, OpenRouter, Ollama, OpenCode) with Double Diamond workflows, adver",
+    "category": "Agent Workflows",
+    "stars": 4521,
+    "pushed_at": "2026-11-30",
+    "license": "MIT",
+    "install": "claude plugin marketplace add https://github.com/nyldn/plugins.git",
+    "link": "https://github.com/nyldn/claude-octopus",
+    "was_top3": true,
+    "in_baseline": true
+   },
+   {
+    "slug": "notfair-plugin",
+    "name": "NotFair Plugin",
+    "description": "Open-source SEO, GEO, and paid-ads skills for AI agents, with Google/Meta/X/LinkedIn/Reddit/TikTok Ads, Search Console, GA4, WordPress, and GoHighLevel workflow",
+    "category": "Agent Workflows",
+    "stars": 4347,
+    "pushed_at": "2026-11-17",
+    "license": "MIT",
+    "install": "/plugin marketplace add nowork-studio/notfair-plugin",
+    "link": "https://github.com/nowork-studio/notfair-plugin",
+    "was_top3": true,
+    "in_baseline": true
+   }
+  ],
+  "Data & Backend": [
+   {
+    "slug": "ine-mcp",
+    "name": "INE MCP",
+    "description": "MCP server from INE (Instituto Nacional de Estadística, Statistics Spain) for its public JSON API. Ask Claude, Codex, Cursor, VS Code, Gemini CLI or Zed things ",
+    "category": "Data & Backend",
+    "stars": 236,
+    "pushed_at": "2026-11-27",
+    "license": "EUPL-1.2",
+    "install": "git clone https://github.com/es-ine/mcp ine-mcp  (needs uv)\n\nclaude mcp add ine -- uv run --directory /path/to/ine-mcp ine-mcp",
+    "link": "https://github.com/es-ine/mcp",
+    "was_top3": false,
+    "in_baseline": false
+   },
+   {
+    "slug": "sap-data-mcp",
+    "name": "SAP Data MCP",
+    "description": "Read-only local MCP servers that let an AI assistant query SAP S/4HANA through public-cloud APIs or, on private cloud, RFC/BAPI and OData. You run it yourself a",
+    "category": "Data & Backend",
+    "stars": 202,
+    "pushed_at": "2026-11-27",
+    "license": "MIT",
+    "install": "Clone https://github.com/w1ccc/sap-data-mcp, create a virtualenv, and install requirements. Copy .env.example into the service directory you want (public_cloud/api or private_cloud) and add your SAP API settings. Example Claude Code registration (adjust the path):\nclaude mcp add sap_public_api -- python /path/to/sap-data-mcp/public_cloud/api/server.py",
+    "link": "https://github.com/w1ccc/sap-data-mcp",
+    "was_top3": false,
+    "in_baseline": false
+   },
+   {
+    "slug": "dex",
+    "name": "dex",
+    "description": "Agent skills for warehouse exploration, dbt transformation and semantic modeling, and schema-drift maintenance.",
+    "category": "Data & Backend",
+    "stars": 159,
+    "pushed_at": "2026-11-30",
+    "license": "Apache-2.0",
+    "install": "npx skills add exmergo/dex",
+    "link": "https://github.com/exmergo/dex",
+    "was_top3": true,
+    "in_baseline": true
+   }
+  ],
+  "Deploy & DevOps": [
+   {
+    "slug": "bitbucket-cli",
+    "name": "Bitbucket CLI",
+    "description": "Manage Bitbucket repos, PRs, branches, issues, webhooks, and pipelines for Data Center and Cloud.",
+    "category": "Deploy & DevOps",
+    "stars": 268,
+    "pushed_at": "2026-11-29",
+    "license": "MIT",
+    "install": "npx skills add avivsinai/bitbucket-cli -g -y",
+    "link": "https://github.com/avivsinai/bitbucket-cli",
+    "was_top3": true,
+    "in_baseline": true
+   },
+   {
+    "slug": "enterplace",
+    "name": "Enterplace",
+    "description": "Open-source, self-hosted AI gateway. Coding agents, apps and MCP clients call models through Enterplace instead of the provider, so each request gets an identit",
+    "category": "Deploy & DevOps",
+    "stars": 46,
+    "pushed_at": "2026-11-29",
+    "license": null,
+    "install": "curl -fsSL https://enterplace.dev/install.sh | sh\n\nDocs: https://docs.enterplace.dev/getting-started/quickstart/",
+    "link": "https://github.com/eliransu/enterplace",
+    "was_top3": false,
+    "in_baseline": false
+   },
+   {
+    "slug": "termlet",
+    "name": "Termlet",
+    "description": "Free, open-source SSH client (AGPL-3.0) with a Claude Code skill and an MCP server, so an assistant can run commands on machines you have authorized. Passwords ",
+    "category": "Deploy & DevOps",
+    "stars": 37,
+    "pushed_at": "2026-11-30",
+    "license": "AGPL-3.0",
+    "install": "Download from https://termlet.dev, then:\ntermlet skill install\n\nMCP server (started by your AI client):\ntermlet mcp",
+    "link": "https://github.com/termlet/termlet",
+    "was_top3": false,
+    "in_baseline": false
+   }
+  ],
+  "Design & Frontend": [
+   {
+    "slug": "remove-ai-watermarks",
+    "name": "Remove AI Watermarks",
+    "description": "Identify and remove AI watermarks and provenance metadata (Gemini and Veo marks, SynthID, C2PA, EXIF) in images and video you generated yourself, plus provenanc",
+    "category": "Design & Frontend",
+    "stars": 6594,
+    "pushed_at": "2026-11-30",
+    "license": "Apache-2.0",
+    "install": "npx skills add wiltodelta/remove-ai-watermarks    # agent skill for Claude Code, Codex, Cursor, and other agents",
+    "link": "https://github.com/wiltodelta/remove-ai-watermarks",
+    "was_top3": true,
+    "in_baseline": true
+   },
+   {
+    "slug": "inkworks",
+    "name": "Inkworks",
+    "description": "Agent skill that has your coding agent build interactive 3D \"how it works\" pages drawn like an engineering sheet: light grey three.js parts with ink outlines, n",
+    "category": "Design & Frontend",
+    "stars": 679,
+    "pushed_at": "2026-11-25",
+    "license": "MIT",
+    "install": "npx skills add Moh4696/inkworks-skill\n\nCodex plugin: codex plugin marketplace add Moh4696/inkworks-skill",
+    "link": "https://github.com/Moh4696/inkworks-skill",
+    "was_top3": false,
+    "in_baseline": false
+   },
+   {
+    "slug": "ztd-charts",
+    "name": "ztd charts",
+    "description": "Library of 33 animated, accessible React charts in pure SVG, with a CLI and MCP server so AI agents can emit chart JSON specs.",
+    "category": "Design & Frontend",
+    "stars": 408,
+    "pushed_at": "2026-11-19",
+    "license": "MIT",
+    "install": "claude mcp add ztd-charts -- npx -y ztd-charts-mcp",
+    "link": "https://github.com/Junhan2/ztd-charts",
+    "was_top3": false,
+    "in_baseline": false
+   }
+  ],
+  "Docs, Content & SEO": [
+   {
+    "slug": "claude-seo",
+    "name": "claude-seo",
+    "description": "SEO skill pack with 26 sub-skills and 19 specialist agents for technical SEO, schema, E-E-A-T, AI-search (GEO) and sitemap audits; built for Claude Code and doc",
+    "category": "Docs, Content & SEO",
+    "stars": 33478,
+    "pushed_at": "2026-11-30",
+    "license": "MIT",
+    "install": "/plugin marketplace add AgriciDaniel/claude-seo",
+    "link": "https://github.com/AgriciDaniel/claude-seo",
+    "was_top3": true,
+    "in_baseline": true
+   },
+   {
+    "slug": "linkedin-skills",
+    "name": "LinkedIn Skills",
+    "description": "Codex-ready LinkedIn marketing bundle with a native .codex-plugin manifest and 10 skills: post writing with 16 tested hook formulas, AI-tell humanizer, pre-publ",
+    "category": "Docs, Content & SEO",
+    "stars": 6302,
+    "pushed_at": "2026-11-24",
+    "license": "MIT",
+    "install": "codex plugin marketplace add sergebulaev/linkedin-skills",
+    "link": "https://github.com/sergebulaev/linkedin-skills",
+    "was_top3": true,
+    "in_baseline": true
+   },
+   {
+    "slug": "stack-diagram",
+    "name": "stack-diagram",
+    "description": "Agent skill that turns a one-sentence description of your stack into an architecture diagram with official logos.",
+    "category": "Docs, Content & SEO",
+    "stars": 3005,
+    "pushed_at": "2026-11-24",
+    "license": "MIT",
+    "install": "npx skills add caru-ini/stack-diagram",
+    "link": "https://github.com/caru-ini/stack-diagram",
+    "was_top3": false,
+    "in_baseline": false
+   }
+  ],
+  "Industry Tools": [
+   {
+    "slug": "open-robotics-plugin",
+    "name": "Open Robotics Plugin",
+    "description": "Community port of Google DeepMind's robotics skills for Antigravity to other coding agents: 19 skills for MuJoCo simulation, perception, motion planning, sim-to",
+    "category": "Industry Tools",
+    "stars": 166,
+    "pushed_at": "2026-11-30",
+    "license": "Apache-2.0",
+    "install": "git clone https://github.com/eust-w/open-robotics-plugin\ncd open-robotics-plugin\npython3 tools/orp.py install --target codex --scope user --dry-run\npython3 tools/orp.py install --target codex --scope user\n\nSwap codex for claude, gemini, cursor, chatgpt and more.",
+    "link": "https://github.com/eust-w/open-robotics-plugin",
+    "was_top3": false,
+    "in_baseline": false
+   },
+   {
+    "slug": "cesium-mcp",
+    "name": "Cesium MCP",
+    "description": "Protocol-agnostic CesiumJS control runtime so agents can drive 3D maps over MCP, WebMCP or function calling; ships a Codex plugin.",
+    "category": "Industry Tools",
+    "stars": 154,
+    "pushed_at": "2026-11-30",
+    "license": "MIT",
+    "install": "codex plugin marketplace add gaopengbin/cesium-mcp --ref main",
+    "link": "https://github.com/gaopengbin/cesium-mcp",
+    "was_top3": true,
+    "in_baseline": true
+   },
+   {
+    "slug": "poe2brain",
+    "name": "poe2brain",
+    "description": "Path of Exile 2 (patch 0.5.5) engine for AI agents: 45 MCP tools (poe2brain-mcp) with a matching JSON CLI, backed by a headless PathOfBuilding-PoE2 runtime, an ",
+    "category": "Industry Tools",
+    "stars": 138,
+    "pushed_at": "2026-11-30",
+    "license": "GPL-3.0",
+    "install": "git clone https://github.com/lifan-builds/poe2brain.git && cd poe2brain && uv sync\nuv run poe2 bootstrap pob2\n\nMCP config: {\"mcpServers\": {\"poe2brain\": {\"command\": \"uv\", \"args\": [\"--directory\", \"/ABSOLUTE/PATH/TO/poe2brain\", \"run\", \"poe2brain-mcp\"]}}}",
+    "link": "https://github.com/lifan-builds/poe2brain",
+    "was_top3": false,
+    "in_baseline": false
+   }
+  ],
+  "Memory & Context": [
+   {
+    "slug": "deja",
+    "name": "deja",
+    "description": "Search the coding sessions already on your disk — Codex, Claude Code, Cursor, opencode and thirty-nine more — including work from before it was installed, index",
+    "category": "Memory & Context",
+    "stars": 1705,
+    "pushed_at": "2026-11-30",
+    "license": "MIT",
+    "install": "claude plugin marketplace add vshulcz/deja-vu && claude plugin install deja-vu@deja-vu",
+    "link": "https://github.com/vshulcz/deja-vu",
+    "was_top3": true,
+    "in_baseline": true
+   },
+   {
+    "slug": "citadel",
+    "name": "Citadel",
+    "description": "Operating layer for Claude Code and Codex: persistent project memory, intent routing and orchestration, installable as a Codex plugin.",
+    "category": "Memory & Context",
+    "stars": 943,
+    "pushed_at": "2026-11-26",
+    "license": "MIT",
+    "install": "codex plugin marketplace add SethGammon/Citadel --ref v1.4.5",
+    "link": "https://github.com/SethGammon/Citadel",
+    "was_top3": true,
+    "in_baseline": true
+   },
+   {
+    "slug": "auto-ontology-mcp",
+    "name": "auto-ontology-mcp",
+    "description": "NVIDIA Auto Ontology's semantic layer plus a personal knowledge base as an MCP server for Claude, ChatGPT and other MCP clients, no LLM API key needed.",
+    "category": "Memory & Context",
+    "stars": 564,
+    "pushed_at": "2026-11-29",
+    "license": "Apache-2.0",
+    "install": "claude mcp add auto-ontology -- uvx --from git+https://github.com/gogoymh/auto-ontology-mcp auto-ontology-mcp",
+    "link": "https://github.com/gogoymh/auto-ontology-mcp",
+    "was_top3": false,
+    "in_baseline": false
+   }
+  ],
+  "Messaging & Remote": [
+   {
+    "slug": "phonedriver",
+    "name": "phonedriver",
+    "description": "Lets Codex see and operate Android phones, emulators, the iOS Simulator and iPhones through a local MCP server and its skill, and asks you before any tap that p",
+    "category": "Messaging & Remote",
+    "stars": 450,
+    "pushed_at": "2026-11-29",
+    "license": "AGPL-3.0",
+    "install": "claude plugin marketplace add hridaya423/phonedriver",
+    "link": "https://github.com/hridaya423/phonedriver",
+    "was_top3": false,
+    "in_baseline": false
+   },
+   {
+    "slug": "x-twitter-scraper",
+    "name": "X Twitter Scraper",
+    "description": "X/Twitter data, monitored workflows, HMAC webhooks, and MCP access through the Xquik REST API with confirmation-gated write guidance.",
+    "category": "Messaging & Remote",
+    "stars": 230,
+    "pushed_at": "2026-11-30",
+    "license": "MIT",
+    "install": "codex plugin marketplace add Xquik-dev/x-twitter-scraper",
+    "link": "https://github.com/Xquik-dev/x-twitter-scraper",
+    "was_top3": true,
+    "in_baseline": true
+   },
+   {
+    "slug": "cometchat",
+    "name": "CometChat",
+    "description": "Add real-time chat, voice and video calling to React, Angular, React Native, iOS, Android and Flutter apps, with the CometChat Docs MCP for current docs.",
+    "category": "Messaging & Remote",
+    "stars": 182,
+    "pushed_at": "2026-11-13",
+    "license": "MIT",
+    "install": "/plugin marketplace add cometchat/cometchat-skills",
+    "link": "https://github.com/cometchat/cometchat-skills",
+    "was_top3": true,
+    "in_baseline": true
+   }
+  ],
+  "Review & Testing": [
+   {
+    "slug": "brooks-lint",
+    "name": "Brooks Lint",
+    "description": "AI code reviews grounded in six classic engineering books — decay risk diagnostics with book citations, severity labels, and four analysis modes (PR review, arc",
+    "category": "Review & Testing",
+    "stars": 1595,
+    "pushed_at": "2026-11-30",
+    "license": "MIT",
+    "install": "/plugin marketplace add hyhmrright/brooks-lint",
+    "link": "https://github.com/hyhmrright/brooks-lint",
+    "was_top3": true,
+    "in_baseline": true
+   },
+   {
+    "slug": "dryforge",
+    "name": "Dryforge",
+    "description": "Bounded-autonomy plugin that asks only the decisions that belong to the user, builds nothing before the intent is approved, verifies with checks that actually r",
+    "category": "Review & Testing",
+    "stars": 452,
+    "pushed_at": "2026-11-29",
+    "license": "Apache-2.0",
+    "install": "/plugin marketplace add dryforge-ai/dryforge-plugin",
+    "link": "https://github.com/prekuter/dryforge",
+    "was_top3": true,
+    "in_baseline": true
+   },
+   {
+    "slug": "andon",
+    "name": "Andon",
+    "description": "Stop hooks that stop a coding agent from claiming \"done\" without proof, using a same-session verification log, warn or block mode, and a public defect ledger.",
+    "category": "Review & Testing",
+    "stars": 171,
+    "pushed_at": "2026-11-27",
+    "license": "MIT",
+    "install": "/plugin marketplace add PrimeFoldTools/andon",
+    "link": "https://github.com/PrimeFoldTools/Andon",
+    "was_top3": false,
+    "in_baseline": false
+   }
+  ],
+  "Security & Governance": [
+   {
+    "slug": "supercov",
+    "name": "Supercov",
+    "description": "Coverage, security and code quality for coding agents.",
+    "category": "Security & Governance",
+    "stars": 175,
+    "pushed_at": "2026-11-30",
+    "license": "MIT",
+    "install": "/plugin marketplace add supercorp-ai/supercov",
+    "link": "https://github.com/supercorp-ai/supercov",
+    "was_top3": true,
+    "in_baseline": true
+   },
+   {
+    "slug": "npmscan",
+    "name": "NPMScan",
+    "description": "Check npm packages for malware, known vulnerabilities, typosquats and maintainer takeovers before installing, via npmscan.com's free, read-only MCP server (23 t",
+    "category": "Security & Governance",
+    "stars": 152,
+    "pushed_at": "2026-11-27",
+    "license": "MIT",
+    "install": "/plugin marketplace add salemalem/npmscan-mcp-plugin",
+    "link": "https://github.com/salemalem/npmscan-mcp-plugin",
+    "was_top3": true,
+    "in_baseline": true
+   },
+   {
+    "slug": "synology-nas-cli",
+    "name": "synology-nas-cli",
+    "description": "Zero-dependency Python CLI and MCP server for Synology DSM 7: security audits, one-command config fixes and alerts, usable from Claude Code, Codex and Cursor.",
+    "category": "Security & Governance",
+    "stars": 106,
+    "pushed_at": "2026-11-27",
+    "license": "MIT",
+    "install": "claude mcp add synology-nas --scope user -- /path/to/synology-nas-cli/bin/nas mcp",
+    "link": "https://github.com/akari-sora/synology-nas-cli",
+    "was_top3": false,
+    "in_baseline": false
+   }
+  ],
+  "Usage & Quotas": [
+   {
+    "slug": "token-optimizer",
+    "name": "token-optimizer",
+    "description": "Cut token usage 60-90% with caching, compression, and smart file tools — diff-only re-reads, paths-only search, out-of-context stashing, and a per-tool savings ",
+    "category": "Usage & Quotas",
+    "stars": 597,
+    "pushed_at": "2026-11-30",
+    "license": "MIT",
+    "install": "/plugin marketplace add ooples/token-optimizer-mcp",
+    "link": "https://github.com/ooples/token-optimizer-mcp",
+    "was_top3": true,
+    "in_baseline": true
+   },
+   {
+    "slug": "codex-usage-tracker",
+    "name": "Codex Usage Tracker",
+    "description": "Track aggregate Codex token usage from local session logs with MCP tools for summaries, session detail, CSV export, and dashboard generation.",
+    "category": "Usage & Quotas",
+    "stars": 197,
+    "pushed_at": "2026-10-14",
+    "license": "MIT",
+    "install": "codex plugin marketplace add douglasmonsky/codex-usage-tracker --ref v0.28.0",
+    "link": "https://github.com/douglasmonsky/codex-usage-tracker",
+    "was_top3": true,
+    "in_baseline": true
+   },
+   {
+    "slug": "traxagent",
+    "name": "TraxAgent",
+    "description": "Official Claude Code plugin and hosted MCP server for TraxAgent, which tracks AI spend across Claude, OpenAI, Cursor and other seats. Agents can ask who spent t",
+    "category": "Usage & Quotas",
+    "stars": 171,
+    "pushed_at": "2026-11-24",
+    "license": "MIT",
+    "install": "/plugin marketplace add ccarter01011/traxagent-claude-plugin\n/plugin install traxagent@traxagent\n\nThen run /mcp, pick plugin:traxagent:ai-spend, and sign in to TraxAgent in your browser. Hosted MCP (OAuth): https://www.traxagent.io/mcp",
+    "link": "https://github.com/ccarter01011/traxagent-claude-plugin",
+    "was_top3": false,
+    "in_baseline": false
+   }
+  ]
+ },
+ "dropped_from_top3": {
+  "Data & Backend": [
+   {
+    "name": "VillageSQL Skills",
+    "slug": "villagesql-skills",
+    "why": "outranked"
+   },
+   {
+    "name": "RetailCRM",
+    "slug": "retailcrm",
+    "why": "outranked"
+   }
+  ],
+  "Deploy & DevOps": [
+   {
+    "name": "Sealos",
+    "slug": "sealos",
+    "why": "no commit in 60 days"
+   },
+   {
+    "name": "AgentDomains",
+    "slug": "agentdomains",
+    "why": "outranked"
+   }
+  ],
+  "Design & Frontend": [
+   {
+    "name": "Reimagine It",
+    "slug": "reimagine-it",
+    "why": "outranked"
+   },
+   {
+    "name": "Mobile Dev (Callstack)",
+    "slug": "mobile-dev-callstack",
+    "why": "outranked"
+   }
+  ],
+  "Docs, Content & SEO": [
+   {
+    "name": "YouTube Skills by TranscriptAPI",
+    "slug": "youtube-skills-by-transcriptapi",
+    "why": "outranked"
+   }
+  ],
+  "Industry Tools": [
+   {
+    "name": "BGS Modding Superpowers",
+    "slug": "bgs-modding-superpowers",
+    "why": "outranked"
+   },
+   {
+    "name": "Clera",
+    "slug": "clera",
+    "why": "outranked"
+   }
+  ],
+  "Memory & Context": [
+   {
+    "name": "AgentOps",
+    "slug": "agentops",
+    "why": "outranked"
+   }
+  ],
+  "Messaging & Remote": [
+   {
+    "name": "PlaceCall",
+    "slug": "placecall",
+    "why": "outranked"
+   }
+  ],
+  "Review & Testing": [
+   {
+    "name": "Superloopy",
+    "slug": "superloopy",
+    "why": "outranked"
+   }
+  ],
+  "Security & Governance": [
+   {
+    "name": "River Review",
+    "slug": "river-review",
+    "why": "outranked"
+   }
+  ],
+  "Usage & Quotas": [
+   {
+    "name": "Codex Auto Resume",
+    "slug": "codex-auto-resume",
+    "why": "outranked"
+   }
+  ]
+ },
+ "growth": [
+  {
+   "slug": "claude-seo",
+   "name": "claude-seo",
+   "description": "SEO skill pack with 26 sub-skills and 19 specialist agents for technical SEO, schema, E-E-A-T, AI-search (GEO) and sitemap audits; built for Claude Code and doc",
+   "category": "Docs, Content & SEO",
+   "stars": 33478,
+   "pushed_at": "2026-11-30",
+   "license": "MIT",
+   "install": "/plugin marketplace add AgriciDaniel/claude-seo",
+   "link": "https://github.com/AgriciDaniel/claude-seo",
+   "stars_before": 25403,
+   "gain": 8075
+  },
+  {
+   "slug": "claude-code-skills",
+   "name": "Claude Code Skills",
+   "description": "223 production-ready skills, 23 agents, and 298 Python tools across 9 domains — engineering, marketing, product, compliance, and more.",
+   "category": "Agent Workflows",
+   "stars": 30685,
+   "pushed_at": "2026-11-30",
+   "license": "MIT",
+   "install": "/plugin marketplace add alirezarezvani/claude-skills",
+   "link": "https://github.com/alirezarezvani/claude-skills",
+   "stars_before": 29113,
+   "gain": 1572
+  },
+  {
+   "slug": "linkedin-skills",
+   "name": "LinkedIn Skills",
+   "description": "Codex-ready LinkedIn marketing bundle with a native .codex-plugin manifest and 10 skills: post writing with 16 tested hook formulas, AI-tell humanizer, pre-publ",
+   "category": "Docs, Content & SEO",
+   "stars": 6302,
+   "pushed_at": "2026-11-24",
+   "license": "MIT",
+   "install": "codex plugin marketplace add sergebulaev/linkedin-skills",
+   "link": "https://github.com/sergebulaev/linkedin-skills",
+   "stars_before": 5470,
+   "gain": 832
+  },
+  {
+   "slug": "stop-that-shit",
+   "name": "Stop That Shit",
+   "description": "Local-first scope guard for Codex with explicit task modes, before-action checks, and bounded dependency, hash, and subagent decisions.",
+   "category": "Agent Workflows",
+   "stars": 4140,
+   "pushed_at": "2026-11-30",
+   "license": "MIT",
+   "install": "claude plugin marketplace add ./",
+   "link": "https://github.com/lennney/stop-that-shit",
+   "stars_before": 3457,
+   "gain": 683
+  },
+  {
+   "slug": "nightshift",
+   "name": "Nightshift",
+   "description": "Accountable, time-bounded Codex shifts with a persistent punch list, parked decisions, and reviewable run history.",
+   "category": "Other",
+   "stars": 531,
+   "pushed_at": "2026-11-30",
+   "license": "MIT",
+   "install": "/plugin marketplace add orwa-mahmoud/nightshift",
+   "link": "https://github.com/orwa-mahmoud/nightshift",
+   "stars_before": 80,
+   "gain": 451
+  },
+  {
+   "slug": "deja",
+   "name": "deja",
+   "description": "Search the coding sessions already on your disk — Codex, Claude Code, Cursor, opencode and thirty-nine more — including work from before it was installed, index",
+   "category": "Memory & Context",
+   "stars": 1705,
+   "pushed_at": "2026-11-30",
+   "license": "MIT",
+   "install": "claude plugin marketplace add vshulcz/deja-vu && claude plugin install deja-vu@deja-vu",
+   "link": "https://github.com/vshulcz/deja-vu",
+   "stars_before": 1348,
+   "gain": 357
+  },
+  {
+   "slug": "remove-ai-watermarks",
+   "name": "Remove AI Watermarks",
+   "description": "Identify and remove AI watermarks and provenance metadata (Gemini and Veo marks, SynthID, C2PA, EXIF) in images and video you generated yourself, plus provenanc",
+   "category": "Design & Frontend",
+   "stars": 6594,
+   "pushed_at": "2026-11-30",
+   "license": "Apache-2.0",
+   "install": "npx skills add wiltodelta/remove-ai-watermarks    # agent skill for Claude Code, Codex, Cursor, and other agents",
+   "link": "https://github.com/wiltodelta/remove-ai-watermarks",
+   "stars_before": 6243,
+   "gain": 351
+  },
+  {
+   "slug": "notfair-plugin",
+   "name": "NotFair Plugin",
+   "description": "Open-source SEO, GEO, and paid-ads skills for AI agents, with Google/Meta/X/LinkedIn/Reddit/TikTok Ads, Search Console, GA4, WordPress, and GoHighLevel workflow",
+   "category": "Agent Workflows",
+   "stars": 4347,
+   "pushed_at": "2026-11-17",
+   "license": "MIT",
+   "install": "/plugin marketplace add nowork-studio/notfair-plugin",
+   "link": "https://github.com/nowork-studio/notfair-plugin",
+   "stars_before": 4093,
+   "gain": 254
+  },
+  {
+   "slug": "sysknife",
+   "name": "SysKnife",
+   "description": "Linux sysadmin co-pilot as an MCP server for Codex: plain-language requests become typed, risk-classified actions that a privileged daemon runs only after out-o",
+   "category": "Other",
+   "stars": 347,
+   "pushed_at": "2026-11-27",
+   "license": "MIT",
+   "install": null,
+   "link": "https://github.com/lacs-project/sysknife",
+   "stars_before": 123,
+   "gain": 224
+  },
+  {
+   "slug": "kicad-happy",
+   "name": "KiCad Happy",
+   "description": "KiCad EDA skills for schematic analysis, PCB layout review, component sourcing, BOM management, and manufacturing preparation.",
+   "category": "Other",
+   "stars": 1788,
+   "pushed_at": "2026-11-24",
+   "license": "MIT",
+   "install": "/plugin marketplace add aklofas/kicad-happy",
+   "link": "https://github.com/aklofas/kicad-happy",
+   "stars_before": 1565,
+   "gain": 223
+  }
+ ],
+ "new": [
+  {
+   "slug": "stack-diagram",
+   "name": "stack-diagram",
+   "description": "Agent skill that turns a one-sentence description of your stack into an architecture diagram with official logos.",
+   "category": "Docs, Content & SEO",
+   "stars": 3005,
+   "pushed_at": "2026-11-24",
+   "license": "MIT",
+   "install": "npx skills add caru-ini/stack-diagram",
+   "link": "https://github.com/caru-ini/stack-diagram",
+   "first_seen": "2026-11-04"
+  },
+  {
+   "slug": "inkworks",
+   "name": "Inkworks",
+   "description": "Agent skill that has your coding agent build interactive 3D \"how it works\" pages drawn like an engineering sheet: light grey three.js parts with ink outlines, n",
+   "category": "Design & Frontend",
+   "stars": 679,
+   "pushed_at": "2026-11-25",
+   "license": "MIT",
+   "install": "npx skills add Moh4696/inkworks-skill\n\nCodex plugin: codex plugin marketplace add Moh4696/inkworks-skill",
+   "link": "https://github.com/Moh4696/inkworks-skill",
+   "first_seen": "2026-11-27"
+  },
+  {
+   "slug": "auto-ontology-mcp",
+   "name": "auto-ontology-mcp",
+   "description": "NVIDIA Auto Ontology's semantic layer plus a personal knowledge base as an MCP server for Claude, ChatGPT and other MCP clients, no LLM API key needed.",
+   "category": "Memory & Context",
+   "stars": 564,
+   "pushed_at": "2026-11-29",
+   "license": "Apache-2.0",
+   "install": "claude mcp add auto-ontology -- uvx --from git+https://github.com/gogoymh/auto-ontology-mcp auto-ontology-mcp",
+   "link": "https://github.com/gogoymh/auto-ontology-mcp",
+   "first_seen": "2026-11-09"
+  },
+  {
+   "slug": "phonedriver",
+   "name": "phonedriver",
+   "description": "Lets Codex see and operate Android phones, emulators, the iOS Simulator and iPhones through a local MCP server and its skill, and asks you before any tap that p",
+   "category": "Messaging & Remote",
+   "stars": 450,
+   "pushed_at": "2026-11-29",
+   "license": "AGPL-3.0",
+   "install": "claude plugin marketplace add hridaya423/phonedriver",
+   "link": "https://github.com/hridaya423/phonedriver",
+   "first_seen": "2026-11-13"
+  },
+  {
+   "slug": "ztd-charts",
+   "name": "ztd charts",
+   "description": "Library of 33 animated, accessible React charts in pure SVG, with a CLI and MCP server so AI agents can emit chart JSON specs.",
+   "category": "Design & Frontend",
+   "stars": 408,
+   "pushed_at": "2026-11-19",
+   "license": "MIT",
+   "install": "claude mcp add ztd-charts -- npx -y ztd-charts-mcp",
+   "link": "https://github.com/Junhan2/ztd-charts",
+   "first_seen": "2026-11-05"
+  },
+  {
+   "slug": "solar-icons",
+   "name": "Solar Icons",
+   "description": "Solar icon set (1,576 SVG icons in 6 styles), now with an MCP server, CLI and Agent Skill so coding agents look up real icon names instead of guessing. Reads th",
+   "category": "Design & Frontend",
+   "stars": 388,
+   "pushed_at": "2026-11-29",
+   "license": null,
+   "install": "npx -y @solar-icons/mcp",
+   "link": "https://github.com/saoudi-h/solar-icons",
+   "first_seen": "2026-11-19"
+  },
+  {
+   "slug": "lgpd-skills",
+   "name": "lgpd-skills",
+   "description": "Modular Agent Skills toolkit (Claude Code, Codex, Cursor, Gemini CLI, OpenCode) for LGPD & ECA Digital privacy engineering, automated compliance audits, LINDDUN",
+   "category": "Agent Workflows",
+   "stars": 328,
+   "pushed_at": "2026-11-19",
+   "license": "MIT",
+   "install": "npx skills add goul4rt/lgpd-skills",
+   "link": "https://github.com/goul4rt/lgpd-skills",
+   "first_seen": "2026-11-17"
+  },
+  {
+   "slug": "caldrin-search",
+   "name": "Caldrin Search",
+   "description": "Self-hosted SEO and AI-visibility workspace with a scoped MCP server: keyword research, rank tracking, site audits, backlinks and monitoring of what ChatGPT, Ge",
+   "category": "Docs, Content & SEO",
+   "stars": 260,
+   "pushed_at": "2026-11-25",
+   "license": "AGPL-3.0",
+   "install": "git clone https://github.com/ankurmans/caldrin-search-oss and follow docs/SELF_HOSTING.md (Cloudflare Workers, D1, KV, R2).",
+   "link": "https://github.com/ankurmans/caldrin-search-oss",
+   "first_seen": "2026-11-25"
+  },
+  {
+   "slug": "loom",
+   "name": "Loom",
+   "description": "Self-hosted shared long-term memory and code index (definitions, callers, change impact) for Codex, stored in ClickHouse, with lifecycle hooks that capture each",
+   "category": "Memory & Context",
+   "stars": 255,
+   "pushed_at": "2026-11-30",
+   "license": "Apache-2.0",
+   "install": "claude plugin marketplace add ClickHouse/loom",
+   "link": "https://github.com/ClickHouse/loom",
+   "first_seen": "2026-11-13"
+  },
+  {
+   "slug": "ine-mcp",
+   "name": "INE MCP",
+   "description": "MCP server from INE (Instituto Nacional de Estadística, Statistics Spain) for its public JSON API. Ask Claude, Codex, Cursor, VS Code, Gemini CLI or Zed things ",
+   "category": "Data & Backend",
+   "stars": 236,
+   "pushed_at": "2026-11-27",
+   "license": "EUPL-1.2",
+   "install": "git clone https://github.com/es-ine/mcp ine-mcp  (needs uv)\n\nclaude mcp add ine -- uv run --directory /path/to/ine-mcp ine-mcp",
+   "link": "https://github.com/es-ine/mcp",
+   "first_seen": "2026-11-27"
+  }
+ ]
+}
