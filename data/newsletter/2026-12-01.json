@@ -1,0 +1,208 @@
+{
+ "date": "2026-12-01",
+ "status": "draft",
+ "generated_at": "2026-12-01T09:17:05",
+ "window": [
+  "2026-11-24",
+  "2026-12-01"
+ ],
+ "catalog_size": 787,
+ "stars_baseline_commit": "b416607",
+ "subject": "75 new MCP servers & plugins this week",
+ "new_total": 75,
+ "new": [
+  {
+   "slug": "captae",
+   "name": "Captae",
+   "summary": "Local media downloader and library app for macOS, Windows and Linux, with a browser extension and a built-in MCP server so AI assistants can search and work with your saved media library. Also ships an exportable agent skill (skills/captae/SKILL.md).",
+   "category": "Other",
+   "maker": "Sol (sol1560)",
+   "url": "https://pickaplugin.com/p/captae",
+   "stars": 1633
+  },
+  {
+   "slug": "inkworks",
+   "name": "Inkworks",
+   "summary": "Agent skill that has your coding agent build interactive 3D \"how it works\" pages drawn like an engineering sheet: light grey three.js parts with ink outlines, numbered drafting balloons and the machine running slowly enough to follow. Readers can pause, step one phase at a time, scrub a cycle chart, follow one part and orbit the camera. Everything is code (primitives and closed-form kinematics, no model files or generated video). Examples include a four-cylinder engine and a bike pump. Works with Claude Code, Codex, Cursor, Gemini CLI and OpenCode.",
+   "category": "Design & Frontend",
+   "maker": "m0h (Moh4696)",
+   "url": "https://pickaplugin.com/p/inkworks",
+   "stars": 730
+  },
+  {
+   "slug": "unprompted",
+   "name": "unprompted",
+   "summary": "Anti-slop web design skill for AI coding agents: design rules, reference tokens and an automated UI linter that flags generic AI-template looks. Ships as a skill and as plugins for Codex, Claude Code and Cursor.",
+   "category": "Design & Frontend",
+   "maker": "mocasus",
+   "url": "https://pickaplugin.com/p/unprompted",
+   "stars": 477
+  },
+  {
+   "slug": "ratchet",
+   "name": "ratchet",
+   "summary": "Typecheck your skills: turns the guardrails in CLAUDE.md, AGENTS.md and SKILL.md (like \"always use pnpm\") into deterministic rules that block or rewrite agent commands, across coding-agent harnesses.",
+   "category": "Review & Testing",
+   "maker": "thecsguy",
+   "url": "https://pickaplugin.com/p/ratchet",
+   "stars": 302
+  },
+  {
+   "slug": "caldrin-search",
+   "name": "Caldrin Search",
+   "summary": "Self-hosted SEO and AI-visibility workspace with a scoped MCP server: keyword research, rank tracking, site audits, backlinks and monitoring of what ChatGPT, Gemini, Google AI Overviews and Perplexity say about your brand, with source evidence. Runs on your own Cloudflare account (Workers, D1, KV, R2) with your own provider keys. Open edition of the hosted search.caldrin.co.",
+   "category": "Docs, Content & SEO",
+   "maker": "Caldrin",
+   "url": "https://pickaplugin.com/p/caldrin-search",
+   "stars": 301
+  },
+  {
+   "slug": "ine-mcp",
+   "name": "INE MCP",
+   "summary": "MCP server from INE (Instituto Nacional de Estadística, Statistics Spain) for its public JSON API. Ask Claude, Codex, Cursor, VS Code, Gemini CLI or Zed things like the last four quarterly unemployment rates for men in Murcia, and the server walks the assistant through five read-only tools in a fixed order (operation, table, filters, data) so every figure is fetched live and comes back with the operation, table, filters and a link to the official INE table. Covers 166 statistical operations down to municipalities. No authentication; runs locally over stdio or Streamable HTTP (hosted endpoint announced as coming soon). Work in progress.",
+   "category": "Data & Backend",
+   "maker": "INE (Statistics Spain)",
+   "url": "https://pickaplugin.com/p/ine-mcp",
+   "stars": 255
+  },
+  {
+   "slug": "macremote",
+   "name": "MacRemote",
+   "summary": "Free, open-source Mac app by Federico Viticci (MacStories) that shares the tools you pick on your Mac with cloud AI apps like ChatGPT, Claude and others over MCP. It contains an MCP server that exposes chosen command-line tools, your existing local MCP servers (imported from Claude Desktop, Claude Code, Codex, Cursor, VS Code) and your skills through a permission-based Cloudflare tunnel, at a random link or your own domain. You approve every app that connects, switch each tool on or off, and anything that changes something asks first and shows the exact command. Supports skills, tasks, file uploads and MCP Apps.",
+   "category": "Messaging & Remote",
+   "maker": "Federico Viticci",
+   "url": "https://pickaplugin.com/p/macremote",
+   "stars": 251
+  },
+  {
+   "slug": "generate-icons",
+   "name": "generate-icons",
+   "summary": "Agent skill that draws an original icon library matching your project's design system. It reads your tokens, theme, fonts and existing icons, writes an explicit style sheet (citing the file and line behind each decision), shows a 6 to 8 icon sample inside a mock of your UI in light and dark, and only then draws the full set as SVG. Outputs React, Vue, Svelte, React Native or plain SVG components plus a sprite, CSS for states and dark mode, a manifest and a review catalog. Never copies paths from Lucide, Heroicons and similar sets. Eight starter styles for projects without a design system. Python standard library only.",
+   "category": "Design & Frontend",
+   "maker": "Sérgio Banhos",
+   "url": "https://pickaplugin.com/p/generate-icons",
+   "stars": 227
+  },
+  {
+   "slug": "open-robotics-plugin",
+   "name": "Open Robotics Plugin",
+   "summary": "Community port of Google DeepMind's robotics skills for Antigravity to other coding agents: 19 skills for MuJoCo simulation, perception, motion planning, sim-to-real checks and robot bring-up. One installer writes them for Claude Code, Codex, Gemini CLI, Cursor, Windsurf, Cline, Copilot, any AGENTS.md reader, Antigravity, or a ChatGPT bundle, with a real-robot safety rule in every install and a clean uninstall. Codex and most targets are installer-tested only. Not affiliated with Google.",
+   "category": "Industry Tools",
+   "maker": "eust-w",
+   "url": "https://pickaplugin.com/p/open-robotics-plugin",
+   "stars": 215
+  },
+  {
+   "slug": "uxpilot-frontend-design-skill",
+   "name": "UX Pilot Frontend Design Skill",
+   "summary": "Free agent skill from UX Pilot that designs your UI before your agent builds it. It reads your project (product, routes, colors, fonts, copy), sends a short brief to UX Pilot's remote MCP server, which designs real screens on a canvas you can open and edit, then builds the screens you pick in your own stack with your components and tokens and checks the result against the design. Works in Claude Code, Codex, Cursor and other agents with skills and MCP. Asks before every design run because runs use UX Pilot credits; a free UX Pilot account is enough to start.",
+   "category": "Design & Frontend",
+   "maker": "UX Pilot",
+   "url": "https://pickaplugin.com/p/uxpilot-frontend-design-skill",
+   "stars": 206
+  },
+  {
+   "slug": "poe2brain",
+   "name": "poe2brain",
+   "summary": "Path of Exile 2 (patch 0.5.5) engine for AI agents: 45 MCP tools (poe2brain-mcp) with a matching JSON CLI, backed by a headless PathOfBuilding-PoE2 runtime, an offline patch database of mechanics and anti-hallucination rules, official trade pricing, crafting probability solvers and a loot-filter studio. Lets Claude Code, Codex, Cursor or Antigravity audit a build, find bottlenecks, search underrated builds and check PoE2 mechanics instead of guessing from PoE1. English and Chinese docs, plus a live web workbench.",
+   "category": "Industry Tools",
+   "maker": "Lifan",
+   "url": "https://pickaplugin.com/p/poe2brain",
+   "stars": 160
+  },
+  {
+   "slug": "make-the-film",
+   "name": "make-the-film",
+   "summary": "Agent skill for coding agents that make short films and motion pieces from an open brief, with picture and sound kept in sync.",
+   "category": "Docs, Content & SEO",
+   "maker": "James Dimachkie",
+   "url": "https://pickaplugin.com/p/make-the-film",
+   "stars": 150
+  },
+  {
+   "slug": "claude-ready",
+   "name": "claude-ready",
+   "summary": "One manual Claude Code skill (/claude-ready) that audits a repository and sets up a lean CLAUDE.md, path-scoped .claude/rules/ and .claude/settings.json permissions and hooks. The first pass is read-only (git status, manifests, CI, existing Claude config); it proposes changes before writing and covers only the repo setup and config audits you would otherwise repeat on every project. Installs globally, per repo or as a symlink.",
+   "category": "Agent Workflows",
+   "maker": "shifulegend",
+   "url": "https://pickaplugin.com/p/claude-ready",
+   "stars": 119
+  },
+  {
+   "slug": "clean-your-phone",
+   "name": "Clean Your Phone",
+   "summary": "Claude Code skill that acts as a patient phone technician for debloating Android phones over adb, with no root. It interviews you about who uses the phone, backs up, scans every package, explains each app in plain words with a keep or remove recommendation and risk, removes only what you approve (pm uninstall --user 0) and logs every change with a one-command restore. Also offers a guided privacy review for iPhone. English and Italian.",
+   "category": "Other",
+   "maker": "Marco Sajeva",
+   "url": "https://pickaplugin.com/p/clean-your-phone",
+   "stars": 110
+  },
+  {
+   "slug": "declaude",
+   "name": "declaude",
+   "summary": "Agent skill and read-only forensic scanner that finds silent overrides, planted rules, hidden denials and secret leaks an AI coding agent left in a repo. Meant to be run with a different model than the one that wrote the code.",
+   "category": "Security & Governance",
+   "maker": "tornikeo",
+   "url": "https://pickaplugin.com/p/declaude",
+   "stars": 69
+  }
+ ],
+ "movers": [
+  {
+   "slug": "claude-seo",
+   "name": "claude-seo",
+   "summary": "SEO skill pack with 26 sub-skills and 19 specialist agents for technical SEO, schema, E-E-A-T, AI-search (GEO) and sitemap audits; built for Claude Code and documented to work with Codex CLI via AGENTS.md.",
+   "category": "Docs, Content & SEO",
+   "maker": "AgriciDaniel",
+   "url": "https://pickaplugin.com/p/claude-seo",
+   "stars": 33834,
+   "gained": 1740,
+   "was": 32094
+  },
+  {
+   "slug": "poki",
+   "name": "Poki",
+   "summary": "Open-source local MCP server and agent that lets AI assistants operate a real iPhone through the accessibility tree, with no jailbreak or extra hardware.",
+   "category": "Messaging & Remote",
+   "maker": "Joseph Zhou",
+   "url": "https://pickaplugin.com/p/poki",
+   "stars": 2402,
+   "gained": 494,
+   "was": 1908
+  },
+  {
+   "slug": "kubai-icons",
+   "name": "Kubai Icons",
+   "summary": "An agent skill that draws animated icons in one consistent style, for Claude Code, Codex and other coding agents. Comes with 2,600+ open-source icons for React, Vue and SVG, and a website to browse them.",
+   "category": "Design & Frontend",
+   "maker": "kubai087",
+   "url": "https://pickaplugin.com/p/kubai-icons",
+   "stars": 1618,
+   "gained": 423,
+   "was": 1195
+  },
+  {
+   "slug": "e2e",
+   "name": "e2e",
+   "summary": "Write, run, and debug end-to-end tests for web and mobile apps with agent skills and an MCP server.",
+   "category": "Review & Testing",
+   "maker": "tester-army",
+   "url": "https://pickaplugin.com/p/e2e",
+   "stars": 14542,
+   "gained": 368,
+   "was": 14174
+  },
+  {
+   "slug": "claude-code-skills",
+   "name": "Claude Code Skills",
+   "summary": "223 production-ready skills, 23 agents, and 298 Python tools across 9 domains — engineering, marketing, product, compliance, and more.",
+   "category": "Agent Workflows",
+   "maker": "alirezarezvani",
+   "url": "https://pickaplugin.com/p/claude-code-skills",
+   "stars": 30750,
+   "gained": 336,
+   "was": 30414
+  }
+ ],
+ "sponsored": null
+}
