@@ -995,3 +995,55 @@ No pressure, the free listing stays either way. If anything on the page is off, 
 Not interested? Just reply "no" and I won't follow up.
 
 Aaron
+
+
+## 2026-12-01
+Drafts only, NOT SENT (cold pitching paused). Founding price per current offer: $29/mo for life (normally $49/mo), first week free.
+
+### 1. TipRanks, TipRanks MCP (score 4.7), NOT SENT
+To: support@tipranks.com (listed on mcp.tipranks.com)
+Subject: TipRanks MCP is listed on PickAPlugin
+
+Hi TipRanks team,
+
+Saw the MCP launch today. Analyst track records and the Smart Score right inside Claude or ChatGPT is a good fit for how people already ask about stocks, and the free key makes it easy to try. I added it to PickAPlugin as a free listing: https://pickaplugin.com/p/tipranks-mcp
+
+Honest heads-up: the directory is young and traffic is still modest. If extra placement helps while the server is new, a founding featured spot (top of Data & Backend, the homepage, and a newsletter mention) is $29/mo for life instead of the usual $49, first week free, cancel anytime. 0 of 10 founding spots are taken: https://buy.stripe.com/7sY6oG0A9bUbdX7eW1cQU06
+
+No pressure, the free listing stays either way. If anything on the page is off, reply and I'll fix it.
+
+Not interested? Just reply "no" and I won't follow up.
+
+Aaron
+
+### 2. Federico Viticci, MacRemote (score 4.3), NOT SENT
+To: no public email found (macstories.net shows only a fediverse handle; X @viticci). Cold DMs are off, so this one needs a public contact route or Aaron's call before it can go anywhere.
+Subject: MacRemote is listed on PickAPlugin
+
+Hi Federico,
+
+Read your MacRemote post. Letting cloud agents use the tools on your own Mac, with an approve-every-app and switch-every-tool setup, solves a problem a lot of people have been hacking around with tunnels. I listed it on PickAPlugin for free: https://pickaplugin.com/p/macremote
+
+I'll be straight: we're a young directory and traffic is still small. If it's ever useful, a founding featured spot (homepage, top of Messaging & Remote, and a newsletter mention) is $29/mo for life instead of $49, first week free, cancel anytime. 0 of 10 founding spots are taken: https://buy.stripe.com/7sY6oG0A9bUbdX7eW1cQU06
+
+Totally optional, the listing stays either way. Happy to change the description if you'd put it differently.
+
+Not interested? Just reply "no" and I won't follow up.
+
+Aaron
+
+### 3. Scott, Perch Texas MCP (score 4.0), NOT SENT
+To: hello@scottdub.com (listed in the perchtexas.com footer)
+Subject: Perch Texas MCP is on PickAPlugin
+
+Hi Scott,
+
+Saw the Perch Texas launch. A free, read-only MCP over bills, budgets and census data, with a source on every answer, is a really nice civic use of MCP, and timing it before the 90th Legislature makes sense. I added it to PickAPlugin as a free listing: https://pickaplugin.com/p/perch-texas-mcp
+
+Honest heads-up: the directory is new and traffic is still modest, so think of this as a cheap extra placement, not a big-reach play. A founding featured spot (homepage plus a newsletter mention) is $29/mo for life instead of $49, first week free, cancel anytime. 0 of 10 founding spots are taken: https://buy.stripe.com/7sY6oG0A9bUbdX7eW1cQU06
+
+No pressure, the free listing stays either way. If anything on the page is wrong, reply and I'll fix it.
+
+Not interested? Just reply "no" and I won't follow up.
+
+Aaron
