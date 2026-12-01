@@ -1,111 +1,111 @@
 {
  "month": "2026-11",
- "as_of": "2026-11-14",
- "generated": "2026-11-14",
- "complete": false,
+ "as_of": "2026-11-30",
+ "generated": "2026-12-01",
+ "complete": true,
  "baseline_commit": "f318d92",
  "baseline_date": "2026-10-31",
  "catalog_start": 380,
- "catalog_now": 550,
- "new_count": 161,
+ "catalog_now": 787,
+ "new_count": 385,
  "new_by_category": [
   [
-   "Agent Workflows",
-   26
+   "Docs, Content & SEO",
+   58
   ],
   [
-   "Docs, Content & SEO",
-   25
+   "Agent Workflows",
+   52
   ],
   [
    "Design & Frontend",
-   19
-  ],
-  [
-   "Review & Testing",
-   17
-  ],
-  [
-   "Other",
-   14
-  ],
-  [
-   "Messaging & Remote",
-   13
-  ],
-  [
-   "Memory & Context",
-   13
+   47
   ],
   [
    "Industry Tools",
-   10
+   42
   ],
   [
-   "Security & Governance",
-   9
+   "Other",
+   41
+  ],
+  [
+   "Messaging & Remote",
+   30
+  ],
+  [
+   "Review & Testing",
+   28
+  ],
+  [
+   "Memory & Context",
+   27
   ],
   [
    "Data & Backend",
-   8
+   21
+  ],
+  [
+   "Security & Governance",
+   18
   ],
   [
    "Deploy & DevOps",
-   5
+   17
   ],
   [
    "Usage & Quotas",
-   2
+   4
   ]
  ],
  "catalog_by_category": [
   [
    "Agent Workflows",
-   114
+   141
   ],
   [
    "Other",
-   73
+   105
   ],
   [
    "Docs, Content & SEO",
-   65
-  ],
-  [
-   "Memory & Context",
-   59
+   100
   ],
   [
    "Design & Frontend",
-   50
+   78
   ],
   [
-   "Review & Testing",
-   48
-  ],
-  [
-   "Messaging & Remote",
-   29
+   "Memory & Context",
+   74
   ],
   [
    "Industry Tools",
-   25
+   59
   ],
   [
-   "Security & Governance",
-   24
+   "Review & Testing",
+   58
   ],
   [
-   "Usage & Quotas",
-   22
-  ],
-  [
-   "Deploy & DevOps",
-   21
+   "Messaging & Remote",
+   47
   ],
   [
    "Data & Backend",
-   20
+   35
+  ],
+  [
+   "Security & Governance",
+   33
+  ],
+  [
+   "Deploy & DevOps",
+   33
+  ],
+  [
+   "Usage & Quotas",
+   24
   ]
  ],
  "new_by_week": [
@@ -116,122 +116,146 @@
   [
    "2026-11-08",
    85
+  ],
+  [
+   "2026-11-15",
+   119
+  ],
+  [
+   "2026-11-22",
+   92
+  ],
+  [
+   "2026-11-29",
+   13
   ]
  ],
  "new_by_license": [
   [
    "MIT",
-   97
+   214
   ],
   [
    "No license file",
-   42
+   114
   ],
   [
    "Apache-2.0",
-   16
+   41
   ],
   [
    "AGPL-3.0",
-   4
+   9
   ],
   [
    "GPL-3.0",
+   3
+  ],
+  [
+   "CC-BY-4.0",
+   1
+  ],
+  [
+   "EUPL-1.2",
    1
   ],
   [
    "MPL-2.0",
+   1
+  ],
+  [
+   "BSD-3-Clause",
    1
   ]
  ],
  "new_by_language": [
   [
    "n/a",
-   59
-  ],
-  [
-   "JavaScript",
-   31
+   154
   ],
   [
    "Python",
-   30
+   72
+  ],
+  [
+   "JavaScript",
+   67
   ],
   [
    "TypeScript",
-   23
-  ],
-  [
-   "Shell",
-   8
+   52
   ],
   [
    "Rust",
-   3
+   13
   ],
   [
-   "Swift",
-   3
+   "Shell",
+   12
   ],
   [
    "Go",
-   2
+   5
+  ],
+  [
+   "HTML",
+   4
   ]
  ],
  "new_by_packaging": [
   [
    "No install command in README",
-   52
+   138
   ],
   [
    "Claude Code plugin",
-   50
+   99
   ],
   [
    "MCP server (mcp add)",
-   37
-  ],
-  [
-   "Codex plugin",
-   12
+   86
   ],
   [
    "Skills (npx skills add)",
-   10
+   33
+  ],
+  [
+   "Codex plugin",
+   29
   ]
  ],
  "catalog_by_packaging": [
   [
-   "Claude Code plugin",
-   176
-  ],
-  [
    "No install command in README",
-   175
+   263
   ],
   [
-   "Codex plugin",
-   81
+   "Claude Code plugin",
+   230
   ],
   [
    "MCP server (mcp add)",
-   67
+   124
+  ],
+  [
+   "Codex plugin",
+   96
   ],
   [
    "Skills (npx skills add)",
-   51
+   74
   ]
  ],
- "new_with_stars": 141,
- "new_median_stars": 2,
- "pushed_7d": 277,
- "pushed_30d": 395,
- "live_with_push_data": 516,
- "archived": 6,
+ "new_with_stars": 316,
+ "new_median_stars": 3,
+ "pushed_7d": 370,
+ "pushed_30d": 552,
+ "live_with_push_data": 709,
+ "archived": 3,
  "stars_tracked": 370,
  "stars_total_start": 104932,
- "stars_total_now": 113184,
- "gained_any": 147,
+ "stars_total_now": 121158,
+ "gained_any": 171,
  "lost_any": 11,
  "fastest_abs": [
   {
@@ -240,9 +264,9 @@
    "category": "Docs, Content & SEO",
    "maker": "AgriciDaniel",
    "from": 24905,
-   "to": 29227,
-   "gain": 4322,
-   "pct": 17.4
+   "to": 33834,
+   "gain": 8929,
+   "pct": 35.9
   },
   {
    "slug": "claude-code-skills",
@@ -250,9 +274,9 @@
    "category": "Agent Workflows",
    "maker": "alirezarezvani",
    "from": 29056,
-   "to": 29789,
-   "gain": 733,
-   "pct": 2.5
+   "to": 30750,
+   "gain": 1694,
+   "pct": 5.8
   },
   {
    "slug": "linkedin-skills",
@@ -260,9 +284,9 @@
    "category": "Docs, Content & SEO",
    "maker": "sergebulaev",
    "from": 5418,
-   "to": 5916,
-   "gain": 498,
-   "pct": 9.2
+   "to": 6327,
+   "gain": 909,
+   "pct": 16.8
   },
   {
    "slug": "stop-that-shit",
@@ -270,9 +294,9 @@
    "category": "Agent Workflows",
    "maker": "lennney",
    "from": 3437,
-   "to": 3888,
-   "gain": 451,
-   "pct": 13.1
+   "to": 4149,
+   "gain": 712,
+   "pct": 20.7
   },
   {
    "slug": "nightshift",
@@ -280,19 +304,9 @@
    "category": "Other",
    "maker": "orwa-mahmoud",
    "from": 80,
-   "to": 451,
-   "gain": 371,
-   "pct": 463.8
-  },
-  {
-   "slug": "deja",
-   "name": "deja",
-   "category": "Memory & Context",
-   "maker": "vshulcz",
-   "from": 1341,
-   "to": 1548,
-   "gain": 207,
-   "pct": 15.4
+   "to": 592,
+   "gain": 512,
+   "pct": 640.0
   },
   {
    "slug": "remove-ai-watermarks",
@@ -300,29 +314,29 @@
    "category": "Design & Frontend",
    "maker": "wiltodelta",
    "from": 6227,
-   "to": 6384,
-   "gain": 157,
-   "pct": 2.5
+   "to": 6607,
+   "gain": 380,
+   "pct": 6.1
   },
   {
-   "slug": "sysknife",
-   "name": "SysKnife",
-   "category": "Other",
-   "maker": "lacs-project",
-   "from": 117,
-   "to": 258,
-   "gain": 141,
-   "pct": 120.5
+   "slug": "deja",
+   "name": "deja",
+   "category": "Memory & Context",
+   "maker": "vshulcz",
+   "from": 1341,
+   "to": 1713,
+   "gain": 372,
+   "pct": 27.7
   },
   {
-   "slug": "context-attachment-manager",
-   "name": "Context Attachment Manager",
-   "category": "Design & Frontend",
-   "maker": "chipfighter",
-   "from": 669,
-   "to": 803,
-   "gain": 134,
-   "pct": 20.0
+   "slug": "notfair-plugin",
+   "name": "NotFair Plugin",
+   "category": "Agent Workflows",
+   "maker": "nowork-studio",
+   "from": 4090,
+   "to": 4353,
+   "gain": 263,
+   "pct": 6.4
   },
   {
    "slug": "kicad-happy",
@@ -330,9 +344,19 @@
    "category": "Other",
    "maker": "aklofas",
    "from": 1558,
-   "to": 1673,
-   "gain": 115,
-   "pct": 7.4
+   "to": 1795,
+   "gain": 237,
+   "pct": 15.2
+  },
+  {
+   "slug": "sysknife",
+   "name": "SysKnife",
+   "category": "Other",
+   "maker": "lacs-project",
+   "from": 117,
+   "to": 354,
+   "gain": 237,
+   "pct": 202.6
   }
  ],
  "fastest_pct": [
@@ -342,9 +366,9 @@
    "category": "Other",
    "maker": "orwa-mahmoud",
    "from": 80,
-   "to": 451,
-   "gain": 371,
-   "pct": 463.8
+   "to": 592,
+   "gain": 512,
+   "pct": 640.0
   },
   {
    "slug": "sysknife",
@@ -352,9 +376,9 @@
    "category": "Other",
    "maker": "lacs-project",
    "from": 117,
-   "to": 258,
-   "gain": 141,
-   "pct": 120.5
+   "to": 354,
+   "gain": 237,
+   "pct": 202.6
   },
   {
    "slug": "research-agent-skills",
@@ -362,49 +386,9 @@
    "category": "Agent Workflows",
    "maker": "KalarisLabs",
    "from": 83,
-   "to": 129,
-   "gain": 46,
-   "pct": 55.4
-  },
-  {
-   "slug": "call-me",
-   "name": "/call-me",
-   "category": "Messaging & Remote",
-   "maker": "radres",
-   "from": 29,
-   "to": 44,
-   "gain": 15,
-   "pct": 51.7
-  },
-  {
-   "slug": "codex-auto-resume",
-   "name": "Codex Auto Resume",
-   "category": "Usage & Quotas",
-   "maker": "songyb111-gachon",
-   "from": 66,
-   "to": 93,
-   "gain": 27,
-   "pct": 40.9
-  },
-  {
-   "slug": "generative-media-skills",
-   "name": "Generative Media Skills",
-   "category": "Design & Frontend",
-   "maker": "SamurAIGPT",
-   "from": 30,
-   "to": 42,
-   "gain": 12,
-   "pct": 40.0
-  },
-  {
-   "slug": "mobile-dev-callstack",
-   "name": "Mobile Dev (Callstack)",
-   "category": "Design & Frontend",
-   "maker": "callstackincubator",
-   "from": 170,
-   "to": 237,
-   "gain": 67,
-   "pct": 39.4
+   "to": 218,
+   "gain": 135,
+   "pct": 162.7
   },
   {
    "slug": "uizze",
@@ -412,29 +396,69 @@
    "category": "Design & Frontend",
    "maker": "uizze",
    "from": 78,
-   "to": 101,
-   "gain": 23,
-   "pct": 29.5
+   "to": 161,
+   "gain": 83,
+   "pct": 106.4
   },
   {
-   "slug": "oh-my-cassette",
-   "name": "Oh My Cassette",
-   "category": "Other",
-   "maker": "Cassette-Editor",
-   "from": 180,
-   "to": 220,
-   "gain": 40,
-   "pct": 22.2
-  },
-  {
-   "slug": "context-attachment-manager",
-   "name": "Context Attachment Manager",
+   "slug": "generative-media-skills",
+   "name": "Generative Media Skills",
    "category": "Design & Frontend",
-   "maker": "chipfighter",
-   "from": 669,
-   "to": 803,
-   "gain": 134,
-   "pct": 20.0
+   "maker": "SamurAIGPT",
+   "from": 30,
+   "to": 59,
+   "gain": 29,
+   "pct": 96.7
+  },
+  {
+   "slug": "codex-auto-resume",
+   "name": "Codex Auto Resume",
+   "category": "Usage & Quotas",
+   "maker": "songyb111-gachon",
+   "from": 66,
+   "to": 126,
+   "gain": 60,
+   "pct": 90.9
+  },
+  {
+   "slug": "stark",
+   "name": "Stark",
+   "category": "Design & Frontend",
+   "maker": "f0d010c",
+   "from": 33,
+   "to": 54,
+   "gain": 21,
+   "pct": 63.6
+  },
+  {
+   "slug": "call-me",
+   "name": "/call-me",
+   "category": "Messaging & Remote",
+   "maker": "radres",
+   "from": 29,
+   "to": 46,
+   "gain": 17,
+   "pct": 58.6
+  },
+  {
+   "slug": "dex",
+   "name": "dex",
+   "category": "Data & Backend",
+   "maker": "exmergo",
+   "from": 107,
+   "to": 161,
+   "gain": 54,
+   "pct": 50.5
+  },
+  {
+   "slug": "mobile-dev-callstack",
+   "name": "Mobile Dev (Callstack)",
+   "category": "Design & Frontend",
+   "maker": "callstackincubator",
+   "from": 170,
+   "to": 250,
+   "gain": 80,
+   "pct": 47.1
   }
  ],
  "notable_new": [
@@ -443,7 +467,7 @@
    "name": "e2e",
    "category": "Review & Testing",
    "maker": "tester-army",
-   "stars": 13867,
+   "stars": 14542,
    "first_seen": "2026-11-11",
    "license": "Apache-2.0",
    "description": "Write, run, and debug end-to-end tests for web and mobile apps with agent skills and an MCP server."
@@ -453,7 +477,7 @@
    "name": "stack-diagram",
    "category": "Docs, Content & SEO",
    "maker": "caru-ini",
-   "stars": 2495,
+   "stars": 3028,
    "first_seen": "2026-11-04",
    "license": "MIT",
    "description": "Agent skill that turns a one-sentence description of your stack into an architecture diagram with official logos."
@@ -463,125 +487,125 @@
    "name": "Poki",
    "category": "Messaging & Remote",
    "maker": "Joseph Zhou",
-   "stars": 1211,
+   "stars": 2402,
    "first_seen": "2026-11-05",
    "license": "AGPL-3.0",
    "description": "Open-source local MCP server and agent that lets AI assistants operate a real iPhone through the accessibility tree, with no jailbreak or extra hardware."
+  },
+  {
+   "slug": "captae",
+   "name": "Captae",
+   "category": "Other",
+   "maker": "Sol (sol1560)",
+   "stars": 1633,
+   "first_seen": "2026-11-30",
+   "license": "AGPL-3.0",
+   "description": "Local media downloader and library app for macOS, Windows and Linux, with a browser extension and a built-in MCP server so AI assistants can search and work with your saved media library. Also ships an exportable agent skill (skills/captae/SKILL.md)."
   },
   {
    "slug": "kubai-icons",
    "name": "Kubai Icons",
    "category": "Design & Frontend",
    "maker": "kubai087",
-   "stars": 825,
+   "stars": 1618,
    "first_seen": "2026-11-03",
    "license": null,
-   "description": "Claude skill that draws dynamic icons in one consistent style, with hover motion or as static SVG."
+   "description": "An agent skill that draws animated icons in one consistent style, for Claude Code, Codex and other coding agents. Comes with 2,600+ open-source icons for React, Vue and SVG, and a website to browse them."
   },
   {
    "slug": "muse4ai",
    "name": "Muse4AI",
    "category": "Design & Frontend",
    "maker": "andrew-babo",
-   "stars": 808,
+   "stars": 746,
    "first_seen": "2026-11-04",
    "license": "MIT",
    "description": "Local Windows bridge that hands your Muse session to ChatGPT, Claude, Cursor, Codex or n8n over REST, MCP or OAuth so agents can make pictures and videos."
   },
   {
-   "slug": "sandbox-mcp",
-   "name": "sandbox-mcp",
-   "category": "Review & Testing",
-   "maker": "Scott Hanselman",
-   "stars": 428,
-   "first_seen": "2026-11-09",
+   "slug": "inkworks",
+   "name": "Inkworks",
+   "category": "Design & Frontend",
+   "maker": "m0h (Moh4696)",
+   "stars": 730,
+   "first_seen": "2026-11-27",
    "license": "MIT",
-   "description": "MCP server and CLI that automate Windows Sandbox, giving your coding agent fresh, throwaway Windows machines to test apps in."
+   "description": "Agent skill that has your coding agent build interactive 3D \"how it works\" pages drawn like an engineering sheet: light grey three.js parts with ink outlines, numbered drafting balloons and the machine running slowly enough to follow. Readers can pause, step one phase at a time, scrub a cycle chart, follow one part and orbit the camera. Everything is code (primitives and closed-form kinematics, no model files or generated video). Examples include a four-cylinder engine and a bike pump. Works with Claude Code, Codex, Cursor, Gemini CLI and OpenCode."
   },
   {
    "slug": "auto-ontology-mcp",
    "name": "auto-ontology-mcp",
    "category": "Memory & Context",
    "maker": "Minhyeong Yu",
-   "stars": 405,
+   "stars": 571,
    "first_seen": "2026-11-09",
    "license": "Apache-2.0",
    "description": "NVIDIA Auto Ontology's semantic layer plus a personal knowledge base as an MCP server for Claude, ChatGPT and other MCP clients, no LLM API key needed."
+  },
+  {
+   "slug": "sandbox-mcp",
+   "name": "sandbox-mcp",
+   "category": "Review & Testing",
+   "maker": "Scott Hanselman",
+   "stars": 501,
+   "first_seen": "2026-11-09",
+   "license": "MIT",
+   "description": "MCP server and CLI that automate Windows Sandbox, giving your coding agent fresh, throwaway Windows machines to test apps in."
+  },
+  {
+   "slug": "unprompted",
+   "name": "unprompted",
+   "category": "Design & Frontend",
+   "maker": "mocasus",
+   "stars": 477,
+   "first_seen": "2026-11-30",
+   "license": "MIT",
+   "description": "Anti-slop web design skill for AI coding agents: design rules, reference tokens and an automated UI linter that flags generic AI-template looks. Ships as a skill and as plugins for Codex, Claude Code and Cursor."
+  },
+  {
+   "slug": "phonedriver",
+   "name": "phonedriver",
+   "category": "Messaging & Remote",
+   "maker": "hridaya423",
+   "stars": 452,
+   "first_seen": "2026-11-13",
+   "license": "AGPL-3.0",
+   "description": "Lets Codex see and operate Android phones, emulators, the iOS Simulator and iPhones through a local MCP server and its skill, and asks you before any tap that pays."
   },
   {
    "slug": "ztd-charts",
    "name": "ztd charts",
    "category": "Design & Frontend",
    "maker": "junhan2",
-   "stars": 319,
+   "stars": 413,
    "first_seen": "2026-11-05",
    "license": "MIT",
    "description": "Library of 33 animated, accessible React charts in pure SVG, with a CLI and MCP server so AI agents can emit chart JSON specs."
-  },
-  {
-   "slug": "ru-marketplace-mcp",
-   "name": "ru-marketplace-mcp",
-   "category": "Agent Workflows",
-   "maker": "Vladimir-Human",
-   "stars": 189,
-   "first_seen": "2026-11-08",
-   "license": "MIT",
-   "description": "Read-only Codex plugin (`.codex-plugin/plugin.json`), MCP server, and 15 Agent Skills for buyer-side product search, cards, seller details, reviews, and cross-marketplace price comparison across 12 Russian and Chinese marketplaces and classifieds (Wildberries, Ozon, Yandex Market, Detsky Mir, Avito, AliExpress, Taobao, Megamarket, Lamoda, DNS, Citilink, and Cian real estate) with no API keys required."
-  },
-  {
-   "slug": "exza-remote",
-   "name": "EXZA Remote",
-   "category": "Messaging & Remote",
-   "maker": "EXZA",
-   "stars": 176,
-   "first_seen": "2026-11-04",
-   "license": null,
-   "description": "Hosted MCP service that connects ChatGPT, Claude and other assistants to your own Mac, Windows or Linux computer with secure device pairing."
-  },
-  {
-   "slug": "andon",
-   "name": "Andon",
-   "category": "Review & Testing",
-   "maker": "PrimeFoldTools",
-   "stars": 168,
-   "first_seen": "2026-11-07",
-   "license": "MIT",
-   "description": "Stop hooks that stop a coding agent from claiming \"done\" without proof, using a same-session verification log, warn or block mode, and a public defect ledger."
-  },
-  {
-   "slug": "strobe",
-   "name": "Strobe",
-   "category": "Review & Testing",
-   "maker": "Hona",
-   "stars": 161,
-   "first_seen": "2026-11-03",
-   "license": "MIT",
-   "description": "Agent-native CLI and MCP server that measures and explains performance for web pages, Electron apps, Bun/Node and any process."
   }
  ],
  "license_share_catalog": [
   [
    "MIT",
-   394
+   524
   ],
   [
    "No license file",
-   86
+   158
   ],
   [
    "Apache-2.0",
-   57
+   82
   ],
   [
    "AGPL-3.0",
-   7
-  ],
-  [
-   "MPL-2.0",
-   2
+   13
   ],
   [
    "GPL-3.0",
+   3
+  ],
+  [
+   "MPL-2.0",
    2
   ]
  ]

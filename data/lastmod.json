@@ -84,11 +84,11 @@
 "date": "2026-12-01"
 },
 "https://pickaplugin.com/changelog": {
-"sig": "d6336057e281f15e19aa",
+"sig": "83bd55c96da54bed34f7",
 "date": "2026-12-01"
 },
 "https://pickaplugin.com/compare": {
-"sig": "d09b3bcf751e5a248126",
+"sig": "8cb1bec3cf61019b5cf4",
 "date": "2026-12-01"
 },
 "https://pickaplugin.com/faq": {
@@ -3352,12 +3352,16 @@
 "date": "2026-11-22"
 },
 "https://pickaplugin.com/reports": {
-"sig": "ce65aee4c6c76386a23a",
-"date": "2026-11-16"
+"sig": "853be9c55ed2d4e731a9",
+"date": "2026-12-01"
 },
 "https://pickaplugin.com/reports/2026-11": {
-"sig": "da0df83a700caa59ec19",
-"date": "2026-11-16"
+"sig": "37e140193977c3dc8ab3",
+"date": "2026-12-01"
+},
+"https://pickaplugin.com/reports/2026-12": {
+"sig": "ee1b5eee78faf5ee3b4d",
+"date": "2026-12-01"
 },
 "https://pickaplugin.com/research/state-of-codex-plugins-2026": {
 "sig": "2791fe5c8c46e8034dfe",

@@ -1,0 +1,536 @@
+{
+ "month": "2026-12",
+ "as_of": "2026-12-01",
+ "generated": "2026-12-01",
+ "complete": false,
+ "baseline_commit": "4dcdfa6",
+ "baseline_date": "2026-11-30",
+ "catalog_start": 773,
+ "catalog_now": 787,
+ "new_count": 14,
+ "new_by_category": [
+  [
+   "Other",
+   5
+  ],
+  [
+   "Docs, Content & SEO",
+   2
+  ],
+  [
+   "Industry Tools",
+   2
+  ],
+  [
+   "Data & Backend",
+   2
+  ],
+  [
+   "Agent Workflows",
+   1
+  ],
+  [
+   "Messaging & Remote",
+   1
+  ],
+  [
+   "Memory & Context",
+   1
+  ]
+ ],
+ "catalog_by_category": [
+  [
+   "Agent Workflows",
+   141
+  ],
+  [
+   "Other",
+   105
+  ],
+  [
+   "Docs, Content & SEO",
+   100
+  ],
+  [
+   "Design & Frontend",
+   78
+  ],
+  [
+   "Memory & Context",
+   74
+  ],
+  [
+   "Industry Tools",
+   59
+  ],
+  [
+   "Review & Testing",
+   58
+  ],
+  [
+   "Messaging & Remote",
+   47
+  ],
+  [
+   "Data & Backend",
+   35
+  ],
+  [
+   "Security & Governance",
+   33
+  ],
+  [
+   "Deploy & DevOps",
+   33
+  ],
+  [
+   "Usage & Quotas",
+   24
+  ]
+ ],
+ "new_by_week": [
+  [
+   "2026-12-01",
+   14
+  ]
+ ],
+ "new_by_license": [
+  [
+   "MIT",
+   12
+  ],
+  [
+   "No license file",
+   2
+  ]
+ ],
+ "new_by_language": [
+  [
+   "n/a",
+   4
+  ],
+  [
+   "JavaScript",
+   3
+  ],
+  [
+   "Python",
+   2
+  ],
+  [
+   "Shell",
+   2
+  ],
+  [
+   "C#",
+   1
+  ],
+  [
+   "TypeScript",
+   1
+  ],
+  [
+   "Swift",
+   1
+  ]
+ ],
+ "new_by_packaging": [
+  [
+   "MCP server (mcp add)",
+   8
+  ],
+  [
+   "No install command in README",
+   4
+  ],
+  [
+   "Claude Code plugin",
+   2
+  ]
+ ],
+ "catalog_by_packaging": [
+  [
+   "No install command in README",
+   263
+  ],
+  [
+   "Claude Code plugin",
+   230
+  ],
+  [
+   "MCP server (mcp add)",
+   124
+  ],
+  [
+   "Codex plugin",
+   96
+  ],
+  [
+   "Skills (npx skills add)",
+   74
+  ]
+ ],
+ "new_with_stars": 12,
+ "new_median_stars": 5,
+ "pushed_7d": 353,
+ "pushed_30d": 547,
+ "live_with_push_data": 709,
+ "archived": 3,
+ "stars_tracked": 691,
+ "stars_total_start": 155688,
+ "stars_total_now": 157329,
+ "gained_any": 94,
+ "lost_any": 7,
+ "fastest_abs": [
+  {
+   "slug": "claude-seo",
+   "name": "claude-seo",
+   "category": "Docs, Content & SEO",
+   "maker": "AgriciDaniel",
+   "from": 33478,
+   "to": 33834,
+   "gain": 356,
+   "pct": 1.1
+  },
+  {
+   "slug": "captae",
+   "name": "Captae",
+   "category": "Other",
+   "maker": "Sol (sol1560)",
+   "from": 1499,
+   "to": 1633,
+   "gain": 134,
+   "pct": 8.9
+  },
+  {
+   "slug": "ratchet",
+   "name": "ratchet",
+   "category": "Review & Testing",
+   "maker": "thecsguy",
+   "from": 177,
+   "to": 302,
+   "gain": 125,
+   "pct": 70.6
+  },
+  {
+   "slug": "make-the-film",
+   "name": "make-the-film",
+   "category": "Docs, Content & SEO",
+   "maker": "James Dimachkie",
+   "from": 54,
+   "to": 150,
+   "gain": 96,
+   "pct": 177.8
+  },
+  {
+   "slug": "kubai-icons",
+   "name": "Kubai Icons",
+   "category": "Design & Frontend",
+   "maker": "kubai087",
+   "from": 1531,
+   "to": 1618,
+   "gain": 87,
+   "pct": 5.7
+  },
+  {
+   "slug": "traxagent",
+   "name": "TraxAgent",
+   "category": "Usage & Quotas",
+   "maker": "TraxAgent",
+   "from": 171,
+   "to": 253,
+   "gain": 82,
+   "pct": 48.0
+  },
+  {
+   "slug": "claude-code-skills",
+   "name": "Claude Code Skills",
+   "category": "Agent Workflows",
+   "maker": "alirezarezvani",
+   "from": 30685,
+   "to": 30750,
+   "gain": 65,
+   "pct": 0.2
+  },
+  {
+   "slug": "nightshift",
+   "name": "Nightshift",
+   "category": "Other",
+   "maker": "orwa-mahmoud",
+   "from": 531,
+   "to": 592,
+   "gain": 61,
+   "pct": 11.5
+  },
+  {
+   "slug": "inkworks",
+   "name": "Inkworks",
+   "category": "Design & Frontend",
+   "maker": "m0h (Moh4696)",
+   "from": 679,
+   "to": 730,
+   "gain": 51,
+   "pct": 7.5
+  },
+  {
+   "slug": "open-robotics-plugin",
+   "name": "Open Robotics Plugin",
+   "category": "Industry Tools",
+   "maker": "eust-w",
+   "from": 166,
+   "to": 215,
+   "gain": 49,
+   "pct": 29.5
+  }
+ ],
+ "fastest_pct": [
+  {
+   "slug": "make-the-film",
+   "name": "make-the-film",
+   "category": "Docs, Content & SEO",
+   "maker": "James Dimachkie",
+   "from": 54,
+   "to": 150,
+   "gain": 96,
+   "pct": 177.8
+  },
+  {
+   "slug": "ratchet",
+   "name": "ratchet",
+   "category": "Review & Testing",
+   "maker": "thecsguy",
+   "from": 177,
+   "to": 302,
+   "gain": 125,
+   "pct": 70.6
+  },
+  {
+   "slug": "tau-scout",
+   "name": "Tau Scout",
+   "category": "Industry Tools",
+   "maker": "Tau",
+   "from": 46,
+   "to": 74,
+   "gain": 28,
+   "pct": 60.9
+  },
+  {
+   "slug": "traxagent",
+   "name": "TraxAgent",
+   "category": "Usage & Quotas",
+   "maker": "TraxAgent",
+   "from": 171,
+   "to": 253,
+   "gain": 82,
+   "pct": 48.0
+  },
+  {
+   "slug": "job-agent",
+   "name": "job-agent",
+   "category": "Agent Workflows",
+   "maker": "kevin-2023-code",
+   "from": 26,
+   "to": 37,
+   "gain": 11,
+   "pct": 42.3
+  },
+  {
+   "slug": "open-robotics-plugin",
+   "name": "Open Robotics Plugin",
+   "category": "Industry Tools",
+   "maker": "eust-w",
+   "from": 166,
+   "to": 215,
+   "gain": 49,
+   "pct": 29.5
+  },
+  {
+   "slug": "browser-hands",
+   "name": "Browser Hands",
+   "category": "Agent Workflows",
+   "maker": "214140846",
+   "from": 39,
+   "to": 49,
+   "gain": 10,
+   "pct": 25.6
+  },
+  {
+   "slug": "poe2brain",
+   "name": "poe2brain",
+   "category": "Industry Tools",
+   "maker": "Lifan",
+   "from": 138,
+   "to": 160,
+   "gain": 22,
+   "pct": 15.9
+  },
+  {
+   "slug": "caldrin-search",
+   "name": "Caldrin Search",
+   "category": "Docs, Content & SEO",
+   "maker": "Caldrin",
+   "from": 260,
+   "to": 301,
+   "gain": 41,
+   "pct": 15.8
+  },
+  {
+   "slug": "nightshift",
+   "name": "Nightshift",
+   "category": "Other",
+   "maker": "orwa-mahmoud",
+   "from": 531,
+   "to": 592,
+   "gain": 61,
+   "pct": 11.5
+  }
+ ],
+ "notable_new": [
+  {
+   "slug": "macremote",
+   "name": "MacRemote",
+   "category": "Messaging & Remote",
+   "maker": "Federico Viticci",
+   "stars": 251,
+   "first_seen": "2026-12-01",
+   "license": "MIT",
+   "description": "Free, open-source Mac app by Federico Viticci (MacStories) that shares the tools you pick on your Mac with cloud AI apps like ChatGPT, Claude and others over MCP. It contains an MCP server that exposes chosen command-line tools, your existing local MCP servers (imported from Claude Desktop, Claude Code, Codex, Cursor, VS Code) and your skills through a permission-based Cloudflare tunnel, at a random link or your own domain. You approve every app that connects, switch each tool on or off, and anything that changes something asks first and shows the exact command. Supports skills, tasks, file uploads and MCP Apps."
+  },
+  {
+   "slug": "claude-ready",
+   "name": "claude-ready",
+   "category": "Agent Workflows",
+   "maker": "shifulegend",
+   "stars": 119,
+   "first_seen": "2026-12-01",
+   "license": "MIT",
+   "description": "One manual Claude Code skill (/claude-ready) that audits a repository and sets up a lean CLAUDE.md, path-scoped .claude/rules/ and .claude/settings.json permissions and hooks. The first pass is read-only (git status, manifests, CI, existing Claude config); it proposes changes before writing and covers only the repo setup and config audits you would otherwise repeat on every project. Installs globally, per repo or as a symlink."
+  },
+  {
+   "slug": "clean-your-phone",
+   "name": "Clean Your Phone",
+   "category": "Other",
+   "maker": "Marco Sajeva",
+   "stars": 110,
+   "first_seen": "2026-12-01",
+   "license": "MIT",
+   "description": "Claude Code skill that acts as a patient phone technician for debloating Android phones over adb, with no root. It interviews you about who uses the phone, backs up, scans every package, explains each app in plain words with a keep or remove recommendation and risk, removes only what you approve (pm uninstall --user 0) and logs every change with a one-command restore. Also offers a guided privacy review for iPhone. English and Italian."
+  },
+  {
+   "slug": "marmalade",
+   "name": "Marmalade",
+   "category": "Docs, Content & SEO",
+   "maker": "Alex Comeau",
+   "stars": 69,
+   "first_seen": "2026-12-01",
+   "license": "MIT",
+   "description": "Open-source AEO/GEO tracker: asks ChatGPT, Gemini, Perplexity and four other AI engines the questions your buyers ask (through their APIs), stores every answer on your machine, shows which brands they recommend and how they describe you, and gives you a ranked plan of pages to write or fix. Ships an MCP server and a Claude Code / Codex plugin with /marmalade:setup and /marmalade:report commands. You pay only for the API calls (the README estimates about $4.80 a month for 50 weekly questions on six engines)."
+  },
+  {
+   "slug": "datawrapper-mcp-v2",
+   "name": "Datawrapper MCP V2",
+   "category": "Data & Backend",
+   "maker": "Jonathan Hornung",
+   "stars": 8,
+   "first_seen": "2026-12-01",
+   "license": "MIT",
+   "description": "Community hosted MCP server (not affiliated with Datawrapper GmbH) that lets Claude, ChatGPT, Cursor and other assistants create, style, preview and publish Datawrapper charts, maps and tables. Covers all 25 chart types, choropleth and locator maps with 4,700+ searchable basemaps, one-call finished charts with a PNG preview, skills over MCP and an interactive chart viewer (MCP App). Validates before calling the API; publishing and deleting need confirmation. Needs a free Datawrapper account and API token."
+  },
+  {
+   "slug": "agentcut",
+   "name": "AgentCut",
+   "category": "Docs, Content & SEO",
+   "maker": "Amir Shneider",
+   "stars": 5,
+   "first_seen": "2026-12-01",
+   "license": "MIT",
+   "description": "Free, open-source screen recorder built for AI agents, for macOS and Windows. Its MCP server lets Claude Code and other MCP clients start a recording, mark steps and stop, then get back a finished video with zooms and captions plus a written step-by-step guide. Re-renders the same take in 16:9, 9:16 or 1:1, drops browser chrome, records a display, window, app or USB iPhone, and ships 10 brandable templates. Typed text is never stored and nothing leaves your machine."
+  },
+  {
+   "slug": "amazon-listing-kit",
+   "name": "amazon-listing-kit",
+   "category": "Industry Tools",
+   "maker": "Evan (Eluvana)",
+   "stars": 1,
+   "first_seen": "2026-12-01",
+   "license": "MIT",
+   "description": "Local agent skill plus MCP server for Amazon product listing images. Checks a main image against six Amazon rules (resolution, square ratio, format and size, pure white RGB 255 background, 85% product fill, edges), fixes off-white backdrops and reframes to 2000x2000, and with the optional studio extra cuts the product out with a local ONNX model and renders infographic, dimensions, detail, in-box and comparison slots. No generative-model API key, database or billing."
+  },
+  {
+   "slug": "webmcp-gate",
+   "name": "WebMCP Gate",
+   "category": "Memory & Context",
+   "maker": "hon2be",
+   "stars": 1,
+   "first_seen": "2026-12-01",
+   "license": "MIT",
+   "description": "Lets Codex use the tools of a logged-in browser tab through a local relay with a per-session pairing code, while approval for risky actions stays in the page."
+  },
+  {
+   "slug": "lantern-promos",
+   "name": "Lantern Promos",
+   "category": "Other",
+   "maker": "Lantern",
+   "stars": 0,
+   "first_seen": "2026-12-01",
+   "license": "MIT",
+   "description": "Remote MCP server and Claude plugin that finds validated discount codes and sale prices while you shop, for stores like Nike, Target, Wayfair, Patagonia and many more. Add it to ChatGPT, Claude, Perplexity or other assistants and ask for working codes before you check out. Free."
+  },
+  {
+   "slug": "perch-texas-mcp",
+   "name": "Perch Texas MCP",
+   "category": "Industry Tools",
+   "maker": "Perch Texas",
+   "stars": null,
+   "first_seen": "2026-12-01",
+   "license": null,
+   "description": "Free, read-only remote MCP server from Perch Texas over Texas state government data: bills and resolutions for the current legislature, votes, the state budget, departments, representatives and county-level census data. 19 tools return structured JSON with a sources block (document, URL and as-of date) behind every value, and the server stays descriptive rather than taking sides. No sign-up or key; a per-client fair-use rate limit applies. Beta."
+  },
+  {
+   "slug": "restosignals",
+   "name": "RestoSignals",
+   "category": "Other",
+   "maker": "paperandbeyond23-gif",
+   "stars": 0,
+   "first_seen": "2026-12-01",
+   "license": "MIT",
+   "description": "Hosted MCP server and skill for US restaurants and bars 1-6 months before they open: liquor-license, food-permit and business filings fused into one venue, scored 0-100, with owner contact from the filings, plus liquor-license lookup."
+  },
+  {
+   "slug": "sonnaru",
+   "name": "Sonnaru",
+   "category": "Other",
+   "maker": "angelon000",
+   "stars": 0,
+   "first_seen": "2026-12-01",
+   "license": "MIT",
+   "description": "Find people in Korea for the parts of AI work that need a human, such as native Korean review of AI-generated text, through Sonnaru's hosted read-only MCP server (three tools, no sign-in, no orders or payments) and a Korean text self-check skill."
+  }
+ ],
+ "license_share_catalog": [
+  [
+   "MIT",
+   524
+  ],
+  [
+   "No license file",
+   158
+  ],
+  [
+   "Apache-2.0",
+   82
+  ],
+  [
+   "AGPL-3.0",
+   13
+  ],
+  [
+   "GPL-3.0",
+   3
+  ],
+  [
+   "MPL-2.0",
+   2
+  ]
+ ]
+}
