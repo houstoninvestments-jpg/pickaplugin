@@ -1047,3 +1047,55 @@ No pressure, the free listing stays either way. If anything on the page is wrong
 Not interested? Just reply "no" and I won't follow up.
 
 Aaron
+
+## 2026-12-02
+
+Cold featured pitching is paused (Nov 21), so these are drafts only. Nothing sent.
+
+### 1. ChatCut, ChatCut (score 4.7), NOT SENT
+To: team@chatcut.io (listed on chatcut.io)
+Subject: ChatCut is listed on PickAPlugin
+
+Hi ChatCut team,
+
+Saw the agent plugin getting regular updates. Letting Codex, ChatGPT and Claude Code edit real footage while the media stays on the user's machine is a smart split. I added ChatCut to PickAPlugin as a free listing: https://pickaplugin.com/p/chatcut
+
+Honest heads-up: we're a young directory and traffic is still modest. If extra placement is ever useful, a founding featured spot (homepage, top of Docs, Content & SEO, and a newsletter mention) is $29/mo for life instead of the usual $49, first week free, cancel anytime. 0 of 10 founding spots are taken: https://buy.stripe.com/7sY6oG0A9bUbdX7eW1cQU06
+
+No pressure, the free listing stays either way. If anything on the page is off, reply and I'll fix it.
+
+Not interested? Just reply "no" and I won't follow up.
+
+Aaron
+
+### 2. Jordan Gibbs, Hyperresearch (score 4.7), NOT SENT
+To: support@hyperresearch.ai (listed on hyperresearch.ai)
+Subject: Hyperresearch is on PickAPlugin
+
+Hi Jordan,
+
+Saw Hyperresearch now runs in Codex too. The cite-checker that verifies every citation before the report ships is the part I wish more research agents had. I listed it on PickAPlugin for free: https://pickaplugin.com/p/hyperresearch
+
+I'll be straight: the directory is new and traffic is still small, so think of this as a cheap extra placement, not a big-reach play. A founding featured spot (homepage, top of Agent Workflows, and a newsletter mention) is $29/mo for life instead of $49, first week free, cancel anytime. 0 of 10 founding spots are taken: https://buy.stripe.com/7sY6oG0A9bUbdX7eW1cQU06
+
+Totally optional, the listing stays either way. Happy to change the description if you'd put it differently.
+
+Not interested? Just reply "no" and I won't follow up.
+
+Aaron
+
+### 3. Jam, OpenAEO (score 4.3), NOT SENT
+To: no public email found (spreadjam.com shows none; X @wespreadjam, launch post by @jia_seed). Cold DMs are off, so this one needs a public contact route or Aaron's call before it can go anywhere.
+Subject: OpenAEO is listed on PickAPlugin
+
+Hi Jam team,
+
+Saw the OpenAEO launch. An AEO audit that separates mentions from actual recommendations, and checks AI answers against your live pricing, is a genuinely useful free skill. I added it to PickAPlugin as a free listing: https://pickaplugin.com/p/openaeo
+
+Honest heads-up: the directory is young and traffic is still modest. If it's ever useful, a founding featured spot (homepage, top of Docs, Content & SEO, and a newsletter mention) is $29/mo for life instead of $49, first week free, cancel anytime. 0 of 10 founding spots are taken: https://buy.stripe.com/7sY6oG0A9bUbdX7eW1cQU06
+
+No pressure, the free listing stays either way. If anything on the page is wrong, reply and I'll fix it.
+
+Not interested? Just reply "no" and I won't follow up.
+
+Aaron
