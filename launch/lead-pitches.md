@@ -1099,3 +1099,55 @@ No pressure, the free listing stays either way. If anything on the page is wrong
 Not interested? Just reply "no" and I won't follow up.
 
 Aaron
+
+## 2026-12-03
+
+Cold featured pitching is paused (Nov 21), so these are drafts only. Nothing sent.
+
+### 1. Skyhook, Radar (score 4.7), NOT SENT
+To: contact@radarhq.io (listed on radarhq.io)
+Subject: Radar is listed on PickAPlugin
+
+Hi Radar team,
+
+Saw the MCP server in Radar getting attention this week. Giving an agent the same read-only cluster view a person sees, from one binary with nothing installed in the cluster, is a really clean setup. I added Radar to PickAPlugin as a free listing: https://pickaplugin.com/p/radar
+
+Honest heads-up: we're a young directory and traffic is still modest. If extra placement is ever useful, a founding featured spot (homepage, top of Deploy & DevOps, and a newsletter mention) is $29/mo for life instead of the usual $49, first week free, cancel anytime. 0 of 10 founding spots are taken: https://buy.stripe.com/7sY6oG0A9bUbdX7eW1cQU06
+
+No pressure, the free listing stays either way. If anything on the page is off, reply and I'll fix it.
+
+Not interested? Just reply "no" and I won't follow up.
+
+Aaron
+
+### 2. Paolo Ronco, OrbitPage for ChatGPT (score 4.0), NOT SENT
+To: contact@orbitpage.com (listed on orbitpage.com)
+Subject: OrbitPage for ChatGPT is on PickAPlugin
+
+Hi Paolo,
+
+Congrats on getting OrbitPage into ChatGPT. The preview-then-approve step before anything gets published is exactly how I'd want an AI touching my website. I listed it on PickAPlugin for free: https://pickaplugin.com/p/orbitpage-for-chatgpt
+
+I'll be straight: the directory is new and traffic is still small, so think of this as a cheap extra placement, not a big-reach play. A founding featured spot (homepage, top of Docs, Content & SEO, and a newsletter mention) is $29/mo for life instead of $49, first week free, cancel anytime. 0 of 10 founding spots are taken: https://buy.stripe.com/7sY6oG0A9bUbdX7eW1cQU06
+
+Totally optional, the listing stays either way. Happy to change the description if you'd put it differently.
+
+Not interested? Just reply "no" and I won't follow up.
+
+Aaron
+
+### 3. Artificial Studio, Artificial Studio MCP (score 3.7), NOT SENT
+To: (no public email found; X @ArtificialStudi or the site's contact route)
+Subject: Artificial Studio MCP is listed on PickAPlugin
+
+Hi Artificial Studio team,
+
+Saw you landed in the ChatGPT plugin directory this week, congrats. Having images, video, music and 3D behind one MCP connection is handy for anyone who bounces between models. I added it to PickAPlugin as a free listing: https://pickaplugin.com/p/artificial-studio-mcp
+
+Honest heads-up: we're a young directory and traffic is still modest. If extra placement is ever useful, a founding featured spot (homepage, top of Docs, Content & SEO, and a newsletter mention) is $29/mo for life instead of the usual $49, first week free, cancel anytime. 0 of 10 founding spots are taken: https://buy.stripe.com/7sY6oG0A9bUbdX7eW1cQU06
+
+No pressure, the free listing stays either way. If anything on the page is off, let me know and I'll fix it.
+
+Not interested? Just say "no" and I won't follow up.
+
+Aaron
