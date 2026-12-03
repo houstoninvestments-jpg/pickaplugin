@@ -3120,5 +3120,27 @@
   "type": "submission-reply",
   "status": "sent",
   "id": "01a2394c-12b7-7a26-8916-f24d0e4aecbe"
+ },
+ {
+  "key": "submission-reply-copantry-category",
+  "to": "info@copantry.com",
+  "email": "info@copantry.com",
+  "subject": "Re: CoPantry is listed on PickAPlugin",
+  "time": "2026-12-02T20:42:02",
+  "date": "2026-12-02",
+  "type": "submission-reply",
+  "status": "sent",
+  "id": "01a239c7-c208-73a1-aecf-b80b8914d780"
+ },
+ {
+  "key": "submission-reply-revenue-scout",
+  "to": "josef@akii.com",
+  "email": "josef@akii.com",
+  "subject": "Re: Revenue Scout Codex plugin submission",
+  "time": "2026-12-02T20:42:02",
+  "date": "2026-12-02",
+  "type": "submission-reply",
+  "status": "sent",
+  "id": "01a239c7-c250-7288-9960-d7c6713d0299"
  }
 ]

@@ -219,6 +219,12 @@
   "link_missing": true,
   "link_checked": "2026-11-22"
  },
+ "improvado": {
+  "description": "Codex plugin and hosted MCP server from Improvado that connects an authorized Improvado workspace so you can ask about marketing data already connected there, including ads, analytics and CRM sources. The plugin adds marketing analytics skills for work such as cross-channel reporting, daily performance, creative reviews and paid-media audits. Sign in with Improvado OAuth; your workspace permissions determine which data you can access. An Improvado account is required. The MCP server is hosted by Improvado. Standard accounts use https://report.improvado.io/experimental/agent/api/mcp-customer/v1/invoke; organizations on a custom domain should use that domain instead.",
+  "install": "An Improvado account is required. Sign in with OAuth; no key to paste.\n\nCodex plugin:\ncodex plugin marketplace add tekliner/improvado-agentic-frameworks-and-skills --ref master\ncodex plugin add improvado-agentic-frameworks-and-skills@improvado\n\nOr in the Codex app: Plugins, add a plugin, Source tekliner/improvado-agentic-frameworks-and-skills, Git ref master, then install.\n\nClaude Code:\nclaude mcp add --transport http improvado https://report.improvado.io/experimental/agent/api/mcp-customer/v1/invoke/\n\nThen complete the Improvado sign-in prompt.\n\nHosted MCP:\nhttps://report.improvado.io/experimental/agent/api/mcp-customer/v1/invoke\n\nIf your organization uses a custom Improvado domain, use that domain in the URL instead of report.improvado.io. See https://improvado.io/docs-section-topic/improvado-mcp.",
+  "homepage": "https://improvado.io",
+  "docs": "https://improvado.io/docs-section-topic/improvado-mcp"
+ },
  "inkdrop-mcp-server": {
   "about": "A Model Context Protocol server for the Inkdrop Local HTTP Server API. Installation Since MCP servers run over stdio, debugging can be challenging. For the best debugging experience, we strongly recommend using the MCP Inspector.",
   "docs": "https://docs.inkdrop.app/reference/mcp-server"

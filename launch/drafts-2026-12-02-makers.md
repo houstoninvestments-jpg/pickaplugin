@@ -1,6 +1,6 @@
 # PickAPlugin drafts, 2 Dec 2026
 
-Maker-submission replies. The five 2 Dec drafts below were SENT 2 Dec 2026 ~4:26 PM PT from PickAPlugin <hello@pickaplugin.com>, no Cc. The inbox did not expose an RFC Message-ID, so the replies were not threaded. The Revenue Scout draft in section C is NOT SENT and needs a separate OK from Aaron.
+Maker-submission replies. The five 2 Dec drafts below were SENT 2 Dec 2026 ~4:26 PM PT from PickAPlugin <hello@pickaplugin.com>, no Cc. The inbox did not expose an RFC Message-ID, so the replies were not threaded. Sections C and D were SENT Dec 2 ~6:42 PM PT from PickAPlugin <hello@pickaplugin.com>, no Cc, after Aaron approved both. The inbox did not expose an RFC Message-ID, so the replies were not threaded.
 
 ## A. "You're listed" notes
 
@@ -86,9 +86,9 @@ Sorry to be a no on this one. Thanks for checking first.
 
 Aaron, PickAPlugin
 
-## C. Revenue Scout (NOT SENT, needs a separate OK from Aaron)
+## C. Revenue Scout (SENT Dec 2 ~6:42 PM PT, Resend 01a239c7-c250-7288-9960-d7c6713d0299)
 
-### 6. Revenue Scout (new listing, Josef Holm)
+### 6. Revenue Scout (SENT Dec 2 ~6:42 PM PT, Resend 01a239c7-c250-7288-9960-d7c6713d0299)
 To: Josef Holm <josef@akii.com>
 Subject: Re: Revenue Scout Codex plugin submission
 
@@ -104,9 +104,9 @@ If you want a free badge for the README or the docs, paste this in:
 
 Aaron, PickAPlugin
 
-## D. CoPantry category move (NOT SENT, needs a separate OK from Aaron)
+## D. CoPantry category move (SENT Dec 2 ~6:42 PM PT, Resend 01a239c7-c208-73a1-aecf-b80b8914d780)
 
-### 7. CoPantry category move
+### 7. CoPantry category move (SENT Dec 2 ~6:42 PM PT, Resend 01a239c7-c208-73a1-aecf-b80b8914d780)
 To: CoPantry <info@copantry.com>
 Subject: Re: CoPantry is listed on PickAPlugin
 
