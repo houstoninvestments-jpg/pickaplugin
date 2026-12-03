@@ -1,6 +1,6 @@
 # PickAPlugin drafts, 2 Dec 2026
 
-Maker-submission replies. The five 2 Dec drafts below were SENT 2 Dec 2026 ~4:26 PM PT from PickAPlugin <hello@pickaplugin.com>, no Cc. The inbox did not expose an RFC Message-ID, so the replies were not threaded. Sections C and D were SENT Dec 2 ~6:42 PM PT from PickAPlugin <hello@pickaplugin.com>, no Cc, after Aaron approved both. The inbox did not expose an RFC Message-ID, so the replies were not threaded.
+Maker-submission replies. The five 2 Dec drafts below were SENT 2 Dec 2026 ~4:26 PM PT from PickAPlugin <hello@pickaplugin.com>, no Cc. The inbox did not expose an RFC Message-ID, so the replies were not threaded. Sections C and D were SENT Dec 2 ~6:42 PM PT from PickAPlugin <hello@pickaplugin.com>, no Cc, after Aaron approved both. Section E (Improvado you're-listed, Maksim) was SENT Dec 2 ~6:44 PM PT from PickAPlugin <hello@pickaplugin.com>, no Cc, under Aaron's Dec 2 standing rule, after https://pickaplugin.com/p/improvado returned 200. The inbox did not expose an RFC Message-ID, so the replies were not threaded.
 
 ## A. "You're listed" notes
 
@@ -119,3 +119,26 @@ You're right that Industry Tools was not the best fit. We don't have a food, lif
 If anything else should change, just reply.
 
 Aaron, PickAPlugin
+
+---
+
+## E. Improvado listing reply (SENT Dec 2 ~6:45 PM PT)
+
+From: PickAPlugin <hello@pickaplugin.com>
+To: Maksim <maksim.komiakov@improvado.io>
+Subject: Re: Free catalog submission: Improvado Codex plugin
+Cc: none
+Resend: 01a239ca-53b2-7bdd-b6f5-c660aaf168c2
+
+Hi Maksim,
+
+Improvado is listed on PickAPlugin: https://pickaplugin.com/p/improvado
+
+I used the official Codex plugin install and the hosted MCP from your docs. If anything on the page should be tweaked, just reply and I'll fix it.
+
+If you want a free badge for the README or the docs, paste this in:
+
+[![Improvado PickAPlugin](https://pickaplugin.com/badge/improvado.svg)](https://pickaplugin.com/p/improvado)
+
+Aaron, PickAPlugin
+
