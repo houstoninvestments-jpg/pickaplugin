@@ -3164,5 +3164,16 @@
   "type": "submission-reply",
   "status": "sent",
   "id": "01a23ace-515f-7a7a-a6d6-70c689b899b1"
+ },
+ {
+  "key": "submission-reply-improvado-hosts",
+  "to": "maksim.komiakov@improvado.io",
+  "email": "maksim.komiakov@improvado.io",
+  "subject": "Re: Free catalog submission: Improvado Codex plugin",
+  "time": "2026-12-03T12:07:19",
+  "date": "2026-12-03",
+  "type": "submission-reply",
+  "status": "sent",
+  "id": "01a23d16-e1eb-74b5-a5c0-55212cbed090"
  }
 ]
