@@ -233,6 +233,13 @@
   "about": "For a team (ChatGPT Business or Enterprise), by a workspace admin: Then each member opens Plugins → Jirav → Install, and restarts the ChatGPT app.",
   "homepage": "https://www.jirav.com"
  },
+ "jiwei": {
+  "description": "Pixel-particle effects library with a headless stdio MCP server. The MCP tools can list and describe 12 effects, simulate frames without opening a browser, and rotate a color's hue. Real pixel rendering still uses the browser library in jiwei.js. Published on npm as @zongyuanroot/jiwei and on the official MCP Registry as io.github.tanbopiao/jiwei. MIT licensed. Node 16 or later is required; the MCP entry recommends Node 18 or later.",
+  "install": "npx -y @zongyuanroot/jiwei\n\nOr, after cloning the repo:\nnode jiwei-mcp.mjs\n\nThe package binary is jiwei-mcp. Listed on the official MCP Registry as io.github.tanbopiao/jiwei.",
+  "homepage": "https://www.huodouai.com",
+  "docs": "https://github.com/tanbopiao/jiwei#readme",
+  "category": "Design & Frontend"
+ },
  "kachilu-browser": {
   "about": "Kachilu-browser is an anti-bot-aware browser automation CLI for AI agents such as Codex and Claude. The LLM detects it through the SKILL and hands off completion automatically. When reCAPTCHA v2/v3 or Cloudflare Turnstile appears, kachilu-browser detects the challenge and routes completion through the local CLI/browser flow."
  },
@@ -313,6 +320,13 @@
  "pdf-monster": {
   "link_missing": true,
   "link_checked": "2026-11-22"
+ },
+ "pialuo": {
+  "description": "Stdio MCP server and CLI that fetches a web page, prunes boilerplate by text density, and returns LLM-friendly Markdown, or extracts structured JSON with a CSS-selector schema. Written in Python with the standard library only: no browser, no JavaScript runtime, and no proxy rotation. Robots.txt is checked by default. The tools are fetch_page and extract_structured. Published on PyPI as pialuo and on the official MCP Registry as io.github.tanbopiao/pialuo. MIT licensed.",
+  "install": "uvx --from pialuo pialuo-mcp\n\nOr:\npip install pialuo\nthen run pialuo-mcp\n\nThe CLI is also available as: pialuo <url>\n\nListed on the official MCP Registry as io.github.tanbopiao/pialuo.",
+  "homepage": "https://www.huodouai.com",
+  "docs": "https://github.com/tanbopiao/pialuo#readme",
+  "category": "Data & Backend"
  },
  "pmc": {
   "about": "Turns approved project knowledge into private, portable Markdown inside your Obsidian vault. Yesterday's Codex task learned why an architecture was chosen, which requirement cannot change, what failed in production, and what should happen next. A new task usually starts without that context.",
@@ -402,6 +416,13 @@
   "about": "Codex plugins are installed from the plugin directory in the app or CLI. In the CLI, open the plugin list with: For this local plugin, use the local plugin layout described by the Codex plugin manifest and marketplace conventions.",
   "homepage": "https://synta.io"
  },
+ "tanze": {
+  "description": "Stdio MCP server and CLI that plans a research question, searches Bing's public web results, fetches page text, and writes a sourced Markdown report. The one MCP tool is research. Written in Python with the standard library only and published on PyPI as tanze (official MCP Registry name io.github.tanbopiao/tanze). An OpenAI-compatible API key is required via the TANZE_LLM_KEY environment variable. Optional: TANZE_LLM_BASE, TANZE_LLM_MODEL and TANZE_FETCH_LIMIT. There is no headless browser, so pages that need JavaScript may yield only a search snippet. MIT licensed.",
+  "install": "An OpenAI-compatible API key is required. Set TANZE_LLM_KEY in the environment. Optional: TANZE_LLM_BASE, TANZE_LLM_MODEL and TANZE_FETCH_LIMIT.\n\nuvx --from tanze tanze-mcp\n\nOr:\npip install tanze\nthen run tanze-mcp\n\nListed on the official MCP Registry as io.github.tanbopiao/tanze.",
+  "homepage": "https://www.huodouai.com",
+  "docs": "https://github.com/tanbopiao/tanze#readme",
+  "category": "Agent Workflows"
+ },
  "teaching-skills": {
   "about": "Codex-native packaging of the Teaching Skills suite — the full university teaching lifecycle (design → build → assess → deliver → reflect → improve) for OpenAI Codex CLI. This is the sibling Codex distribution of Teaching Skills for Claude Code.",
   "description": "Codex-native packaging of the Teaching Skills suite — the full university teaching lifecycle (design → build → assess → deliver → reflect → improve) for OpenAI Codex CLI."
@@ -453,6 +474,13 @@
   "about": "Набор навыков и серверов MCP для работы с Яндекс Директом из Claude Code и Codex. Агент с этим набором читает кабинет, собирает спрос в Wordstat и выдачу конкурентов, разбирает поисковые запросы и площадки РСЯ, готовит сборку кампаний и вносит правки в кабинет — только по вашему явному разрешению и с проверкой результата. Всё, что нужно для старта, — аккаунт Яндекса с доступом к Директу.",
   "description": "GitHub-ready Codex plugin bundle for Yandex Direct, Wordstat, Metrika, Roistat, Audiences, and Yandex Search API workflows.",
   "install": "/plugin install yandex-direct-for-all --marketplace nebelov/yandex-direct-for-all"
+ },
+ "zifu-memory": {
+  "description": "Local stdio MCP server for agent memory: an append-only event log with fingerprinted snapshots, replay to a point in time, scoped access (session, user, agent or org) and contract-governed facts. The write path rejects credentials, one-time codes, phone numbers and ID numbers. Data stays in ZIFU_HOME, which defaults to ~/.zifu. Published on PyPI as zifu-memory and on the official MCP Registry as io.github.tanbopiao/zifu-memory. The GitHub repository is dual-licensed AGPL-3.0 (default) or commercial.",
+  "install": "pip install zifu-memory\nthen run zifu-mcp\n\nOr:\nuvx --from zifu-memory zifu-mcp\n\nOptional: set ZIFU_HOME (defaults to ~/.zifu).\n\nListed on the official MCP Registry as io.github.tanbopiao/zifu-memory.",
+  "homepage": "https://www.huodouai.com",
+  "docs": "https://github.com/tanbopiao/zifu-memory#readme",
+  "category": "Memory & Context"
  },
  "zotero-research-tools": {
   "about": "Public Codex plugin for searching, reading, summarizing, citing, and organizing Zotero library items through Zotero MCP."
