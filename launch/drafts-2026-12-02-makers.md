@@ -1,10 +1,10 @@
-# PickAPlugin drafts, 2 Dec 2026 (NOT SENT)
+# PickAPlugin drafts, 2 Dec 2026
 
-Maker-submission replies only. No featured pitch. Waiting on Aaron's OK before anything goes out from hello@pickaplugin.com.
+Maker-submission replies. The five 2 Dec drafts below were SENT 2 Dec 2026 ~4:26 PM PT from PickAPlugin <hello@pickaplugin.com>, no Cc. The inbox did not expose an RFC Message-ID, so the replies were not threaded. The Revenue Scout draft in section C is NOT SENT and needs a separate OK from Aaron.
 
 ## A. "You're listed" notes
 
-### 1. Left Unsaid Site Information (new)
+### 1. Left Unsaid Site Information (SENT Dec 2 ~4:26 PM PT, Resend 01a2394c-112a-7f34-b99f-fa9cd06d2e6d)
 To: David Bykerk <davidbykerk@gmail.com>
 Subject: Re: Free catalog submission - Left Unsaid Site Information MCP
 
@@ -20,7 +20,7 @@ If you want a free badge for the README or the docs, paste this in:
 
 Aaron, PickAPlugin
 
-### 2. LogBrew (new)
+### 2. LogBrew (SENT Dec 2 ~4:26 PM PT, Resend 01a2394c-11a0-7291-946c-58db445adc6f)
 To: LogBrew <hello@logbrew.co>
 Subject: Re: Plugin submission: LogBrew error monitoring for Codex
 
@@ -36,7 +36,7 @@ If you want a free badge for the README or the docs, paste this in:
 
 Aaron, PickAPlugin
 
-### 3. CoPantry (new)
+### 3. CoPantry (SENT Dec 2 ~4:26 PM PT, Resend 01a2394c-120e-7b8d-a106-5315c5796864)
 To: CoPantry <info@copantry.com>
 Subject: Re: Plugin listing: CoPantry
 
@@ -52,7 +52,7 @@ If you want a free badge for the README or the docs, paste this in:
 
 Aaron, PickAPlugin
 
-### 4. BatchData (already listed Nov 22; Ivo followed up Dec 2)
+### 4. BatchData (SENT Dec 2 ~4:26 PM PT, Resend 01a2394c-127a-793f-a88b-3f568e3712fd)
 To: Ivo Draginov <ivodraginov@batchservice.com>
 Subject: Re: PITCH: BatchData plugin and MCP server listing request
 
@@ -72,7 +72,7 @@ Aaron, PickAPlugin
 
 ## B. Declines
 
-### 5. Graviola (skipped: people-search / contact-data, same class as the lead-finder people-data skip)
+### 5. Graviola (SENT Dec 2 ~4:26 PM PT, Resend 01a2394c-12b7-7a26-8916-f24d0e4aecbe)
 To: Toni Giorgio <toni@graviola.dev>
 Subject: Re: Free directory review: Graviola hosted MCP server by Heuv Technologies
 
@@ -83,5 +83,23 @@ Thanks for writing in about Graviola, and for the official site, docs and repo.
 We're not listing people-search or contact-data tools in the catalog right now, so I don't have a listing to add for Graviola. Hosted MCP servers in general are in scope when the product itself is a fit.
 
 Sorry to be a no on this one. Thanks for checking first.
+
+Aaron, PickAPlugin
+
+## C. Revenue Scout (NOT SENT, needs a separate OK from Aaron)
+
+### 6. Revenue Scout (new listing, Josef Holm)
+To: Josef Holm <josef@akii.com>
+Subject: Re: Revenue Scout Codex plugin submission
+
+Hi Josef,
+
+Revenue Scout is listed on PickAPlugin: https://pickaplugin.com/p/revenue-scout
+
+I used the official plugin folder in github.com/akii-technologies/revenue-scout-plugins and the hosted MCP setup from your agent docs. If anything on the page should be tweaked, just reply and I'll fix it.
+
+If you want a free badge for the README or the docs, paste this in:
+
+[![Revenue Scout PickAPlugin](https://pickaplugin.com/badge/revenue-scout.svg)](https://pickaplugin.com/p/revenue-scout)
 
 Aaron, PickAPlugin

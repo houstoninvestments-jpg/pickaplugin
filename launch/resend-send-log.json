@@ -3051,5 +3051,74 @@
   "type": "submission-reply",
   "status": "sent",
   "id": "01a22e60-0a2c-7ceb-ab80-c95bdf7b8a8c"
+ },
+ {
+  "key": "backlink-getagenttools",
+  "site": "getagenttools (getagenttools.com)",
+  "to": "human@getagenttools.com",
+  "email": "human@getagenttools.com",
+  "subject": "Your codex plugin list post",
+  "time": "2026-12-02T10:09:02",
+  "date": "2026-12-02",
+  "target_page": "https://getagenttools.com/blog/codex-plugins/",
+  "link": "https://pickaplugin.com",
+  "status": "sent",
+  "id": "01a237f2-1726-791c-95e2-02c593ae9bd8",
+  "type": "backlink-outreach"
+ },
+ {
+  "key": "submission-reply-left-unsaid",
+  "to": "davidbykerk@gmail.com",
+  "email": "davidbykerk@gmail.com",
+  "subject": "Re: Free catalog submission - Left Unsaid Site Information MCP",
+  "time": "2026-12-02T18:26:56",
+  "date": "2026-12-02",
+  "type": "submission-reply",
+  "status": "sent",
+  "id": "01a2394c-112a-7f34-b99f-fa9cd06d2e6d"
+ },
+ {
+  "key": "submission-reply-logbrew",
+  "to": "hello@logbrew.co",
+  "email": "hello@logbrew.co",
+  "subject": "Re: Plugin submission: LogBrew error monitoring for Codex",
+  "time": "2026-12-02T18:26:56",
+  "date": "2026-12-02",
+  "type": "submission-reply",
+  "status": "sent",
+  "id": "01a2394c-11a0-7291-946c-58db445adc6f"
+ },
+ {
+  "key": "submission-reply-copantry",
+  "to": "info@copantry.com",
+  "email": "info@copantry.com",
+  "subject": "Re: Plugin listing: CoPantry",
+  "time": "2026-12-02T18:26:56",
+  "date": "2026-12-02",
+  "type": "submission-reply",
+  "status": "sent",
+  "id": "01a2394c-120e-7b8d-a106-5315c5796864"
+ },
+ {
+  "key": "submission-reply-batchdata",
+  "to": "ivodraginov@batchservice.com",
+  "email": "ivodraginov@batchservice.com",
+  "subject": "Re: PITCH: BatchData plugin and MCP server listing request",
+  "time": "2026-12-02T18:26:56",
+  "date": "2026-12-02",
+  "type": "submission-reply",
+  "status": "sent",
+  "id": "01a2394c-127a-793f-a88b-3f568e3712fd"
+ },
+ {
+  "key": "submission-reply-graviola",
+  "to": "toni@graviola.dev",
+  "email": "toni@graviola.dev",
+  "subject": "Re: Free directory review: Graviola hosted MCP server by Heuv Technologies",
+  "time": "2026-12-02T18:26:56",
+  "date": "2026-12-02",
+  "type": "submission-reply",
+  "status": "sent",
+  "id": "01a2394c-12b7-7a26-8916-f24d0e4aecbe"
  }
 ]

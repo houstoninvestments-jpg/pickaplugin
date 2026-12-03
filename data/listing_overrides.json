@@ -338,6 +338,12 @@
  "registry-broker": {
   "about": "| | Codex plugin for HOL Registry Broker. This repository adds a Codex-facing MCP server and skill that let Codex ask the broker whether to delegate, inspect candidates, summon a selected agent, and recover the broker session later. For the broader public Registry Broker skill and CLI, use hashgraph-online/registry-broker-skills and @hol-org/registry."
  },
+ "revenue-scout": {
+  "description": "Codex plugin and hosted MCP server from Revenue Scout (Akii Technologies) that connects an authorized Revenue Scout account so you can review saved sales leads and the public social conversations behind them. Revenue Scout finds and vets public posts across Reddit, LinkedIn, X, Facebook, Instagram, TikTok and YouTube. Through the MCP connection an agent can read permitted leads and source evidence; starting a Finder search, running a profile lookup, or sending a Gmail message needs a separate explicit approval. A Revenue Scout account is required. Connect with a scoped API key from Settings, API & MCP, or with the plugin's sign-in screen when your client supports it.",
+  "install": "A Revenue Scout account is required. Create a scoped API key in Settings, API & MCP, keep it in your private environment as REVENUE_SCOUT_API_KEY, and add the hosted MCP server.\n\nCodex CLI:\ncodex mcp add revenue_scout --url https://revenuescout.ai/api/mcp --bearer-token-env-var REVENUE_SCOUT_API_KEY\n\nThen open /mcp to check the connection.\n\nHosted MCP:\nhttps://revenuescout.ai/api/mcp\n\nThe Codex plugin lives in https://github.com/akii-technologies/revenue-scout-plugins/tree/main/openai/revenue-scout. It can open a Revenue Scout sign-in and permission screen. Paid Finder searches, profile lookups and Gmail sending need a separate explicit approval. See https://revenuescout.ai/product/agents.",
+  "homepage": "https://revenuescout.ai",
+  "docs": "https://revenuescout.ai/product/agents"
+ },
  "s2f-agent": {
   "about": "S2f-agent is a skill-routing agent for computational genomics. It turns open-ended research questions into deterministic, runnable analysis plans across 11 model families — covering variant-effect prediction, sequence embedding, track prediction, fine-tuning, and environment setup."
  },

@@ -11433,6 +11433,22 @@
   "language": null
  },
  {
+  "slug": "revenue-scout",
+  "name": "Revenue Scout",
+  "description": "Codex plugin and hosted MCP server from Revenue Scout (Akii Technologies) that connects an authorized Revenue Scout account so you can review saved sales leads and the public social conversations behind them. Revenue Scout finds and vets public posts across Reddit, LinkedIn, X, Facebook, Instagram, TikTok and YouTube. Through the MCP connection an agent can read permitted leads and source evidence; starting a Finder search, running a profile lookup, or sending a Gmail message needs a separate explicit approval. A Revenue Scout account is required. Connect with a scoped API key from Settings, API & MCP, or with the plugin's sign-in screen when your client supports it.",
+  "maker": "Revenue Scout",
+  "link": "https://github.com/akii-technologies/revenue-scout-plugins/tree/main/openai/revenue-scout",
+  "category": "Industry Tools",
+  "source": "editor-added",
+  "source_url": "https://github.com/akii-technologies/revenue-scout-plugins/tree/main/openai/revenue-scout",
+  "source_section": "Maker submission",
+  "first_seen": "2026-12-02",
+  "featured": false,
+  "install": "A Revenue Scout account is required. Create a scoped API key in Settings, API & MCP, keep it in your private environment as REVENUE_SCOUT_API_KEY, and add the hosted MCP server.\n\nCodex CLI:\ncodex mcp add revenue_scout --url https://revenuescout.ai/api/mcp --bearer-token-env-var REVENUE_SCOUT_API_KEY\n\nThen open /mcp to check the connection.\n\nHosted MCP:\nhttps://revenuescout.ai/api/mcp\n\nThe Codex plugin lives in https://github.com/akii-technologies/revenue-scout-plugins/tree/main/openai/revenue-scout. It can open a Revenue Scout sign-in and permission screen. Paid Finder searches, profile lookups and Gmail sending need a separate explicit approval. See https://revenuescout.ai/product/agents.",
+  "homepage": "https://revenuescout.ai",
+  "docs": "https://revenuescout.ai/product/agents"
+ },
+ {
   "slug": "revenue-skills",
   "name": "Revenue Skills",
   "description": "Eleven Agent Skills for code that moves money: an audit of payment, credit and payout paths that backs each finding with file, line and a request proof or code trace, and builders for ledgers, payment webhooks, refunds, subscriptions, AI usage credits, payouts and referrals.",
