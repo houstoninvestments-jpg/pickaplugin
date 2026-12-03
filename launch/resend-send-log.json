@@ -3175,5 +3175,21 @@
   "type": "submission-reply",
   "status": "sent",
   "id": "01a23d16-e1eb-74b5-a5c0-55212cbed090"
+ },
+ {
+  "key": "backlink-calyban-reply",
+  "site": "Calyban (calyban.com)",
+  "to": "voidlaws1@gmail.com",
+  "email": "voidlaws1@gmail.com",
+  "subject": "Re: Your 25 best MCP servers post",
+  "time": "2026-12-03T14:17:06",
+  "date": "2026-12-03",
+  "target_page": "https://pickaplugin.com/alternatives",
+  "link": "https://pickaplugin.com/alternatives",
+  "type": "reply",
+  "in_reply_to": "voidlaws1@gmail.com (Gmail reply to Nov 30 hello@calyban.com pitch; Cloudflare Email Routing)",
+  "text": "Hi,\n\nCalyban is on the alternatives page now: https://pickaplugin.com/alternatives\n\nThanks for saying yes.\n\nAaron, PickAPlugin",
+  "status": "sent",
+  "id": "01a23d8d-b4d3-7e86-abe5-6ce5ffbfb82f"
  }
 ]
