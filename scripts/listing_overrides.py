@@ -13,7 +13,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PATH = os.path.join(ROOT, "data", "listing_overrides.json")
 # Copy fields only. link_missing is owned by refresh.py's GitHub check so a
 # repo that comes back isn't stuck as dead because of a stale override.
-COPY_FIELDS = ("about", "description", "install", "homepage", "docs")
+COPY_FIELDS = ("about", "description", "install", "homepage", "docs", "category")
 
 def load():
     if not os.path.exists(PATH):

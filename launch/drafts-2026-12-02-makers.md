@@ -103,3 +103,19 @@ If you want a free badge for the README or the docs, paste this in:
 [![Revenue Scout PickAPlugin](https://pickaplugin.com/badge/revenue-scout.svg)](https://pickaplugin.com/p/revenue-scout)
 
 Aaron, PickAPlugin
+
+## D. CoPantry category move (NOT SENT, needs a separate OK from Aaron)
+
+### 7. CoPantry category move
+To: CoPantry <info@copantry.com>
+Subject: Re: CoPantry is listed on PickAPlugin
+
+Hi,
+
+Thanks for writing, and thanks for adding the badge to the README.
+
+You're right that Industry Tools was not the best fit. We don't have a food, lifestyle, home or productivity shelf, so I moved CoPantry to Miscellany, which is where consumer apps in the catalog sit: https://pickaplugin.com/p/copantry
+
+If anything else should change, just reply.
+
+Aaron, PickAPlugin

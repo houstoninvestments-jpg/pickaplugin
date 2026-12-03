@@ -3950,7 +3950,7 @@
   "description": "Household meal planner, pantry tracker and shopping-list app from CoPantry, with a ChatGPT plugin and a hosted MCP server for Claude and other MCP clients. You can search and save recipes (including from a link), track pantry, fridge and freezer stock, plan meals, and build a shopping list from the plan minus what you already have. Data syncs to the CoPantry web app, the Android app on Google Play and the iOS app on the App Store. A CoPantry account is required; ChatGPT, Claude and the hosted MCP use OAuth, with no key to paste. CoPantry is free to use, with no card needed.",
   "maker": "CoPantry",
   "link": "https://www.copantry.com/mcp",
-  "category": "Industry Tools",
+  "category": "Other",
   "source": "editor-added",
   "source_url": "https://www.copantry.com/mcp",
   "source_section": "Maker submission",
