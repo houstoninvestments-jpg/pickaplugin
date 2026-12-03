@@ -3945,6 +3945,22 @@
   "install": "codex plugin marketplace add hashgraph-online/awesome-codex-plugins --ref main"
  },
  {
+  "slug": "copantry",
+  "name": "CoPantry",
+  "description": "Household meal planner, pantry tracker and shopping-list app from CoPantry, with a ChatGPT plugin and a hosted MCP server for Claude and other MCP clients. You can search and save recipes (including from a link), track pantry, fridge and freezer stock, plan meals, and build a shopping list from the plan minus what you already have. Data syncs to the CoPantry web app, the Android app on Google Play and the iOS app on the App Store. A CoPantry account is required; ChatGPT, Claude and the hosted MCP use OAuth, with no key to paste. CoPantry is free to use, with no card needed.",
+  "maker": "CoPantry",
+  "link": "https://www.copantry.com/mcp",
+  "category": "Industry Tools",
+  "source": "editor-added",
+  "source_url": "https://www.copantry.com/mcp",
+  "source_section": "Maker submission",
+  "first_seen": "2026-12-02",
+  "featured": false,
+  "install": "ChatGPT: add CoPantry from the ChatGPT plugin directory (https://chatgpt.com/plugins/plugin_asdk_app_6ade72d5746081919dc41ffd942dacff), then sign in with your CoPantry account. No key to paste.\n\nClaude: add CoPantry from the connectors directory (https://claude.ai/directory/connectors/copantry), then sign in.\n\nHosted MCP (other remote-MCP clients):\nhttps://api.copantry.com/mcp\n\nSign in with your CoPantry account (OAuth). An API key is only needed for file-configured desktop or coding clients. See https://www.copantry.com/mcp.",
+  "homepage": "https://www.copantry.com",
+  "docs": "https://www.copantry.com/mcp"
+ },
+ {
   "slug": "copper-kicad",
   "name": "Copper",
   "description": "MCP server that lets AI apps design real, orderable KiCad circuit boards: schematics, LCSC parts, PCB routing, ERC/DRC checks and JLCPCB fab files.",
@@ -7656,6 +7672,22 @@
   "install": "codex plugin marketplace add supersethvos/leeway-codex"
  },
  {
+  "slug": "left-unsaid",
+  "name": "Left Unsaid Site Information",
+  "description": "Hosted MCP server for Left Unsaid, an 18+ anonymous community for honest thoughts, shared experiences and conversations. It exposes one read-only tool, get_site_info, that returns the public site description, the 18+ age requirement, and navigation links for Discover, Groups, Rules and Privacy. No account or API key is required.",
+  "maker": "Left Unsaid",
+  "link": "https://leftunsaid.app/",
+  "category": "Messaging & Remote",
+  "source": "editor-added",
+  "source_url": "https://leftunsaid.app/",
+  "source_section": "Maker submission",
+  "first_seen": "2026-12-02",
+  "featured": false,
+  "install": "Hosted MCP (Claude, Cursor, Codex and other remote-MCP clients):\nhttps://leftunsaid.app/mcp\n\nDiscovery document: https://leftunsaid.app/.well-known/mcp.json\n\nNo account or key is required. The server exposes one read-only tool, get_site_info.",
+  "homepage": "https://leftunsaid.app/",
+  "docs": "https://leftunsaid.app/.well-known/mcp.json"
+ },
+ {
   "slug": "lemlist",
   "name": "lemlist",
   "description": "Official lemlist plugin: connects Codex to the hosted lemlist MCP server (OAuth) to find leads in the lemlist B2B people database, launch email and LinkedIn campaigns, read campaign stats and check sending-domain deliverability, with four workflow skills.",
@@ -7927,6 +7959,22 @@
   "license": "Apache-2.0",
   "language": "TypeScript",
   "archived": false
+ },
+ {
+  "slug": "logbrew",
+  "name": "LogBrew",
+  "description": "Error-monitoring plugin and hosted MCP server from LogBrew for Codex, Claude Code, Cursor and other MCP clients. The plugin lives in the LogBrewCo/observability repo (the LogBrewCo/skills URL redirects there) and connects the hosted MCP server at https://logbrew.co/mcp, plus four skills: debug a production error, add error tracking to an app, read product analytics, and check a release. Through the MCP server an agent can read issues, logs, traces, metrics, releases and product analytics from the LogBrew projects you approve; it can only make changes if you allow write access when you connect. A LogBrew account with at least one project is required. Sign in with OAuth, or use a project read key in clients that cannot do OAuth. The skills repo is MIT licensed. The free plan includes 100k errors and 50 GB of logs a month, with no card needed.",
+  "maker": "LogBrew",
+  "link": "https://github.com/LogBrewCo/observability",
+  "category": "Review & Testing",
+  "source": "editor-added",
+  "source_url": "https://github.com/LogBrewCo/observability",
+  "source_section": "Maker submission",
+  "first_seen": "2026-12-02",
+  "featured": false,
+  "install": "Codex plugin:\ncodex plugin marketplace add LogBrewCo/observability\n\nThen enter /plugins in Codex and install LogBrew.\n\nClaude Code plugin:\n/plugin install logbrew --marketplace LogBrewCo/observability\n\nHosted MCP (Codex, Claude, Cursor and other remote-MCP clients):\nhttps://logbrew.co/mcp\n\nCodex:\ncodex mcp add logbrew --url https://logbrew.co/mcp\ncodex mcp login logbrew\n\nClaude Code:\nclaude mcp add --transport http logbrew https://logbrew.co/mcp\nclaude mcp login logbrew\n\nA LogBrew account with at least one project is required. Sign in with OAuth and approve the projects the agent can read. Write access is off unless you allow it. Clients that cannot do OAuth can use a project read key. See https://docs.logbrew.co/guides/mcp.",
+  "homepage": "https://logbrew.co",
+  "docs": "https://docs.logbrew.co/guides/mcp"
  },
  {
   "slug": "long-form-distribution",

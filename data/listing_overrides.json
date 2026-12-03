@@ -155,6 +155,12 @@
  "context-pack": {
   "about": "Point it at a repository and it answers the questions an agent otherwise spends its first dozen tool calls on: which instructions to follow, how to build and test, where execution starts, which files carry the logic, how the tree is organised, and what is changing right now. The output is a few kilobytes of markdown (or JSON), deterministic, and needs no index or API key."
  },
+ "copantry": {
+  "description": "Household meal planner, pantry tracker and shopping-list app from CoPantry, with a ChatGPT plugin and a hosted MCP server for Claude and other MCP clients. You can search and save recipes (including from a link), track pantry, fridge and freezer stock, plan meals, and build a shopping list from the plan minus what you already have. Data syncs to the CoPantry web app, the Android app on Google Play and the iOS app on the App Store. A CoPantry account is required; ChatGPT, Claude and the hosted MCP use OAuth, with no key to paste. CoPantry is free to use, with no card needed.",
+  "install": "ChatGPT: add CoPantry from the ChatGPT plugin directory (https://chatgpt.com/plugins/plugin_asdk_app_6ade72d5746081919dc41ffd942dacff), then sign in with your CoPantry account. No key to paste.\n\nClaude: add CoPantry from the connectors directory (https://claude.ai/directory/connectors/copantry), then sign in.\n\nHosted MCP (other remote-MCP clients):\nhttps://api.copantry.com/mcp\n\nSign in with your CoPantry account (OAuth). An API key is only needed for file-configured desktop or coding clients. See https://www.copantry.com/mcp.",
+  "homepage": "https://www.copantry.com",
+  "docs": "https://www.copantry.com/mcp"
+ },
  "crw": {
   "about": "Turn URLs into clean markdown or structured JSON with one engine for search, scrape, map, crawl, and extract. Run it locally as a small Rust binary or use the managed API.",
   "homepage": "https://fastcrw.com"
@@ -232,6 +238,18 @@
  "langfuse-observability": {
   "about": "Local MCP server and skill for Langfuse. Debug traces, sessions, and exceptions from Claude Code, Codex, Cursor, or any MCP client. Why this instead of native Langfuse MCP?",
   "description": "A Model Context Protocol (MCP) server for Langfuse, enabling AI agents to query Langfuse trace data for enhanced debugging and observability."
+ },
+ "left-unsaid": {
+  "description": "Hosted MCP server for Left Unsaid, an 18+ anonymous community for honest thoughts, shared experiences and conversations. It exposes one read-only tool, get_site_info, that returns the public site description, the 18+ age requirement, and navigation links for Discover, Groups, Rules and Privacy. No account or API key is required.",
+  "install": "Hosted MCP (Claude, Cursor, Codex and other remote-MCP clients):\nhttps://leftunsaid.app/mcp\n\nDiscovery document: https://leftunsaid.app/.well-known/mcp.json\n\nNo account or key is required. The server exposes one read-only tool, get_site_info.",
+  "homepage": "https://leftunsaid.app/",
+  "docs": "https://leftunsaid.app/.well-known/mcp.json"
+ },
+ "logbrew": {
+  "description": "Error-monitoring plugin and hosted MCP server from LogBrew for Codex, Claude Code, Cursor and other MCP clients. The plugin lives in the LogBrewCo/observability repo (the LogBrewCo/skills URL redirects there) and connects the hosted MCP server at https://logbrew.co/mcp, plus four skills: debug a production error, add error tracking to an app, read product analytics, and check a release. Through the MCP server an agent can read issues, logs, traces, metrics, releases and product analytics from the LogBrew projects you approve; it can only make changes if you allow write access when you connect. A LogBrew account with at least one project is required. Sign in with OAuth, or use a project read key in clients that cannot do OAuth. The skills repo is MIT licensed. The free plan includes 100k errors and 50 GB of logs a month, with no card needed.",
+  "install": "Codex plugin:\ncodex plugin marketplace add LogBrewCo/observability\n\nThen enter /plugins in Codex and install LogBrew.\n\nClaude Code plugin:\n/plugin install logbrew --marketplace LogBrewCo/observability\n\nHosted MCP (Codex, Claude, Cursor and other remote-MCP clients):\nhttps://logbrew.co/mcp\n\nCodex:\ncodex mcp add logbrew --url https://logbrew.co/mcp\ncodex mcp login logbrew\n\nClaude Code:\nclaude mcp add --transport http logbrew https://logbrew.co/mcp\nclaude mcp login logbrew\n\nA LogBrew account with at least one project is required. Sign in with OAuth and approve the projects the agent can read. Write access is off unless you allow it. Clients that cannot do OAuth can use a project read key. See https://docs.logbrew.co/guides/mcp.",
+  "homepage": "https://logbrew.co",
+  "docs": "https://docs.logbrew.co/guides/mcp"
  },
  "lvtd-skills": {
   "link_missing": true,
