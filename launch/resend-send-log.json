@@ -3153,5 +3153,16 @@
   "type": "submission-reply",
   "status": "sent",
   "id": "01a239ca-53b2-7bdd-b6f5-c660aaf168c2"
+ },
+ {
+  "key": "submission-reply-tanbopiao",
+  "to": "195162494@qq.com",
+  "email": "195162494@qq.com",
+  "subject": "Re: Submit a plugin: six open-source MCP servers (tanbopiao)",
+  "time": "2026-12-03T01:28:49",
+  "date": "2026-12-03",
+  "type": "submission-reply",
+  "status": "sent",
+  "id": "01a23ace-515f-7a7a-a6d6-70c689b899b1"
  }
 ]
