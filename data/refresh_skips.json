@@ -1,11 +1,18 @@
 {
  "slugs": [
-  "global-database"
+  "global-database",
+  "tzeroalgorithm",
+  "tzero-mcp",
+  "tzero"
  ],
  "repos": [
-  "https://github.com/global-database/mcp-server"
+  "https://github.com/global-database/mcp-server",
+  "https://github.com/toprakahmetaydogmus/TZeroAlgorithm"
  ],
  "reasons": {
-  "global-database": "People-search and contact-enrichment (emails, phones, socials, prospect lists). Aaron decided on Dec 3, 2026 to leave it off (state.md, commit ad90aa2). Do not relist it from the awesome-codex-plugins crawl."
+  "global-database": "People-search and contact-enrichment (emails, phones, socials, prospect lists). Aaron decided on Dec 3, 2026 to leave it off (state.md, commit ad90aa2). Do not relist it from the awesome-codex-plugins crawl.",
+  "tzeroalgorithm": "GitHub malware advisory GHSA-pm3r-rxg9-cj5j (tzero-mcp, no patched version). Vetted and held Dec 4, 2026 (commit 23fd46c). Do not list from any crawl unless Aaron changes this.",
+  "tzero-mcp": "GitHub malware advisory GHSA-pm3r-rxg9-cj5j (tzero-mcp, no patched version). Vetted and held Dec 4, 2026 (commit 23fd46c). Do not list from any crawl unless Aaron changes this.",
+  "tzero": "GitHub malware advisory GHSA-pm3r-rxg9-cj5j (tzero-mcp, no patched version). Vetted and held Dec 4, 2026 (commit 23fd46c). Do not list from any crawl unless Aaron changes this."
  }
 }

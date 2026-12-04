@@ -214,3 +214,5 @@ Fact, not acted on: Google is still working off a pre-cleanup sitemap (547 URLs,
 - 2026-12-04 11:04 AM CT: Aaron said no to sending the three 2026-12-04 lead pitch drafts (American Spend, Factory, Jason Zhu). Leave them unsent; cold featured pitching stays paused. Free listings in c7bc5c7 still ship with the next daily redeploy.
 
 - Cross-post (Dec 4 ~4:30 PM CT): Bluesky + dev.to + Hashnode article (security plugins, canonical /c/security-governance) published, logged. Next Mon Dec 7 needs a new topic (e.g. Memory & Context or Agent Workflows top-4). Undo: delete posts on each platform.
+
+- 2026-12-04 5:47 PM CT: added TZeroAlgorithm / tzero-mcp (slugs tzeroalgorithm, tzero-mcp, tzero; repo github.com/toprakahmetaydogmus/TZeroAlgorithm) to data/refresh_skips.json after the malware advisory, per Ghost. No reply to Toprak. Undo: remove those entries from data/refresh_skips.json.
