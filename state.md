@@ -207,3 +207,5 @@ Fact, not acted on: Google is still working off a pre-cleanup sitemap (547 URLs,
 - Cross-post (Dec 2 ~4:30 PM PT... box time CST): Bluesky + dev.to + Hashnode article (review/testing plugins, canonical /c/review-testing) published, logged. Next Fri Dec 4 needs a new topic (e.g. another category top-4 like Security & Governance or Memory & Context). Undo: delete posts on each platform.
 
 - 2026-12-03 3:04 AM CT: Aaron decided (via Ghost) to leave wengu and sop-retrieval-mcp off PickAPlugin; keep tanze, pialuo, Zifu Memory, jiwei as listed. No email to the submitter about the skips.
+
+- 2026-12-04 11:04 AM CT: Aaron said no to sending the three 2026-12-04 lead pitch drafts (American Spend, Factory, Jason Zhu). Leave them unsent; cold featured pitching stays paused. Free listings in c7bc5c7 still ship with the next daily redeploy.
