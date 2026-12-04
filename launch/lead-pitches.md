@@ -1151,3 +1151,56 @@ No pressure, the free listing stays either way. If anything on the page is off, 
 Not interested? Just say "no" and I won't follow up.
 
 Aaron
+
+## 2026-12-04
+
+Cold featured pitching is paused (Nov 21), so these are drafts only. Nothing sent.
+
+### 1. American Spend (score 4.3), NOT SENT
+To: hello@americanspend.com (listed on americanspend.com)
+Subject: American Spend is listed on PickAPlugin
+
+Hi American Spend team,
+
+Saw the new ChatGPT plugin go out this week. Asking "who's growing faster" about two brands and getting daily card-spend data back in the chat is a fun one. I added American Spend to PickAPlugin as a free listing: https://pickaplugin.com/p/american-spend
+
+Honest heads-up: we're a young directory and traffic is still modest. If extra placement is ever useful, a founding featured spot (homepage, top of Industry Tools, and a newsletter mention) is $29/mo for life instead of the usual $49, first week free, cancel anytime. 0 of 10 founding spots are taken: https://buy.stripe.com/7sY6oG0A9bUbdX7eW1cQU06
+
+No pressure, the free listing stays either way. If anything on the page is off, reply and I'll fix it.
+
+Not interested? Just reply "no" and I won't follow up.
+
+Aaron
+
+### 2. Factory, migrate-post-quantum (score 4.3), NOT SENT
+To: contact@factory.com (listed on factory.ai)
+Subject: migrate-post-quantum is on PickAPlugin
+
+Hi Factory team,
+
+Nice work open-sourcing migrate-post-quantum. Fanning the audit out across keys, protocols, transport and the release chain, and having the agent treat audited code as evidence rather than instructions, is a careful design. I listed it on PickAPlugin for free: https://pickaplugin.com/p/migrate-post-quantum
+
+I'll be straight: the directory is new and traffic is still small, so think of this as a cheap extra placement, not a big-reach play. A founding featured spot (homepage, top of Security & Governance, and a newsletter mention) is $29/mo for life instead of $49, first week free, cancel anytime. 0 of 10 founding spots are taken: https://buy.stripe.com/7sY6oG0A9bUbdX7eW1cQU06
+
+Totally optional, the listing stays either way. Happy to change the description if you'd put it differently.
+
+Not interested? Just reply "no" and I won't follow up.
+
+Aaron
+
+### 3. Jason Zhu, GEO & SEO Skills (score 4.0), NOT SENT
+To: jason@jasonzhu.ai (listed on jasonzhu.ai)
+Subject: GEO & SEO Skills is listed on PickAPlugin
+
+Hi Jason,
+
+Found your GEO & SEO skills. Testing each playbook blind on sites with planted bugs is a great touch, most SEO skills never get checked like that. I put them on PickAPlugin as a free listing: https://pickaplugin.com/p/geo-seo-skills
+
+Heads-up that we're a young directory and traffic is still modest. If you ever want more placement, a founding featured spot (homepage, top of Docs, Content & SEO, and a newsletter mention) is $29/mo for life instead of $49, first week free, cancel anytime. 0 of 10 founding spots are taken: https://buy.stripe.com/7sY6oG0A9bUbdX7eW1cQU06
+
+No pressure, the free listing stays either way. If anything on the page is off, just reply and I'll fix it.
+
+Not interested? Just reply "no" and I won't follow up.
+
+Aaron
+
