@@ -6366,26 +6366,6 @@
   "docs": "https://glisse.kelvinzhang.ca"
  },
  {
-  "slug": "global-database",
-  "name": "Global Database",
-  "description": "Company search and verification, KYB ownership (officers, shareholders, beneficial owners, group structure), filed financials and B2B prospecting from 400+ official company registries through the hosted Global Database MCP server with OAuth sign-in, plus due diligence, company snapshot and prospect list skills.",
-  "maker": "global-database",
-  "link": "https://github.com/global-database/mcp-server",
-  "category": "Data & Backend",
-  "source": "awesome-codex-plugins",
-  "source_url": "https://github.com/hashgraph-online/awesome-codex-plugins",
-  "source_section": "Community list",
-  "first_seen": "2026-12-04",
-  "featured": false,
-  "stars": 1,
-  "archived": false,
-  "stars_checked": "2026-12-04",
-  "pushed_at": "2026-12-04",
-  "license": "MIT",
-  "language": "Python",
-  "install": "claude mcp add --transport http global-database https://mcp.globaldatabase.com/mcp"
- },
- {
   "slug": "glyfiq-mcp",
   "name": "Glyfiq MCP",
   "description": "MCP server that lets Claude, ChatGPT or Cursor pull real professional medical icons from the Glyfiq library instead of guessing SVGs.",

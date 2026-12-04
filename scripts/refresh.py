@@ -10,6 +10,17 @@ only moves when a page's content actually changes (build_seo._sig, commit 78f80c
 """
 import json, re, urllib.request, datetime, os
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+# Crawled listings we have decided not to carry. Refresh would otherwise re-add
+# them from awesome-codex-plugins on the next run. See data/refresh_skips.json.
+def load_skips():
+  path=os.path.join(ROOT,"data","refresh_skips.json")
+  if not os.path.exists(path):
+    return set(), set()
+  d=json.load(open(path))
+  slugs={s.lower() for s in (d.get("slugs") or [])}
+  repos={r.rstrip("/").lower() for r in (d.get("repos") or [])}
+  return slugs, repos
+
 SOURCES = [("awesome-codex-plugins",
   "https://raw.githubusercontent.com/hashgraph-online/awesome-codex-plugins/main/README.md",
   "https://github.com/hashgraph-online/awesome-codex-plugins")]
@@ -102,6 +113,7 @@ def main():
   path=os.path.join(ROOT,"data","plugins.json")
   old={p["slug"]:p for p in json.load(open(path))} if os.path.exists(path) else {}
   today=datetime.date.today().isoformat(); out={}
+  skip_slugs, skip_repos = load_skips()
   for name,url,home in SOURCES:
     md=urllib.request.urlopen(url,timeout=30).read().decode()
     m=re.search(r"## Official Plugins(.*?)## Plugin Development",md,re.S)
@@ -113,6 +125,7 @@ def main():
       n,link,desc=r.groups()
       mk=re.match(r"https://github\.com/([^/]+)",link)
       s=slug(n)
+      if s in skip_slugs or link.rstrip("/").lower() in skip_repos: continue
       if s in out: continue
       out[s]={"slug":s,"name":n,"description":desc.strip(),"maker":mk.group(1) if mk else "",
         "link":link,"category":cat(n+" "+desc, s),"source":name,"source_url":home,"source_section":sec,
