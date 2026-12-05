@@ -268,6 +268,11 @@ def related(p,n=4):
     extra=[x for x in _bycat.get(p["category"],[]) if x["slug"]!=p["slug"] and x not in top]
     top+=extra[:n-len(top)]
   return top
+from listing_quality import load_enrichment, indexable as _indexable, unique_words as _uw, THRESHOLD as _QT
+ENR=load_enrichment()
+THIN=set()
+for p in P:
+  if not _indexable(p,ENR.get(p["slug"])): THIN.add(p["slug"])
 for p in P:
   same=related(p)
   isf=p.get("featured")
@@ -289,7 +294,8 @@ for p in P:
 <aside class=side><span class=mono>{num(p)}</span><dl><dt class=mono>Maker</dt><dd>{e(p["maker"] or "Unknown")}</dd><dt class=mono>Category</dt><dd>{e(p["category"])}</dd>
 <dt class=mono>Listed via</dt><dd><a href="{e(p["source_url"])}">{e(p["source"])}</a></dd><dt class=mono>In our catalog since</dt><dd>{p["first_seen"]}</dd>{checked(p) if PREVIEW else ""}{ghfacts(p)}</dl>{installbox(p)}
 <p style="font-size:14px;color:var(--mute);margin-top:24px">Made this? You can <a href="../featured.html">feature it</a> or <a href="mailto:{EMAIL}?subject=Listing%20fix:%20{e(p['name'])}">ask for a correction</a>.</p></aside></article>"""
-  open(f'{D}/p/{p["slug"]}.html',"w").write(layout(f'{p["name"]} — PickAPlugin',b,1,p["description"][:155]))
+  open(f'{D}/p/{p["slug"]}.html',"w").write(layout(f'{p["name"]} — PickAPlugin',b,1,p["description"][:155],robots="noindex, follow" if p["slug"] in THIN else None))
+print(f"listings: {len(P)-len(THIN)} of {len(P)} indexable (gate: {_QT}+ unique README-derived words); {len(THIN)} noindex,follow")
 os.makedirs(D+"/c",exist_ok=True)
 # ---- best-of rankings + comparisons (real signals only: GitHub stars, editor's picks) ----
 def rankkey(p): return (p.get("archived") is True, -(1 if p["slug"] in PICKS else 0), -stars(p), p["name"].lower())
