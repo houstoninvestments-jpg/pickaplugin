@@ -1803,7 +1803,7 @@
   "key": "submission-reply-govisit-toolkit",
   "to": "jan@inhotel.io",
   "email": "jan@inhotel.io",
-  "subject": "Re: GoVisit Toolkit \u2014 Codex/ChatGPT plugin listing",
+  "subject": "Re: GoVisit Toolkit — Codex/ChatGPT plugin listing",
   "time": "2026-11-16T08:15:21",
   "date": "2026-11-16",
   "type": "submission-reply+featured-offer",
@@ -1869,7 +1869,7 @@
   "key": "submission-reply-kismet",
   "to": "ai@artarasov.com",
   "email": "ai@artarasov.com",
-  "subject": "Re: Submit Kismet \u2014 open-source Unreal Engine MCP server",
+  "subject": "Re: Submit Kismet — open-source Unreal Engine MCP server",
   "time": "2026-11-16T08:15:26",
   "date": "2026-11-16",
   "type": "submission-reply+featured-offer",
@@ -3191,5 +3191,29 @@
   "text": "Hi,\n\nCalyban is on the alternatives page now: https://pickaplugin.com/alternatives\n\nThanks for saying yes.\n\nAaron, PickAPlugin",
   "status": "sent",
   "id": "01a23d8d-b4d3-7e86-abe5-6ce5ffbfb82f"
+ },
+ {
+  "key": "backlink-archestack",
+  "site": "Archestack (archestack.com)",
+  "to": "hello@archestack.com",
+  "email": "hello@archestack.com",
+  "subject": "Your skills and plugins ranking",
+  "time": "2026-12-04T12:01:35",
+  "date": "2026-12-04",
+  "target_page": "https://archestack.com/best-of-vibe-coding/skills-plugins/",
+  "link": "https://pickaplugin.com",
+  "status": "sent",
+  "id": "01a24237-fec6-7a22-96af-bfb6860e281f"
+ },
+ {
+  "key": "listing-reply-kling-client-correction",
+  "to": "wlain.cwb@gmail.com",
+  "email": "wlain.cwb@gmail.com",
+  "subject": "Re: Correction request: Kling AI Global and China plugin listings",
+  "time": "2026-12-05T03:13:57",
+  "date": "2026-12-05",
+  "type": "submission-reply",
+  "status": "sent",
+  "id": "01a2457b-4b06-7ee5-9df5-c15dfdf2a63a"
  }
 ]
