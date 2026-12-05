@@ -16955,5 +16955,27 @@
   "language": "Python",
   "install": "Clone the repo into your project skills folder (pin the commit), with OpenSSL 3.5 or newer installed. See the README.",
   "docs": "https://github.com/0xburn/post-quantum-pqc-audit-skill#readme"
+ },
+ {
+  "slug": "allai-api",
+  "name": "All AI Data API",
+  "description": "Hosted MCP server and REST API from All AI LLC (ALL AI Forms) for invoices and quotes, fill-your-own templates, PDF merge, split and form fill, Markdown to PDF, CSV to Excel, QR and barcodes, and finished business or safety documents. The default endpoint lists 30 tools; a larger catalog (over 1,100 tools, including calculators and data utilities) is at /mcp/all. Catalog search is free. Document tools include 3 free trial calls a day per network, with results marked PREVIEW. Paid calls use one-time prepaid credits (packs start at $0.99, no subscription) with an API key, or optional x402 USDC on Base. The client config repo is MIT licensed. Official MCP Registry: com.allaiforms/allai-api.",
+  "maker": "All AI LLC",
+  "link": "https://github.com/aifusionone/allai-mcp",
+  "category": "Docs, Content & SEO",
+  "source": "editor-added",
+  "source_url": "https://github.com/aifusionone/allai-mcp",
+  "source_section": "Maker submission",
+  "first_seen": "2026-12-05",
+  "featured": false,
+  "stars": 0,
+  "stars_checked": "2026-12-05",
+  "archived": false,
+  "pushed_at": "2026-12-04",
+  "license": "MIT",
+  "language": "JavaScript",
+  "install": "Hosted MCP (Claude, Cursor, Codex and other remote-MCP clients):\nhttps://allai-api.allaihq.workers.dev/mcp\n\nNo key is needed to connect. Catalog search is free, and document tools include 3 free trial calls a day per network (results marked PREVIEW). After you buy a one-time credit pack, add this header:\n\n\"headers\": { \"Authorization\": \"Bearer ak_live_YOUR_KEY\" }\n\nClaude Code (trial):\nclaude mcp add --transport http allai-api https://allai-api.allaihq.workers.dev/mcp\n\nCursor: add the URL in ~/.cursor/mcp.json. Ready-to-paste examples are in the GitHub repo.\n\nDocs: https://allai-api.allaihq.workers.dev/\nOfficial MCP Registry: com.allaiforms/allai-api",
+  "homepage": "https://allai-api.allaihq.workers.dev/",
+  "docs": "https://allai-api.allaihq.workers.dev/"
  }
 ]
