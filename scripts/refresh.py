@@ -6,7 +6,10 @@ This script does not generate HTML. Indexability rules live in build.py,
 build_seo.py, build_compare.py, build_collections.py and worker/index.js
 (2026-11-21): do not add /compare/*, /alternatives/*, /best-for/*, /best/*
 or MCP converter-pair URL batches back into the daily build. Sitemap lastmod
-only moves when a page's content actually changes (build_seo._sig, commit 78f80ca).
+only moves when a page's content hash changes (2026-12-05): listing pages hash their own
+content fields plus README enrichment (scripts/listing_quality.content_hash), so the star,
+stars_checked and pushed_at updates this script makes every day do NOT move lastmod.
+Hashes and dates are stored in data/lastmod.json by build_seo.py.
 """
 import json, re, urllib.request, datetime, os
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -164,4 +167,11 @@ def main():
   data=sorted(out.values(),key=lambda p:p["name"].lower())
   json.dump(data,open(path,"w"),indent=1,ensure_ascii=False)
   print(f"{len(data)} plugins written ({len(set(out)-set(old))} new)")
+  try:
+    import sys as _s; _s.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
+    from listing_quality import content_hash, load_enrichment
+    _e=load_enrichment()
+    _chg=[x["slug"] for x in data if x["slug"] in old and content_hash(x,_e.get(x["slug"]))!=content_hash(old[x["slug"]],_e.get(x["slug"]))]
+    print(f"listing content changed for {len(_chg)} existing listings (only these, new ones and pages that list them move lastmod)"+(": "+", ".join(_chg[:20]) if _chg else ""))
+  except Exception as ex: print("content-change report skipped:",ex)
 if __name__=="__main__": main()

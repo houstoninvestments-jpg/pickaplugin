@@ -71,10 +71,20 @@ URLS=[]
 # as today. State in data/lastmod.json; URLs whose signature changed in this run go to
 # data/changed_urls.json, which indexnow.py submits by default (Bing asks for changed URLs only).
 import hashlib as _hl
-_PAGE_SIG={}
+_PAGE_SIG={}; _ALL_SIG={}
 _WEEKDAY=r"(?:Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday|Mon|Tue|Wed|Thu|Fri|Sat|Sun)"
 _MONTH=r"(?:January|February|March|April|May|June|July|August|September|October|November|December|Jan|Feb|Mar|Apr|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec)"
-def _sig(h):
+from listing_quality import content_hash as _chash
+def _sig(h,rel=""):
+  # Listing pages: hash of the listing's own content + README enrichment only (step 6, 2026-12-05).
+  if rel.startswith("p"+os.sep) and by.get(_pp.basename(rel)[:-5]):
+    _s=_pp.basename(rel)[:-5]; return "c:"+_chash(by[_s],ENR.get(_s))
+  # Other pages: main content only. Drop site chrome (header/nav, classifieds belt,
+  # newsletter box, footer) so a new listing elsewhere or an ad slot does not move lastmod.
+  h=_re.sub(r"(?is)<header.*?</header>","",h)
+  h=_re.sub(r'(?is)<section class=belt>.*?</section>',"",h)
+  h=_re.sub(r'(?is)<section class=nl>.*?</section>',"",h)
+  h=_re.sub(r"(?is)<footer.*","",h)
   t=_re.sub(r"(?is)<script.*?</script>","",h)
   t=_re.sub(r'(?is)<div class="dl mono">.*?</div>',"",t)
   t=_re.sub(r"(?i)\b"+_WEEKDAY+r"\b","",t)
@@ -126,7 +136,8 @@ for f in sorted(_glob.glob(D+"/**/*.html",recursive=True)):
       meta+='<script type="application/ld+json">'+_json.dumps(_bc).replace("</","<\\/")+'</script>'
   h=h.replace("</title>","</title>"+meta,1)
   open(f,"w").write(h)
-  if url in URLS: _PAGE_SIG[url]=_sig(h)
+  _ALL_SIG[url]=_sig(h,rel)
+  if url in URLS: _PAGE_SIG[url]=_ALL_SIG[url]
 open(D+"/robots.txt","w").write("User-agent: *\nAllow: /\nDisallow: /go/\n\nSitemap: "+SITE+"/sitemap.xml\n")
 today=_dt.date.today().isoformat()
 _LMF=os.path.join(ROOT,"data","lastmod.json")
@@ -139,19 +150,30 @@ def _seed_date(u):
   if k.split("/")[0] in ("compare","alternatives","best-for") and "/" in k: return "2026-11-14"
   return COLL_LASTMOD.get(k) or today
 _chg=[]
-for _u,_sg in _PAGE_SIG.items():
+# Signature v2 (2026-12-05): entries without "v":2 hold the old whole-page hash. On their first v2
+# run they adopt the new hash and keep their date, unless the listing gained README enrichment
+# (real new content), which dates it today. Entries are kept for noindexed pages too, so a page
+# that passes the content gate later returns with its true date.
+_MIGRATE_NEW=set(os.environ.get("LASTMOD_MIGRATE_TODAY","").split(",")) if os.environ.get("LASTMOD_MIGRATE_TODAY") else set()
+for _u,_sg in _ALL_SIG.items():
   _old=_LM.get(_u)
   if not _old:
-    _LM[_u]={"sig":_sg,"date":_seed_date(_u) if _seed else today}
+    _LM[_u]={"sig":_sg,"date":_seed_date(_u) if _seed else today,"v":2}
     if not _seed: _chg.append(_u)
+  elif _old.get("v")!=2:
+    _k=_u[len(SITE)+1:]
+    _fresh=(_k.startswith("p/") and _k[2:] in ENR) or _k=="" or _k in _MIGRATE_NEW
+    _LM[_u]={"sig":_sg,"date":today if _fresh else _old["date"],"v":2}
+    if _fresh: _chg.append(_u)
   elif _old["sig"]!=_sg:
     if _keep:
-      _LM[_u]={"sig":_sg,"date":_old["date"]}
+      _LM[_u]={"sig":_sg,"date":_old["date"],"v":2}
     else:
-      _LM[_u]={"sig":_sg,"date":today}
+      _LM[_u]={"sig":_sg,"date":today,"v":2}
       _chg.append(_u)
-# Drop URLs that are no longer indexable (retired compare/alternatives pages, etc.).
-_LM={u:d for u,d in _LM.items() if u in _PAGE_SIG}
+# Drop pages that are no longer built at all (retired compare/alternatives pages, etc.).
+_LM={u:d for u,d in _LM.items() if u in _ALL_SIG}
+_chg=[u for u in _chg if u in _PAGE_SIG]  # IndexNow only gets indexable URLs
 _json.dump(dict(sorted(_LM.items())),open(_LMF,"w"),indent=0)
 _chg=sorted(_chg)
 _json.dump({"date":today,"urls":_chg},open(os.path.join(ROOT,"data","changed_urls.json"),"w"),indent=1)

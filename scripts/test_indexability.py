@@ -75,3 +75,17 @@ home=open(os.path.join(D,"index.html")).read()
 assert " data-t=" not in home
 print("ok: sitemap",len(urls),"urls; lastmod today",todays,"of",len(urls),
       "; categories",len(cfiles),"; noindex",",".join(thank))
+
+# ---- 2026-12-05 indexing fix ----
+import sys as _sys; _sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from listing_quality import THRESHOLD
+for s in ("kling-ai-global-plugin", "kling-ai-china-plugin"):
+  assert f"/p/{s}" in paths, s
+pp=[p for p in paths if p.startswith("/p/")]
+thin=[f[:-5] for f in os.listdir(os.path.join(D,"p")) if f.endswith(".html") and 'name=robots content="noindex, follow"' in open(os.path.join(D,"p",f)).read()]
+assert thin and not any(f"/p/{s}" in paths for s in thin), "noindexed listings must not be in the sitemap"
+assert len(pp)+len(thin)==len([f for f in os.listdir(os.path.join(D,"p")) if f.endswith(".html")])
+assert len(home) < 100_000, ("homepage too heavy", len(home))
+lp=open(os.path.join(D,"p","kling-ai-global-plugin.html")).read()
+assert "/api/claim" not in lp and "/api/subscribe" not in lp and "Classifieds" not in lp, "listing pages carry one small upsell line only"
+print("ok: listings indexable", len(pp), "noindex", len(thin), "(gate", THRESHOLD, "words); homepage", len(home), "bytes")

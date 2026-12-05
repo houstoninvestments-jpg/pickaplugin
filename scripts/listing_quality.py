@@ -45,3 +45,18 @@ def unique_words(p, enr=None):
 
 def indexable(p, enr=None):
     return unique_words(p, enr) >= THRESHOLD
+
+# ---- content hash for sitemap lastmod (step 6) ----
+# Only the listing's own substantive content. Excludes stars, stars_checked and
+# pushed_at (they move daily without the page saying anything new), sibling rows,
+# ads and site chrome. build_seo.py stores these in data/lastmod.json; refresh.py
+# reports how many listings actually changed.
+import hashlib as _hl
+CONTENT_FIELDS = ("name", "description", "about", "install", "homepage", "docs", "link",
+                  "category", "maker", "license", "language", "archived", "link_missing")
+ENRICH_FIELDS = ("summary", "features", "quickstart", "clients")
+
+def content_hash(p, enr=None):
+    d = {k: p.get(k) for k in CONTENT_FIELDS}
+    d["enrichment"] = {k: (enr or {}).get(k) for k in ENRICH_FIELDS}
+    return _hl.sha256(json.dumps(d, sort_keys=True, ensure_ascii=False).encode()).hexdigest()[:20]
