@@ -104,6 +104,10 @@ def sponsor(c):
   if p: return f'<div class=spons>{cad("Advertisement · this shelf is presented by",p["name"],p["description"][:120],"../p/"+p["slug"]+".html")}</div>'
   return f'<div class=spons>{cad("Classified · sponsor wanted","Sponsor the "+c+" shelf","One sponsor per category, labelled. $29/mo.","../advertise.html#sponsor",True)}</div>'
 def checked(p): return f'<dt class=mono>Checked on</dt><dd>{e(p["stars_checked"])}{" · ★ "+format(p["stars"],",")+" GitHub stars" if isinstance(p.get("stars"),int) else ""}</dd>' if p.get("stars_checked") else ""
+def _shelf(c,n=6):
+  xs=sorted([p for p in P if p["category"]==c],key=lambda p:(p.get("archived") is True,-(1 if p["slug"] in PICKS else 0),-(p.get("stars") if isinstance(p.get("stars"),int) else -1),p["name"].lower()))
+  rows="".join(f'<a class=row href="p/{p["slug"]}.html"><h3>{e(p["name"])}{vmark(p)}</h3><p>{e(p["description"][:150]+("…" if len(p["description"])>150 else ""))}</p><span class="m mono">{meta(p)}</span></a>' for p in xs[:n])
+  return f'<div class=sec><h2><a href="c/{slug(c)}.html">{e(c)}</a></h2><span class=mono><a href="c/{slug(c)}.html">All {len(xs)} on this shelf →</a></span></div><div class=cols>{rows}</div>'
 def preview_home():
   if TOP:
     p=TOP[0]; k="Advertisement · The Top Spot (paid)"; w=p.get("top_spot_note") or p["description"]
@@ -129,17 +133,17 @@ def preview_home():
   chips='<button class=on data-c="">Everything</button>'+"".join(f'<button data-c="{e(c)}">{e(c)}<sup>{count[c]}</sup></button>' for c in cats)
   hero=f"""<section class=hero2><h1>Hundreds of ChatGPT &amp; Codex plugins, scattered across GitHub. <em>Here they are in one place.</em></h1>
 <p>We gather them, sort them by hand, and show the real details (last update, license, install command) so you can tell what's worth installing. Free to browse.</p>
-<form onsubmit="event.preventDefault();document.getElementById('catalog').scrollIntoView({{behavior:'smooth'}})" role=search><input id=q type=search placeholder="memory, PDF, secrets…" aria-label="Search plugins"><button>Browse plugins</button></form>
+<form onsubmit="event.preventDefault();go();document.getElementById('catalog').scrollIntoView({{behavior:'smooth'}})" role=search><input id=q type=search placeholder="memory, PDF, secrets…" aria-label="Search plugins"><button>Browse plugins</button></form>
 <span class=mk>Made a plugin? <a href="submit.html">List it free</a> or claim your listing. Running a sale? <a href="black-friday.html">Black Friday deals</a>. New: <a href="research/state-of-codex-plugins-2026.html">State of Codex Plugins 2026</a>, our data on 339 plugin repos.</span></section><!--/hero-->"""
   return hero+how+f"""<section class=front><div>{lead}</div><div class=side3>{side}</div></section>
 {nlform("home")}<div class=sec><h2>Ads &amp; open space</h2><span class=mono>Paid placements are labelled. They never change picks or catalog order.</span></div><div class=ads>{ads and "".join(ads[:3])}</div>
 {f'<div class=sec><h2>More picks</h2><span class=mono>Our opinion, from each project&#39;s own docs · not audited</span></div><div class=cols>{picks2}</div>' if picks2 else ""}
-<div class=sec id=catalog><h2>The full catalog</h2><span class=mono id=n></span></div>
-<div class=find style="grid-template-columns:1fr"><div class=cats>{chips}</div></div>
-<p class="mono" style="color:var(--mute);margin:10px 0 0">Stars pulled from GitHub on {CHECKED or "—"}. Listed in catalog order.</p>
-<div id=list class=cols>{"".join(row(x) for x in P)}</div>
-<script>let c="",q=document.getElementById('q'),rs=[...document.querySelectorAll('#list .row')];function f(){{let t=q.value.toLowerCase(),n=0;rs.forEach(x=>{{let ok=(!c||x.dataset.c==c)&&x.textContent.toLowerCase().includes(t);x.style.display=ok?'':'none';n+=ok}});document.getElementById('n').textContent=n+' of {len(P)} shown'}}
-q.oninput=f;document.querySelectorAll('.cats button').forEach(b=>b.onclick=()=>{{document.querySelectorAll('.cats button').forEach(z=>z.classList.remove('on'));b.classList.add('on');c=b.dataset.c;f()}});f()</script>"""
+<div class=sec id=catalog><h2>Browse by shelf</h2><span class=mono>{len(P)} plugins on {len(cats)} shelves</span></div>
+<div id=res class=cols hidden></div><p class=mono id=n style="color:var(--mute)"></p>
+{"".join(_shelf(c) for c in cats)}
+<script>let q=document.getElementById('q'),R=document.getElementById('res'),N=document.getElementById('n'),C=null,T;function esc(s){{return(s||'').replace(/[&<>"]/g,c=>({{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}})[c])}}
+async function go(){{let t=q.value.trim().toLowerCase();if(!t){{R.hidden=true;N.textContent='';return}}if(!C)C=(await (await fetch('/catalog.json')).json()).plugins;let m=C.filter(p=>(p.name+' '+p.summary+' '+p.category).toLowerCase().includes(t));N.textContent=m.length+' of '+C.length+' match';R.innerHTML=m.slice(0,60).map(p=>'<a class=row href="/p/'+p.slug+'"><h3>'+esc(p.name)+'</h3><p>'+esc(p.summary)+'</p><span class="m mono">'+esc(p.category)+'</span></a>').join('');R.hidden=false}}
+q.oninput=()=>{{clearTimeout(T);T=setTimeout(go,200)}}</script>"""
 def preview_pages():
   srcs=sorted({(p["source"],p["source_url"]) for p in P})
   open(D+"/about.html","w").write(layout("How we pick — PickAPlugin",f"""<div class=prose><span class="mono" style="color:var(--acc)">About · How we pick</span><h1>How this catalog is made</h1>
