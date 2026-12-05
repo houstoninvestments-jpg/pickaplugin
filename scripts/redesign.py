@@ -60,6 +60,7 @@ pre.code{background:#fffdf8;border:1px solid var(--rule);padding:8px;font:12px '
 .how p{font-size:18px;line-height:1.5;margin:0 0 14px}.how ul{margin:0 0 16px;padding-left:1.2em}.how li{margin:0 0 8px;font-size:17px;line-height:1.45}
 .how .shelves{padding:4px 0 16px}
 .hero2 .mk{display:block;margin-top:18px;font-size:15px;color:var(--mute)}.hero2 .mk a{color:var(--acc)}
+.cmp{width:100%;border-collapse:collapse;font-size:15px;margin:8px 0 18px}.cmp th,.cmp td{border-bottom:1px solid var(--rule,#cfc6ad);padding:6px 8px;text-align:left;vertical-align:top}.cmp th{font-family:var(--font-code,monospace);font-size:11px;text-transform:uppercase;letter-spacing:.04em}
 @media(max-width:860px){.ear,.dl{display:none}.nav{justify-content:flex-start;overflow-x:auto;white-space:nowrap;gap:18px}.hero2{padding:36px 0 32px}.hero2 h1{font-size:38px}.hero2 p{font-size:18px}}"""
 open(D+"/style.css","w").write(CSS)
 def layout(title,body,depth=0,desc="An independent, hand-edited catalog of ChatGPT and Codex plugins.",robots=None):

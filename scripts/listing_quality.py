@@ -20,10 +20,21 @@ _WORD = re.compile(r"[a-z][a-z0-9'+-]{1,}")
 def load_enrichment():
     return json.load(open(ENRICH_PATH)) if os.path.exists(ENRICH_PATH) else {}
 
+def _norm(s):
+    return re.sub(r"[^a-z0-9]+", " ", (s or "").lower()).strip()
+
+def shown_summary(p, enr=None):
+    """README summary, unless it repeats the description or about text already on the page."""
+    s = (enr or {}).get("summary") or ""
+    if not s: return ""
+    ns = _norm(s)[:80]
+    if ns and (ns in _norm(p.get("about")) or ns in _norm(p.get("description"))): return ""
+    return s
+
 def text_of(p, enr=None):
     parts = [p.get("description") or "", p.get("about") or "", p.get("install") or ""]
     x = enr or {}
-    parts.append(x.get("summary") or "")
+    parts.append(shown_summary(p, x))
     parts += x.get("features") or []
     parts += [q.get("code", "") + " " + q.get("label", "") for q in x.get("quickstart") or []]
     parts += x.get("clients") or []

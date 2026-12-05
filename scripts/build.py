@@ -268,8 +268,37 @@ def related(p,n=4):
     extra=[x for x in _bycat.get(p["category"],[]) if x["slug"]!=p["slug"] and x not in top]
     top+=extra[:n-len(top)]
   return top
-from listing_quality import load_enrichment, indexable as _indexable, unique_words as _uw, THRESHOLD as _QT
+from listing_quality import load_enrichment, indexable as _indexable, unique_words as _uw, THRESHOLD as _QT, shown_summary as _ssum
 ENR=load_enrichment()
+def readme_block(p):
+  x=ENR.get(p["slug"]) or {}
+  out=""
+  s=_ssum(p,x)
+  if s: out+=f'<h2>From the README</h2><p>{e(s)}</p>'
+  if x.get("features"): out+='<h2>Features listed in the README</h2><ul class=where>'+"".join(f'<li>{e(f)}</li>' for f in x["features"])+'</ul>'
+  if x.get("clients"): out+='<h2>Works with</h2><p>The README documents setup for: '+e(", ".join(x["clients"]))+'.</p>'
+  if x.get("quickstart"): out+='<h2>Quick start from the README</h2>'+"".join(f'<p class=mono style="margin:10px 0 0">{e(q.get("label") or "")}</p><pre class=code>{e(q["code"])}</pre>' for q in x["quickstart"])
+  if out: out+=f'<p style="color:var(--mute)">Taken from the project\'s README{(" (fetched "+e(x["fetched"])+")") if x.get("fetched") else ""}. We haven\'t tested it; check the README for current steps.</p>'
+  return out
+def _facts(x):
+  bits=[]
+  if isinstance(x.get("stars"),int): bits.append(f'{x["stars"]:,} GitHub stars')
+  if x.get("license"): bits.append(x["license"])
+  if x.get("language"): bits.append(x["language"])
+  if x.get("pushed_at"): bits.append("last push "+x["pushed_at"][:10])
+  if x.get("archived"): bits.append("archived")
+  return bits
+def compare_block(p,same):
+  if not same: return ""
+  me=ENR.get(p["slug"]) or {}
+  rows=""
+  for x in [p]+same[:3]:
+    xe=ENR.get(x["slug"]) or {}
+    cl=", ".join(xe.get("clients") or []) or ("none found" if xe else "not checked")
+    nm=e(x["name"]) if x is p else f'<a href="{x["slug"]}.html">{e(x["name"])}</a>'
+    rows+=f'<tr><td>{nm}</td><td>{e(" · ".join(_facts(x)) or "n/a")}</td><td>{"yes" if x.get("install") else "no"}</td><td>{e(cl)}</td></tr>'
+  return (f'<h2>How it compares</h2><p>Side by side with similar listings in {e(p["category"])}, using only facts we pulled from GitHub and each README. Stars measure attention, not quality.</p>'
+          f'<table class=cmp><tr><th>Listing</th><th>GitHub facts</th><th>Install line</th><th>Clients in README</th></tr>{rows}</table>')
 THIN=set()
 for p in P:
   if not _indexable(p,ENR.get(p["slug"])): THIN.add(p["slug"])
@@ -288,9 +317,9 @@ for p in P:
           +(f' on {e(when)}' if when else '')
           +'. It may have been renamed, removed, or made private. The listing stays because it was on a source list we read.</p>')
   rel="".join(f'<a class=row style="grid-template-columns:70px 1fr" href="{x["slug"]}.html"><span class="no mono">{num(x)}</span><span><h3>{e(x["name"])}</h3><p>{e(x["description"])}</p></span></a>' for x in same)
-  b=f"""<article class=doc><div><a class=mono href="../index.html#catalog" style="text-decoration:none">← Catalog</a> <span class=mono>/</span> <a class=mono href="../c/{slug(p["category"])}.html" style="text-decoration:none">{e(p["category"])}</a>{'<div style="margin-top:14px"><span class=badge>Featured</span></div>' if isf else ""}<h1>{e(p["name"])}</h1>{'<p class=vbig>✓ Verified by maker <span class=mono>· paid badge: the maker claimed this listing and keeps it current</span></p>' if p.get("verified") else ""}<p class=d>{e(p["description"])}</p>{note}{about}{dead}
+  b=f"""<article class=doc><div><a class=mono href="../index.html#catalog" style="text-decoration:none">← Catalog</a> <span class=mono>/</span> <a class=mono href="../c/{slug(p["category"])}.html" style="text-decoration:none">{e(p["category"])}</a>{'<div style="margin-top:14px"><span class=badge>Featured</span></div>' if isf else ""}<h1>{e(p["name"])}</h1>{'<p class=vbig>✓ Verified by maker <span class=mono>· paid badge: the maker claimed this listing and keeps it current</span></p>' if p.get("verified") else ""}<p class=d>{e(p["description"])}</p>{note}{about}{readme_block(p)}{dead}
 <a class=btn href="/go/{p["slug"]}" rel="nofollow noopener" target=_blank>Open the project ↗</a>{(' <a class=btn href="/go/'+p["slug"]+'?to=home" rel="nofollow noopener" target=_blank>Homepage ↗</a>') if p.get("homepage") else ""}{(' <a class=btn href="/go/'+p["slug"]+'?to=docs" rel="nofollow noopener" target=_blank>Docs ↗</a>') if p.get("docs") else ""}<p class="mono vs" id=vs hidden></p>{"" if isf else '<p class=mine>Is this your plugin? <a href="../featured.html">Get featured</a>'+(f' (founding rate: $29/mo for life, first week free, {FOUNDING_LEFT} of 10 left)' if FOUNDING_ACTIVE else '')+("" if p.get("verified") else ' or <a href="../advertise.html#verified">get a Verified badge ($9/mo)</a>')+' →</p>'}
-{nlform("plugin:"+p["slug"]) if PREVIEW else ""}{claimbox(p)}{badgebox(p)}<div class=sec><h2>Also in <a href="../c/{slug(p["category"])}.html">{e(p["category"])}</a></h2><span class=mono>{BLURB.get(p["category"],"")}</span></div>{pinned(p["category"],"",  "../")}{rel}</div>
+{nlform("plugin:"+p["slug"]) if PREVIEW else ""}{claimbox(p)}{badgebox(p)}{compare_block(p,same)}<div class=sec><h2>Also in <a href="../c/{slug(p["category"])}.html">{e(p["category"])}</a></h2><span class=mono>{BLURB.get(p["category"],"")}</span></div>{pinned(p["category"],"",  "../")}{rel}</div>
 <aside class=side><span class=mono>{num(p)}</span><dl><dt class=mono>Maker</dt><dd>{e(p["maker"] or "Unknown")}</dd><dt class=mono>Category</dt><dd>{e(p["category"])}</dd>
 <dt class=mono>Listed via</dt><dd><a href="{e(p["source_url"])}">{e(p["source"])}</a></dd><dt class=mono>In our catalog since</dt><dd>{p["first_seen"]}</dd>{checked(p) if PREVIEW else ""}{ghfacts(p)}</dl>{installbox(p)}
 <p style="font-size:14px;color:var(--mute);margin-top:24px">Made this? You can <a href="../featured.html">feature it</a> or <a href="mailto:{EMAIL}?subject=Listing%20fix:%20{e(p['name'])}">ask for a correction</a>.</p></aside></article>"""
