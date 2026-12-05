@@ -1803,7 +1803,7 @@
   "key": "submission-reply-govisit-toolkit",
   "to": "jan@inhotel.io",
   "email": "jan@inhotel.io",
-  "subject": "Re: GoVisit Toolkit — Codex/ChatGPT plugin listing",
+  "subject": "Re: GoVisit Toolkit \u2014 Codex/ChatGPT plugin listing",
   "time": "2026-11-16T08:15:21",
   "date": "2026-11-16",
   "type": "submission-reply+featured-offer",
@@ -1869,7 +1869,7 @@
   "key": "submission-reply-kismet",
   "to": "ai@artarasov.com",
   "email": "ai@artarasov.com",
-  "subject": "Re: Submit Kismet — open-source Unreal Engine MCP server",
+  "subject": "Re: Submit Kismet \u2014 open-source Unreal Engine MCP server",
   "time": "2026-11-16T08:15:26",
   "date": "2026-11-16",
   "type": "submission-reply+featured-offer",
@@ -3215,5 +3215,16 @@
   "type": "submission-reply",
   "status": "sent",
   "id": "01a2457b-4b06-7ee5-9df5-c15dfdf2a63a"
+ },
+ {
+  "key": "submission-reply-allai-api",
+  "to": "urbanek.jeff@gmail.com",
+  "email": "urbanek.jeff@gmail.com",
+  "subject": "Re: Free MCP directory submission \u2014 All AI Data API",
+  "time": "2026-12-05T03:17:57",
+  "date": "2026-12-05",
+  "type": "submission-reply",
+  "status": "sent",
+  "id": "01a2457e-f178-704e-ae52-5d0f7ac4c463"
  }
 ]
