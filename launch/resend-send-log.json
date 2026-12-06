@@ -3281,5 +3281,16 @@
   "type": "submission-reply",
   "status": "sent",
   "id": "01a24d23-bc0e-7227-9324-b1b232a392d4"
+ },
+ {
+  "key": "submission-reply-makethisabook",
+  "to": "kevin@bitgate.com",
+  "email": "kevin@bitgate.com",
+  "subject": "Re: MCP Server Listing Request: MakeThisABook (Amazon KDP Book-Prep Tools)",
+  "time": "2026-12-06T17:13:29",
+  "date": "2026-12-06",
+  "type": "submission-reply",
+  "status": "sent",
+  "id": "01a24da2-417d-78e8-abbd-ca63ef4c1c66"
  }
 ]
