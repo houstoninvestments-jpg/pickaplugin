@@ -3237,5 +3237,16 @@
     "type": "submission-reply",
     "status": "sent",
     "id": "01a248c4-4abf-775d-a37f-b20c0c4b18e5"
+  },
+  {
+    "key": "listing-reply-kling-chatgpt-cursor",
+    "to": "wlain.cwb@gmail.com",
+    "email": "wlain.cwb@gmail.com",
+    "subject": "Re: Correction request: Kling AI Global and China plugin listings",
+    "time": "2026-12-05T22:05:49",
+    "date": "2026-12-05",
+    "type": "submission-reply",
+    "status": "sent",
+    "id": "01a24987-89dc-7106-bccc-1a492e9aef83"
   }
 ]
