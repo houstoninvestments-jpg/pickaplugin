@@ -8,7 +8,7 @@ Holiday deals now live at /christmas. See `launch/christmas.md` and `scripts/bui
 Aaron asked to remove the Black Friday deal link and change it to Christmas.
 - Header/hero and footer now say "Christmas deals" and point at /christmas.
 - /black-friday kept, short over note, still in the sitemap.
-- Undo: `git revert` the Dec 6 Christmas commit(s), run `python3 scripts/build.py`, then deploy per scripts/deploy_notes.md.
+- Undo: `git revert 7436775` (and the follow-up state commit if any), run `python3 scripts/build.py`, then deploy per scripts/deploy_notes.md.
 
 ## Refresh schedule (historical)
 Weekly until Dec 2 (Cyber Monday is Nov 30): Nov 3, Nov 10, Nov 17, Nov 24, then daily Nov 25–Dec 2.
