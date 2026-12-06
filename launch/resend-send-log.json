@@ -3270,5 +3270,16 @@
   "type": "submission-reply",
   "status": "sent",
   "id": "01a24d22-8107-79fa-8839-cf2ca776964a"
+ },
+ {
+  "key": "listing-reply-allai-api-inventory",
+  "to": "urbanek.jeff@gmail.com",
+  "email": "urbanek.jeff@gmail.com",
+  "subject": "Re: Free MCP directory submission \u2014 All AI Data API",
+  "time": "2026-12-06T14:55:17",
+  "date": "2026-12-06",
+  "type": "submission-reply",
+  "status": "sent",
+  "id": "01a24d23-bc0e-7227-9324-b1b232a392d4"
  }
 ]
