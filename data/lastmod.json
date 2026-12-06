@@ -60,7 +60,7 @@
 "v": 2
 },
 "https://pickaplugin.com/c/design-frontend": {
-"sig": "86c5be6a9007776c43a6",
+"sig": "1eb655b5a3d678f88556",
 "date": "2026-12-06",
 "v": 2
 },
@@ -105,7 +105,7 @@
 "v": 2
 },
 "https://pickaplugin.com/changelog": {
-"sig": "f9db8a563cb4ac73aa91",
+"sig": "83d14a37aab3c7686a50",
 "date": "2026-12-06",
 "v": 2
 },
@@ -210,7 +210,7 @@
 "v": 2
 },
 "https://pickaplugin.com/language/javascript": {
-"sig": "d79cfeb0889e5b4908f8",
+"sig": "b75f99864bf0bbcb7037",
 "date": "2026-12-06",
 "v": 2
 },
@@ -2260,13 +2260,13 @@
 "v": 2
 },
 "https://pickaplugin.com/p/kling-ai-china-plugin": {
-"sig": "c:bce4ffc4f7fb6ba3d369",
-"date": "2026-12-05",
+"sig": "c:976565b26e36cb7b3e26",
+"date": "2026-12-06",
 "v": 2
 },
 "https://pickaplugin.com/p/kling-ai-global-plugin": {
-"sig": "c:ad4026623fb6473e1cf2",
-"date": "2026-12-05",
+"sig": "c:4a0277718b5da58fef34",
+"date": "2026-12-06",
 "v": 2
 },
 "https://pickaplugin.com/p/known-agents-mcp": {
