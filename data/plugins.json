@@ -17022,5 +17022,28 @@
   "install": "# Codex\ncodex plugin marketplace add Cliping2077/somnia\n\n# Claude Code\n/plugin marketplace add Cliping2077/somnia\n/plugin install somnia@somnia-marketplace\n\n# Gemini CLI\ngemini extensions install https://github.com/Cliping2077/somnia\n\n# Any local stdio MCP client (npm: @cliping2077/somnia, Node.js 22+)\n# { \"mcpServers\": { \"somnia\": { \"command\": \"npx\", \"args\": [\"-y\", \"@cliping2077/somnia\"] } } }\n\n# Optional installer (detects clients and asks before writing files)\n# npx github:Cliping2077/somnia install\n\n# Dream Journal (local UI): npx github:Cliping2077/somnia ui\n# Official MCP Registry: io.github.Cliping2077/somnia\n# Docs: https://github.com/Cliping2077/somnia",
   "homepage": "https://cliping2077.github.io/somnia/",
   "docs": "https://github.com/Cliping2077/somnia#readme"
+ },
+ {
+  "slug": "makethisabook",
+  "name": "MakeThisABook",
+  "description": "Official MakeThisABook MCP server and CLI from Bitgate for Amazon KDP paperback prep: spine width, full-wrap cover dimensions, interior gutters, multi-marketplace print costs and royalties, and upload preflight checks. The remote endpoint is free and needs no API key. The local server also generates Typst book templates. Official MCP Registry: com.makethisabook/kdp-tools.",
+  "about": "MakeThisABook is a Bitgate product. This listing covers the official KDP book-prep MCP server and CLI in https://github.com/bitgate/makethisabook-mcp (MIT licensed, TypeScript). You can connect the hosted Streamable HTTP endpoint at https://makethisabook.com/mcp with no API key, or run the local stdio server and CLI with npx -y github:bitgate/makethisabook-mcp (Node.js 20 or newer, no runtime package dependencies and no install scripts).\n\nOn December 6, 2026 the remote endpoint answered MCP initialize and tools/list with 5 tools: kdp_spine_and_cover, kdp_margins_and_gutter, kdp_royalty_and_print_cost, kdp_preflight_check, and makethisabook_plans_and_formats. The public repo and local server also register a sixth tool, kdp_typst_template, which returns ready-to-compile Typst book.typ and cover.typ sources. That typst tool was not advertised on the remote endpoint when we checked.\n\nThe local CLI and stdio server do their KDP math on your machine and do not call the network. The CLI init command writes Typst files into a folder you choose. If you use the remote endpoint, the tool arguments you send (trim size, page count, paper stock, list price, and optional cover measurements) go to makethisabook.com. Bitgate's privacy policy at https://makethisabook.com/privacy covers the website product, including IP addresses used for rate limits.\n\nThe MCP calculators themselves are free, as are the browser KDP tools on the site. MakeThisABook also sells finished KDP files (print PDF, full-wrap cover, EPUB, and DOCX) from $19 for a Single-Book Pass, with a free outline and first-chapter preview and free interior PDF formatting for uploaded manuscripts up to 120 pages. The plans tool returns current plan details. Official MCP Registry: com.makethisabook/kdp-tools (active).",
+  "maker": "Bitgate",
+  "link": "https://github.com/bitgate/makethisabook-mcp",
+  "category": "Docs, Content & SEO",
+  "source": "editor-added",
+  "source_url": "https://github.com/bitgate/makethisabook-mcp",
+  "source_section": "Maker submission",
+  "first_seen": "2026-12-06",
+  "featured": false,
+  "stars": 0,
+  "stars_checked": "2026-12-06",
+  "archived": false,
+  "pushed_at": "2026-12-06",
+  "license": "MIT",
+  "language": "TypeScript",
+  "install": "# Remote MCP (https://makethisabook.com/mcp, no API key)\n\n# Claude Code\nclaude mcp add --transport http makethisabook https://makethisabook.com/mcp\n\n# Cursor: add to .cursor/mcp.json or ~/.cursor/mcp.json\n# { \"mcpServers\": { \"makethisabook\": { \"url\": \"https://makethisabook.com/mcp\" } } }\n\n# VS Code: add to .vscode/mcp.json\n# { \"servers\": { \"makethisabook\": { \"type\": \"http\", \"url\": \"https://makethisabook.com/mcp\" } } }\n\n# Windsurf: add to ~/.codeium/windsurf/mcp_config.json\n# { \"mcpServers\": { \"makethisabook\": { \"serverUrl\": \"https://makethisabook.com/mcp\" } } }\n\n# OpenAI Codex CLI: add to ~/.codex/config.toml\n# [mcp_servers.makethisabook]\n# url = \"https://makethisabook.com/mcp\"\n\n# Gemini CLI: add to ~/.gemini/settings.json\n# { \"mcpServers\": { \"makethisabook\": { \"httpUrl\": \"https://makethisabook.com/mcp\" } } }\n\n# Claude Desktop also supports the remote URL under Settings -> Connectors.\n\n# Local stdio MCP and CLI (Node.js 20+, npx -y github:bitgate/makethisabook-mcp)\n\n# Claude Code\nclaude mcp add makethisabook -- npx -y github:bitgate/makethisabook-mcp\n\n# Cursor / Claude Desktop / Windsurf / Gemini CLI: command npx, args [\"-y\", \"github:bitgate/makethisabook-mcp\"]\n\n# VS Code\n# { \"servers\": { \"makethisabook\": { \"type\": \"stdio\", \"command\": \"npx\", \"args\": [\"-y\", \"github:bitgate/makethisabook-mcp\"] } } }\n\n# OpenAI Codex CLI\n# [mcp_servers.makethisabook]\n# command = \"npx\"\n# args = [\"-y\", \"github:bitgate/makethisabook-mcp\"]\n\n# CLI examples\n# npx -y github:bitgate/makethisabook-mcp spine --pages 240 --trim 6x9 --paper cream\n# npx -y github:bitgate/makethisabook-mcp init ./my-book --title \"Field Guide\" --author \"Jane Doe\" --trim 6x9 --paper cream\n\n# Official MCP Registry: com.makethisabook/kdp-tools\n# Docs: https://github.com/bitgate/makethisabook-mcp\n# Site: https://makethisabook.com",
+  "homepage": "https://makethisabook.com",
+  "docs": "https://github.com/bitgate/makethisabook-mcp"
  }
 ]

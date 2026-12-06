@@ -5,8 +5,8 @@
 "v": 2
 },
 "https://pickaplugin.com/about": {
-"sig": "180bfb71a8b6e90a3bfa",
-"date": "2026-12-05",
+"sig": "2d6fedf3e175c40bcfc3",
+"date": "2026-12-06",
 "v": 2
 },
 "https://pickaplugin.com/advertise": {
@@ -65,7 +65,7 @@
 "v": 2
 },
 "https://pickaplugin.com/c/docs-content-seo": {
-"sig": "5f7b82df5c608023f4bb",
+"sig": "be7d51d1d7f2292cfccc",
 "date": "2026-12-06",
 "v": 2
 },
@@ -105,7 +105,7 @@
 "v": 2
 },
 "https://pickaplugin.com/changelog": {
-"sig": "168b3041b68899120c97",
+"sig": "7be55dd1397a9ec11676",
 "date": "2026-12-06",
 "v": 2
 },
@@ -235,7 +235,7 @@
 "v": 2
 },
 "https://pickaplugin.com/language/typescript": {
-"sig": "258b96d9ec2489f7d041",
+"sig": "3f9aa6a57a1b25a4f0d0",
 "date": "2026-12-06",
 "v": 2
 },
@@ -260,7 +260,7 @@
 "v": 2
 },
 "https://pickaplugin.com/license/mit": {
-"sig": "4c339791f8802d2485d3",
+"sig": "44cb5e6e88cc15413a6a",
 "date": "2026-12-06",
 "v": 2
 },
@@ -2512,6 +2512,11 @@
 "https://pickaplugin.com/p/make-the-film": {
 "sig": "c:1398fc782e3ce85de961",
 "date": "2026-12-05",
+"v": 2
+},
+"https://pickaplugin.com/p/makethisabook": {
+"sig": "c:fd1fbfd685261580207a",
+"date": "2026-12-06",
 "v": 2
 },
 "https://pickaplugin.com/p/mancer-mcp": {
