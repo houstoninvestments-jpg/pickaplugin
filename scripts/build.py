@@ -472,6 +472,7 @@ open(D+"/advertise.html","w").write(layout("Advertise — PickAPlugin",f"""<div 
 exec(open(os.path.join(ROOT,"scripts","build_tools.py")).read())
 exec(open(os.path.join(ROOT,"scripts","build_roundup.py")).read())
 exec(open(os.path.join(ROOT,"scripts","build_blackfriday.py")).read())
+exec(open(os.path.join(ROOT,"scripts","build_christmas.py")).read())
 exec(open(os.path.join(ROOT,"scripts","build_research.py")).read())
 exec(open(os.path.join(ROOT,"scripts","build_mcp.py")).read())
 exec(open(os.path.join(ROOT,"scripts","build_reports.py")).read())

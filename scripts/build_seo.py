@@ -5,7 +5,7 @@
 # INDEX: home, /p/*, /c/* (category hubs; old /best/<cat> 301 here), guides, real tool pages,
 #   language/license pages that pass the gate, about, faq, research, blog articles, advertise,
 #   submit, featured, mcp-server, privacy, terms, changelog, badge, the /compare hub, the
-#   /alternatives directory page, languages, licenses, reports, newsletter, black-friday.
+#   /alternatives directory page, languages, licenses, reports, newsletter, black-friday, christmas.
 # NOINDEX (and omitted from the sitemap): thank-you/form pages (claimed, confirm, confirmed,
 #   subscribed, unsubscribed, form-error).
 # 301 via worker/index.js (and run_worker_first in wrangler.toml / upload_buckets.py):

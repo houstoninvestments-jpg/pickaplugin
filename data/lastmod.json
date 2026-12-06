@@ -1,6 +1,6 @@
 {
 "https://pickaplugin.com/": {
-"sig": "26e4a6d9c5167c5ec285",
+"sig": "051e81c2a2931175db4f",
 "date": "2026-12-06",
 "v": 2
 },
@@ -25,8 +25,8 @@
 "v": 2
 },
 "https://pickaplugin.com/black-friday": {
-"sig": "cb60e178f1584a023495",
-"date": "2026-11-17",
+"sig": "1e6286ba389b2990c7cf",
+"date": "2026-12-06",
 "v": 2
 },
 "https://pickaplugin.com/blog": {
@@ -105,7 +105,12 @@
 "v": 2
 },
 "https://pickaplugin.com/changelog": {
-"sig": "9fbf957a2158931472bb",
+"sig": "168b3041b68899120c97",
+"date": "2026-12-06",
+"v": 2
+},
+"https://pickaplugin.com/christmas": {
+"sig": "7557f0b7eadf98c7e17c",
 "date": "2026-12-06",
 "v": 2
 },
