@@ -60,7 +60,7 @@
 "v": 2
 },
 "https://pickaplugin.com/c/design-frontend": {
-"sig": "af2438b887215cdb50f0",
+"sig": "b7b5fc588bf017780d36",
 "date": "2026-12-05",
 "v": 2
 },
@@ -105,7 +105,7 @@
 "v": 2
 },
 "https://pickaplugin.com/changelog": {
-"sig": "a3d514f110218a1b206a",
+"sig": "cf528a44aa43b22dd278",
 "date": "2026-12-05",
 "v": 2
 },
@@ -2260,12 +2260,12 @@
 "v": 2
 },
 "https://pickaplugin.com/p/kling-ai-china-plugin": {
-"sig": "c:8a52c113792dd8ad792c",
+"sig": "c:bce4ffc4f7fb6ba3d369",
 "date": "2026-12-05",
 "v": 2
 },
 "https://pickaplugin.com/p/kling-ai-global-plugin": {
-"sig": "c:1a288c5b7472610b5158",
+"sig": "c:ad4026623fb6473e1cf2",
 "date": "2026-12-05",
 "v": 2
 },
