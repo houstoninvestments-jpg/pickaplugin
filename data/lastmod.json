@@ -5,7 +5,7 @@
 "v": 2
 },
 "https://pickaplugin.com/about": {
-"sig": "c23bfb008ee42a0a6d9b",
+"sig": "58bd22fa4b5dfd3ad7a7",
 "date": "2026-12-05",
 "v": 2
 },
@@ -80,8 +80,8 @@
 "v": 2
 },
 "https://pickaplugin.com/c/messaging-remote": {
-"sig": "7bf9ae42f1e8c809a7dd",
-"date": "2026-12-03",
+"sig": "561492aa9a1ffb598c8c",
+"date": "2026-12-05",
 "v": 2
 },
 "https://pickaplugin.com/c/miscellany": {
@@ -105,7 +105,7 @@
 "v": 2
 },
 "https://pickaplugin.com/changelog": {
-"sig": "ecac6013e301ece82729",
+"sig": "a3d514f110218a1b206a",
 "date": "2026-12-05",
 "v": 2
 },
@@ -2752,6 +2752,11 @@
 "https://pickaplugin.com/p/no-stairs-please-mcp": {
 "sig": "c:5552e771b1a315b70235",
 "date": "2026-12-01",
+"v": 2
+},
+"https://pickaplugin.com/p/nodemcp": {
+"sig": "c:9f41d40a6f4b2b3181b3",
+"date": "2026-12-05",
 "v": 2
 },
 "https://pickaplugin.com/p/noderings": {
