@@ -1,10 +1,10 @@
 # PickAPlugin state (read first, update last)
 
-Updated: 2026-12-05 10:05 PM CT
+Updated: 2026-12-06 2:48 PM CT
 
 ## Status
 - Site: https://pickaplugin.com on Cloudflare Worker "pickaplugin" (deploy: scripts/deploy_notes.md + scripts/upload_buckets.py via user-Cloudflare execute, truncate:false). www 301s to apex.
-- Catalog: 846 plugins live as of Dec 5 10:05 PM CT (deploy of git ebe3475, including the NodeMCP listing from ec7d974). Home title still shows 800+. Built 321 indexable URLs (258 listings pass the 60-word gate).
+- Catalog: 846 plugins live as of Dec 6 2:48 PM CT (deploy of git 2c9901a). Home title still shows 800+. Built 321 indexable URLs (258 listings pass the 60-word gate). Somnia was committed in 6cd7b75 from a parallel worktree change but was not part of that deploy.
 - Revenue: $0. Founding featured spots: 0 of 10 taken. Launch package ($79): 0 orders.
 - Google: indexing collapsed around Nov 9 (quality). Thin-page cleanup shipped Nov 21 (9fd2d90). Nov 30 interim look (GSC connector, sc-domain:pickaplugin.com works): 0 clicks / 0 impressions every day since Nov 15; / still not recrawled since Nov 10; Nov 22 guides still unknown to Google; /best/data-backend 301 still unseen. Sitemap resubmitted Nov 30. Pages report not available via API. Next: Dec 7 Monday meeting, pass/fail Dec 14.
 - Bing: AI answers cite our guides and the Nov roundup (95 citations over 3 months, as of Nov 23). Bing Webmaster needs a browser session; skipped Nov 30 (no connector). Topics Portfolio not available for the site yet.
