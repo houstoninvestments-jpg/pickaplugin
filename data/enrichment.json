@@ -4127,5 +4127,20 @@
   ],
   "readme_sha": "8258318ea0db3d85",
   "fetched": "2026-12-05"
+ },
+ "somnia": {
+  "summary": "Somnia is long-term memory for AI coding agents such as Claude Code, Codex, and Gemini CLI. It keeps memories in a folder on your computer, ties each consolidated memory to a quote from the conversation it came from, and lets you review, share, or remove them in a local journal. \"Sleep\" is only a name: it means consolidating memories while the agent is idle (10 minutes by default). Somnia is not a sleep-health app. While the agent is idle, supported clients show a small sleeping indicator in their own interface, and typing wakes it at once.",
+  "quickstart": [
+   {
+    "label": "Quick Start",
+    "code": "npx github:Cliping2077/somnia install"
+   }
+  ],
+  "clients": [
+   "Claude Code",
+   "Gemini CLI"
+  ],
+  "readme_sha": "40ac7809ca261986",
+  "fetched": "2026-12-06"
  }
 }

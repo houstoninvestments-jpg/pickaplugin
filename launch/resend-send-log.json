@@ -3248,5 +3248,16 @@
     "type": "submission-reply",
     "status": "sent",
     "id": "01a24987-89dc-7106-bccc-1a492e9aef83"
+  },
+  {
+    "key": "listing-reply-kling-readme-refresh",
+    "to": "wlain.cwb@gmail.com",
+    "email": "wlain.cwb@gmail.com",
+    "subject": "Re: Correction request: refresh Kling AI plugin listings",
+    "time": "2026-12-06T14:48:53",
+    "date": "2026-12-06",
+    "type": "submission-reply",
+    "status": "sent",
+    "id": "01a24d1d-e174-7a49-9ad6-d0b4b864fa3b"
   }
 ]
