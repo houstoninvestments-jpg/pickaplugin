@@ -3415,5 +3415,16 @@
   "cooldown_waiver": "Aaron waived the 7-day rule on Dec 6, 2026 for this one TinyLaunch maker note only. Waiver does not change the cooldown rule for anything else.",
   "status": "sent",
   "id": "01a250d5-32e4-720a-8ec4-8c6790407d94"
+ },
+ {
+  "key": "submission-reply-health-mcp",
+  "to": "healthmcp-team@iddo.ongamut.so",
+  "email": "healthmcp-team@iddo.ongamut.so",
+  "subject": "Re: Submit a plugin: Health MCP (Apple Health for Codex, local MCP)",
+  "time": "2026-12-07T11:14:57",
+  "date": "2026-12-07",
+  "type": "submission-reply",
+  "status": "sent",
+  "id": "01a25180-6290-7eee-a682-e0bbfd014946"
  }
 ]
