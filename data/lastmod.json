@@ -5,7 +5,7 @@
 "v": 2
 },
 "https://pickaplugin.com/about": {
-"sig": "cb9e0e400c779e2b21a5",
+"sig": "776c7001744f0eaeb8ea",
 "date": "2026-12-07",
 "v": 2
 },
@@ -75,7 +75,7 @@
 "v": 2
 },
 "https://pickaplugin.com/c/memory-context": {
-"sig": "015a881c20b16a7f629e",
+"sig": "1e9f300541a95694b472",
 "date": "2026-12-07",
 "v": 2
 },
@@ -105,7 +105,7 @@
 "v": 2
 },
 "https://pickaplugin.com/changelog": {
-"sig": "4325cb768c1d8702555e",
+"sig": "05ddeff16a64f77f7e88",
 "date": "2026-12-07",
 "v": 2
 },
@@ -235,7 +235,7 @@
 "v": 2
 },
 "https://pickaplugin.com/language/typescript": {
-"sig": "8de483a6c4405226edf9",
+"sig": "8c1a4695d3b2a132086d",
 "date": "2026-12-07",
 "v": 2
 },
@@ -260,7 +260,7 @@
 "v": 2
 },
 "https://pickaplugin.com/license/mit": {
-"sig": "c2d4c53eb2777b8659ca",
+"sig": "a47671680aa556b0e7f2",
 "date": "2026-12-07",
 "v": 2
 },
@@ -1997,6 +1997,11 @@
 "https://pickaplugin.com/p/hawkscan-mcp": {
 "sig": "c:d0d9c9d13f17252b0ea3",
 "date": "2026-12-04",
+"v": 2
+},
+"https://pickaplugin.com/p/health-mcp": {
+"sig": "c:bc2e8626ef0b4ef66826",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/hera-agent-godot": {
