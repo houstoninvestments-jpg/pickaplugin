@@ -1,11 +1,11 @@
 {
 "https://pickaplugin.com/": {
-"sig": "3e4ba7fe55a1daefb6d0",
+"sig": "c153631afebf7978d7f6",
 "date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/about": {
-"sig": "395bd44baec08ab4f525",
+"sig": "cb9e0e400c779e2b21a5",
 "date": "2026-12-07",
 "v": 2
 },
@@ -40,12 +40,12 @@
 "v": 2
 },
 "https://pickaplugin.com/blog/best-codex-plugins-november-2026": {
-"sig": "a5fb4365e104ff063a40",
-"date": "2026-12-06",
+"sig": "4e7b0c23a8aca15f9561",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/c/agent-workflows": {
-"sig": "c4e2abef12d4a477d99c",
+"sig": "e4cd8e5c4b8e79c82dba",
 "date": "2026-12-07",
 "v": 2
 },
@@ -60,27 +60,27 @@
 "v": 2
 },
 "https://pickaplugin.com/c/design-frontend": {
-"sig": "96c1f2324640ee765088",
+"sig": "4fde16bce391a1fe4bbd",
 "date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/c/docs-content-seo": {
-"sig": "d2e4a6a5defdf26b4451",
+"sig": "23e471b7753be3eb1c1b",
 "date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/c/industry-tools": {
-"sig": "c40af480772a23739413",
+"sig": "c47c62fc58efceef85d2",
 "date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/c/memory-context": {
-"sig": "204067caa4d67252fa71",
+"sig": "015a881c20b16a7f629e",
 "date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/c/messaging-remote": {
-"sig": "98992a76f357807f73df",
+"sig": "1d43277641e485fcce34",
 "date": "2026-12-07",
 "v": 2
 },
@@ -95,7 +95,7 @@
 "v": 2
 },
 "https://pickaplugin.com/c/security-governance": {
-"sig": "63db739890662d61993f",
+"sig": "3778140e6feaf4853e9a",
 "date": "2026-12-07",
 "v": 2
 },
@@ -105,7 +105,7 @@
 "v": 2
 },
 "https://pickaplugin.com/changelog": {
-"sig": "1a91006fa7ade45200d8",
+"sig": "4325cb768c1d8702555e",
 "date": "2026-12-07",
 "v": 2
 },
@@ -120,7 +120,7 @@
 "v": 2
 },
 "https://pickaplugin.com/compare": {
-"sig": "e689022fb6b2097b343a",
+"sig": "3704c65f448b36b23d4c",
 "date": "2026-12-07",
 "v": 2
 },
@@ -215,12 +215,12 @@
 "v": 2
 },
 "https://pickaplugin.com/language/javascript": {
-"sig": "558e70554d54ef3710d8",
+"sig": "7de25393fe51140373c2",
 "date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/language/python": {
-"sig": "68a0510d04f3c928c468",
+"sig": "cc58331df2d206985ea3",
 "date": "2026-12-07",
 "v": 2
 },
@@ -235,7 +235,7 @@
 "v": 2
 },
 "https://pickaplugin.com/language/typescript": {
-"sig": "3a19625713cd0e37bcfe",
+"sig": "8de483a6c4405226edf9",
 "date": "2026-12-07",
 "v": 2
 },
@@ -250,7 +250,7 @@
 "v": 2
 },
 "https://pickaplugin.com/license/apache-2-0": {
-"sig": "fbf76a8a0d337b425541",
+"sig": "5aa6e6ccb0858151c189",
 "date": "2026-12-07",
 "v": 2
 },
@@ -260,7 +260,7 @@
 "v": 2
 },
 "https://pickaplugin.com/license/mit": {
-"sig": "fe4193584bcc4b367820",
+"sig": "c2d4c53eb2777b8659ca",
 "date": "2026-12-07",
 "v": 2
 },
@@ -305,18 +305,18 @@
 "v": 2
 },
 "https://pickaplugin.com/p/a-team": {
-"sig": "c:7a32a734dc1f084c7fb4",
-"date": "2026-12-04",
+"sig": "c:e8cdb9ddd3ab95fa8435",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/a1-gallery": {
-"sig": "c:80764a72a7c92f034b86",
-"date": "2026-12-03",
+"sig": "c:c6c8f3444df1f3fd4406",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/abliterate": {
-"sig": "c:215a18ea58368f311703",
-"date": "2026-12-04",
+"sig": "c:a876790fdd6f2469f2e1",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/abuzzhive": {
@@ -325,8 +325,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/actera": {
-"sig": "c:1a5e24bc1eedf4b8c0f0",
-"date": "2026-12-03",
+"sig": "c:5860fc0aa5309931a5d9",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/actvox": {
@@ -335,8 +335,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/admakeai": {
-"sig": "c:c26adffc4becf666b72c",
-"date": "2026-12-02",
+"sig": "c:7ec9f7ce6e312290d675",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/aegis": {
@@ -345,8 +345,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/agency-continuity-audit": {
-"sig": "c:9cf236f08c17f0dd83bb",
-"date": "2026-12-01",
+"sig": "c:aa5e018b19501996dd93",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/agent-computer-use": {
@@ -370,8 +370,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/agent-guard": {
-"sig": "c:c5571310754cbc45dbc7",
-"date": "2026-12-04",
+"sig": "c:0010a0206ce3d6452d0c",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/agent-harness-skills": {
@@ -385,8 +385,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/agent-retro": {
-"sig": "c:abfdec04660b0ad7e440",
-"date": "2026-12-01",
+"sig": "c:2568fbfb6729d0c0fa64",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/agent-screenplay": {
@@ -395,13 +395,13 @@
 "v": 2
 },
 "https://pickaplugin.com/p/agent-session-lineage": {
-"sig": "c:cf1f8df3931ba13e7d57",
-"date": "2026-11-22",
+"sig": "c:9843c859242410db9899",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/agent-vision": {
-"sig": "c:549487dbaf31b3df1ac8",
-"date": "2026-12-02",
+"sig": "c:3e509c2e282d45cee6c7",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/agent-workflow-system": {
@@ -410,8 +410,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/agentavow-trust": {
-"sig": "c:2bdd04affe9812445bd3",
-"date": "2026-12-01",
+"sig": "c:e97922bcf965c391013f",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/agentcut": {
@@ -424,14 +424,19 @@
 "date": "2026-11-22",
 "v": 2
 },
+"https://pickaplugin.com/p/agentdream": {
+"sig": "c:8daef8ce31955bd70e4f",
+"date": "2026-12-07",
+"v": 2
+},
 "https://pickaplugin.com/p/agentdrives": {
-"sig": "c:6f5bee0116461902b8cf",
-"date": "2026-12-04",
+"sig": "c:361c66577c446adff353",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/agentgram": {
-"sig": "c:c93ab1eda7b9a68765e0",
-"date": "2026-12-03",
+"sig": "c:503471cfaf503a63f061",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/agentgrown": {
@@ -440,8 +445,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/agentic-readiness-assessment": {
-"sig": "c:1268fd63cdd72cc0ed3d",
-"date": "2026-12-04",
+"sig": "c:4a25e01df102c04f600c",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/agentic-ui": {
@@ -455,13 +460,13 @@
 "v": 2
 },
 "https://pickaplugin.com/p/agentkit-by-scalekit": {
-"sig": "c:0612c1b59c7f6a1dd077",
-"date": "2026-12-04",
+"sig": "c:6d69f7a55b5e246832f9",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/agentmart": {
-"sig": "c:c3a9b1ca356037b06d9d",
-"date": "2026-11-25",
+"sig": "c:8adfde0e9bc08ea9fd5a",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/agentops": {
@@ -485,43 +490,43 @@
 "v": 2
 },
 "https://pickaplugin.com/p/agiflow": {
-"sig": "c:cd46a9324ecfce2a7c29",
-"date": "2026-11-30",
+"sig": "c:7d03b93742962ab2dbf4",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/ahel": {
-"sig": "c:1d672d2fe9d147ef98bf",
-"date": "2026-11-27",
+"sig": "c:758e88b8deb8a5c5884d",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/ai-coding-daily-report": {
-"sig": "c:b75c83f9c5b9752de8c1",
-"date": "2026-11-22",
+"sig": "c:8d96c0fb999558db3ff3",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/ai-native-sdlc-loop": {
-"sig": "c:461b2882f9637c7142de",
-"date": "2026-12-03",
+"sig": "c:1a00dd73364420d5107f",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/ai-science-tracker": {
-"sig": "c:1c5f685c9a9d5901e03b",
-"date": "2026-12-03",
+"sig": "c:4fc4a7b72029ab51ad5a",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/ai-sdr-kit": {
-"sig": "c:725ab70ddcb49f92a83c",
-"date": "2026-11-24",
+"sig": "c:6391c265b6582e72c810",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/aiapipk-check": {
-"sig": "c:a69159249258545febf9",
-"date": "2026-12-03",
+"sig": "c:f455f82ce10e5553d8b9",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/aiboarding": {
-"sig": "c:3d518db171897c794c67",
-"date": "2026-12-03",
+"sig": "c:8950e5cdf491bc2efb2f",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/aident-loadout": {
@@ -540,8 +545,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/alcove": {
-"sig": "c:2c873392dc45e837c9b3",
-"date": "2026-11-22",
+"sig": "c:5b827339e7bac3aff9ee",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/allai-api": {
@@ -565,8 +570,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/amazon-249-byte-search-terms-optimizer": {
-"sig": "c:c562e74b7377dd54dd00",
-"date": "2026-11-24",
+"sig": "c:9bb576a2cc10b81d5e1a",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/amazon-listing-kit": {
@@ -600,8 +605,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/antigravity-2-0": {
-"sig": "c:f13d05b231abb1944bbe",
-"date": "2026-12-05",
+"sig": "c:6c6525304e3b317bb396",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/antigravity-workspace-template": {
@@ -650,8 +655,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/archcore": {
-"sig": "c:42adad757c51ebf8420f",
-"date": "2026-12-03",
+"sig": "c:f9c018756e5244dd983f",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/archlang": {
@@ -660,13 +665,13 @@
 "v": 2
 },
 "https://pickaplugin.com/p/arcmira-youtube-transcript-search": {
-"sig": "c:095e51b49afbdba4af4d",
-"date": "2026-12-03",
+"sig": "c:ab573d04b9d16a657e03",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/armorcodex": {
-"sig": "c:dfa7441ef7a297664bb3",
-"date": "2026-12-04",
+"sig": "c:d11cd62909d1e9a17e5a",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/artificial-studio-mcp": {
@@ -675,13 +680,13 @@
 "v": 2
 },
 "https://pickaplugin.com/p/asitis": {
-"sig": "c:81f2db6b56169dc8cf27",
-"date": "2026-12-03",
+"sig": "c:d169792688c86e6f9b05",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/asoscan": {
-"sig": "c:39fa637001696b893a26",
-"date": "2026-12-06",
+"sig": "c:e3575b62d3748746b083",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/assay": {
@@ -700,8 +705,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/atomlane": {
-"sig": "c:ca977470da537d29efd2",
-"date": "2026-12-04",
+"sig": "c:508adcd11221ed1d2e77",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/auditdeck": {
@@ -730,13 +735,13 @@
 "v": 2
 },
 "https://pickaplugin.com/p/axonflow": {
-"sig": "c:b417075a591c3f3e1989",
-"date": "2026-12-05",
+"sig": "c:933ba22b47cedd834499",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/aymu": {
-"sig": "c:befec3cd04166ecfe533",
-"date": "2026-12-03",
+"sig": "c:3a32059d846300689407",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/b2b-market-lead-intelligence": {
@@ -750,8 +755,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/babok-analyst": {
-"sig": "c:0a1227778403e5a77aac",
-"date": "2026-12-02",
+"sig": "c:dcb4b1675b6bcd058120",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/ballast-mcp": {
@@ -760,13 +765,13 @@
 "v": 2
 },
 "https://pickaplugin.com/p/bankbridge": {
-"sig": "c:c5e348dba165e4107abb",
-"date": "2026-11-22",
+"sig": "c:2ea2a9b603f1e4681cb1",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/banking-access-index": {
-"sig": "c:fca8d384c2d32a07d95d",
-"date": "2026-12-03",
+"sig": "c:7ae6c201650a6ac0b5d8",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/batchdata": {
@@ -785,18 +790,18 @@
 "v": 2
 },
 "https://pickaplugin.com/p/bestprice": {
-"sig": "c:964ac5e2d004b4967a87",
-"date": "2026-12-04",
+"sig": "c:f035b5e6fa9e0312d892",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/bgs-modding-superpowers": {
-"sig": "c:e2a322728d9ef87b73b2",
-"date": "2026-12-03",
+"sig": "c:f648145e03971c282c98",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/bifrost": {
-"sig": "c:55a55758e6c871e4b1da",
-"date": "2026-12-03",
+"sig": "c:38073b27f7562a80fbfc",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/bindry": {
@@ -820,8 +825,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/bowmark": {
-"sig": "c:8053de2f9f1d6f41612b",
-"date": "2026-12-04",
+"sig": "c:98f345da25c077cf4b8a",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/boxery": {
@@ -845,8 +850,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/bring-your-ai-migration-auditor": {
-"sig": "c:0abedc2211bad0957775",
-"date": "2026-12-04",
+"sig": "c:3d5596471b8a66889d1c",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/brooks-lint": {
@@ -885,8 +890,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/bulkhead": {
-"sig": "c:35d90d73ca717209f651",
-"date": "2026-11-22",
+"sig": "c:c69c91931d2563d9ca20",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/bulktranscripts-youtube-transcripts": {
@@ -895,8 +900,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/bull-estate": {
-"sig": "c:d19b5bffcaec3d710a62",
-"date": "2026-12-03",
+"sig": "c:c2847ce35704e3fe5109",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/burpsuite-mcp-bridge": {
@@ -905,7 +910,7 @@
 "v": 2
 },
 "https://pickaplugin.com/p/cachescope": {
-"sig": "c:7829e129e019916c3376",
+"sig": "c:0f9badddfcfa02684d49",
 "date": "2026-12-07",
 "v": 2
 },
@@ -930,8 +935,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/call-me": {
-"sig": "c:1db2a03b98704b29a68e",
-"date": "2026-12-01",
+"sig": "c:f831a4d67032893edfb2",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/calorie-cub": {
@@ -940,8 +945,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/candor-finance": {
-"sig": "c:095c72f614c362823e93",
-"date": "2026-11-24",
+"sig": "c:0c496c80907461961348",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/canonry": {
@@ -965,13 +970,13 @@
 "v": 2
 },
 "https://pickaplugin.com/p/car-rental-business-skills": {
-"sig": "c:849b58619af3977e3901",
-"date": "2026-12-03",
+"sig": "c:dd747003ddb7764b657b",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/carsxe": {
-"sig": "c:f8335cb6003faeacc044",
-"date": "2026-12-03",
+"sig": "c:824a5112507b2b133e94",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/casefile": {
@@ -990,8 +995,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/centricmem": {
-"sig": "c:a5714c147672298a49bf",
-"date": "2026-12-05",
+"sig": "c:6b9500cb83eec79bc1f6",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/cesium-mcp": {
@@ -1010,8 +1015,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/chordsi": {
-"sig": "c:a108a7816c0f71751799",
-"date": "2026-12-04",
+"sig": "c:62f167d3b9cc9e945086",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/chrome-devtools": {
@@ -1020,8 +1025,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/chunsik-s-garage": {
-"sig": "c:5389a8062378c60592ff",
-"date": "2026-12-02",
+"sig": "c:ae9f65f9a6f8d98f9b5a",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/citadel": {
@@ -1030,13 +1035,13 @@
 "v": 2
 },
 "https://pickaplugin.com/p/clamshell": {
-"sig": "c:f978a322b249fb2642c8",
-"date": "2026-12-03",
+"sig": "c:69733d69ec463124dc54",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/claude-code-codex-plugin": {
-"sig": "c:48f3198c76fd693a8b97",
-"date": "2026-12-04",
+"sig": "c:026cf58dc59563b7a4e7",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/claude-code-for-codex": {
@@ -1045,8 +1050,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/claude-code-harness": {
-"sig": "c:a188d811877c4bc0a616",
-"date": "2026-11-27",
+"sig": "c:df6241bc70ad59fbfb23",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/claude-code-skills": {
@@ -1055,8 +1060,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/claude-math": {
-"sig": "c:074d119e358e757de7f1",
-"date": "2026-11-30",
+"sig": "c:f11df5028dc457dae500",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/claude-octopus": {
@@ -1075,8 +1080,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/claudemon": {
-"sig": "c:ac96ce568614548ce01f",
-"date": "2026-12-02",
+"sig": "c:d457de9fa7de095f64b8",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/clavem-mcp": {
@@ -1090,8 +1095,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/clean-room": {
-"sig": "c:5f87e28e889e5273cd58",
-"date": "2026-12-04",
+"sig": "c:97aaf31a5d76dd1645be",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/clean-your-phone": {
@@ -1100,18 +1105,18 @@
 "v": 2
 },
 "https://pickaplugin.com/p/clera": {
-"sig": "c:bb88308cd6665085a97c",
-"date": "2026-12-02",
+"sig": "c:0433d0300405e4d11704",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/click": {
-"sig": "c:4dd06e1fa2a2263eaaf2",
-"date": "2026-12-02",
+"sig": "c:834e076d57551fd87ffb",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/clickwise": {
-"sig": "c:a856372ba93c87943315",
-"date": "2026-11-30",
+"sig": "c:9102459e656622b77785",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/clipwrapper-mcp": {
@@ -1125,13 +1130,13 @@
 "v": 2
 },
 "https://pickaplugin.com/p/cloudgpu": {
-"sig": "c:ed8b475b1e7c1b5fe635",
-"date": "2026-12-02",
+"sig": "c:1304491a1822df390ce3",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/clueless": {
-"sig": "c:c6d6457d25fc51bb18cc",
-"date": "2026-12-03",
+"sig": "c:243b232caa7323f22866",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/clypmint-b-roll": {
@@ -1150,8 +1155,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/codetruss": {
-"sig": "c:4aaa2afd772c6709de80",
-"date": "2026-12-02",
+"sig": "c:6bdacba330c53f639d09",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/codex-agenteam": {
@@ -1160,8 +1165,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/codex-agents-workflow": {
-"sig": "c:25ed00776bafc4df97c6",
-"date": "2026-12-05",
+"sig": "c:af057bde178a2df6209f",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/codex-auto-resume": {
@@ -1175,13 +1180,13 @@
 "v": 2
 },
 "https://pickaplugin.com/p/codex-be-serious": {
-"sig": "c:d3e071e1c1ba98367b76",
-"date": "2026-12-04",
+"sig": "c:3d38f0acb8b032e42cd6",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/codex-claude-council": {
-"sig": "c:db45c9cb766a3cd53e34",
-"date": "2026-12-03",
+"sig": "c:72830a5545b92bcf25a0",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/codex-context-handoff": {
@@ -1195,8 +1200,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/codex-discord-bridge": {
-"sig": "c:b1e6f883bc2e88e1ae39",
-"date": "2026-12-04",
+"sig": "c:4dbbb40b3ac40fdd86ea",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/codex-full-stack-workflow": {
@@ -1205,18 +1210,18 @@
 "v": 2
 },
 "https://pickaplugin.com/p/codex-how-to": {
-"sig": "c:b7978ff02454d9a03dca",
-"date": "2026-11-22",
+"sig": "c:143cedecdfe88a6210f9",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/codex-image-plugin": {
-"sig": "c:3c43357039cf6d1ef90f",
-"date": "2026-12-02",
+"sig": "c:33585480b37df2d9910b",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/codex-mem": {
-"sig": "c:99be43916a3189a588f5",
-"date": "2026-12-01",
+"sig": "c:b1514f434d03911df1f0",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/codex-multi-auth": {
@@ -1230,13 +1235,13 @@
 "v": 2
 },
 "https://pickaplugin.com/p/codex-process-jobs": {
-"sig": "c:abe377fbfbd09b5e5974",
-"date": "2026-12-03",
+"sig": "c:6a27c000d98f2a92f584",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/codex-quota-optimizer": {
-"sig": "c:e9ae9f978b7695e54267",
-"date": "2026-11-27",
+"sig": "c:51e3fc64d8cf608275d6",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/codex-quota-title": {
@@ -1245,8 +1250,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/codex-reset": {
-"sig": "c:1ebf0d5167a203f7e485",
-"date": "2026-11-22",
+"sig": "c:38090c8894b9f371976d",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/codex-reviewer": {
@@ -1255,13 +1260,13 @@
 "v": 2
 },
 "https://pickaplugin.com/p/codex-rg-guard": {
-"sig": "c:50d398be8722b1ff137a",
-"date": "2026-11-22",
+"sig": "c:717b787b821feb43fa27",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/codex-seo": {
-"sig": "c:c6432f7036363c8566b7",
-"date": "2026-12-05",
+"sig": "c:385bbcafdf30e6b7a15f",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/codex-skin-pack-installer": {
@@ -1275,8 +1280,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/codex-telegram": {
-"sig": "c:7c88f6fd55343ea4fc75",
-"date": "2026-12-03",
+"sig": "c:97b6a9ac996b0b8ba14f",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/codex-tools-bridge": {
@@ -1300,8 +1305,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/cohesivity": {
-"sig": "c:4a149aec5067905bd668",
-"date": "2026-12-03",
+"sig": "c:23cc3c5073865f4df38e",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/coinotag-mcp": {
@@ -1325,8 +1330,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/computefirst": {
-"sig": "c:fbfddd4507e97ff67875",
-"date": "2026-12-02",
+"sig": "c:621dcb385bb5b38299fa",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/computer-usage-summary": {
@@ -1335,8 +1340,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/contam-tools": {
-"sig": "c:798f3effc2d1eb09f054",
-"date": "2026-11-24",
+"sig": "c:fa41f7fe35d806bf4c9b",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/context-attachment-manager": {
@@ -1345,8 +1350,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/context-guard": {
-"sig": "c:16ff06f832ef2761b27c",
-"date": "2026-12-04",
+"sig": "c:5ddc077aee65cf3a846c",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/context-pack": {
@@ -1360,13 +1365,13 @@
 "v": 2
 },
 "https://pickaplugin.com/p/converter-studio": {
-"sig": "c:af1d8060ad8782010da8",
-"date": "2026-12-05",
+"sig": "c:ccce4ea95bec6c42f6b3",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/coolify": {
-"sig": "c:e010888036007b44b6d1",
-"date": "2026-12-04",
+"sig": "c:6cbc35701d64c466d82f",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/copantry": {
@@ -1425,13 +1430,13 @@
 "v": 2
 },
 "https://pickaplugin.com/p/data-product-builder-for-dbt": {
-"sig": "c:5268eaa9a8d54845c8a8",
-"date": "2026-12-03",
+"sig": "c:b92ea1d28f5468c6f1e0",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/databuddy": {
-"sig": "c:dbab19e975155b8605d9",
-"date": "2026-12-04",
+"sig": "c:0de054757d2681563c8e",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/dataforseo-codex-plugins": {
@@ -1445,8 +1450,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/dataxapi": {
-"sig": "c:b11976cfca012342efa0",
-"date": "2026-12-03",
+"sig": "c:cadd8bedad278c4e8861",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/dawn": {
@@ -1455,13 +1460,13 @@
 "v": 2
 },
 "https://pickaplugin.com/p/dc-hub": {
-"sig": "c:b507bda5d7661ba8f7fb",
-"date": "2026-12-01",
+"sig": "c:a4f76e4c57e53ca34701",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/debt-ops": {
-"sig": "c:e1d5db6538a2318c730d",
-"date": "2026-12-05",
+"sig": "c:86a79ebbe2190f4849a1",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/declaude": {
@@ -1470,8 +1475,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/deed-page": {
-"sig": "c:dfd6d6489cb3c277378c",
-"date": "2026-11-27",
+"sig": "c:ef8aa9687fdcf1a3984a",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/deepseek-mini-router": {
@@ -1485,8 +1490,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/dejavu": {
-"sig": "c:cfd7699c64fc00e3ca97",
-"date": "2026-11-22",
+"sig": "c:3cc5e47cda85ad349500",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/delx-recovery": {
@@ -1500,7 +1505,7 @@
 "v": 2
 },
 "https://pickaplugin.com/p/design-helper": {
-"sig": "c:bafc3b7426c1fdbeac12",
+"sig": "c:0ca450e31703e6c8ada5",
 "date": "2026-12-07",
 "v": 2
 },
@@ -1510,13 +1515,13 @@
 "v": 2
 },
 "https://pickaplugin.com/p/design-os-code2flow": {
-"sig": "c:ec8051b127251fd287e6",
-"date": "2026-11-25",
+"sig": "c:3e0ecbe7f32725a14bc3",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/design-os-svg-animation-engine": {
-"sig": "c:bc405f7ac015f26088e2",
-"date": "2026-11-27",
+"sig": "c:84278166fd8583b7d09a",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/designer-skill": {
@@ -1535,8 +1540,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/devault": {
-"sig": "c:c2b51bb486fae3c491cc",
-"date": "2026-12-04",
+"sig": "c:41bcb397c1b1183dafbb",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/development-skills": {
@@ -1545,13 +1550,13 @@
 "v": 2
 },
 "https://pickaplugin.com/p/devin-plugin-cc": {
-"sig": "c:087b1b7a1b8949672af3",
-"date": "2026-12-01",
+"sig": "c:92d6b2f844b38c8a108b",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/devrecap": {
-"sig": "c:fb562355183ea340d64b",
-"date": "2026-11-23",
+"sig": "c:09895ee82b2d9c839382",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/dex": {
@@ -1570,13 +1575,13 @@
 "v": 2
 },
 "https://pickaplugin.com/p/docflow": {
-"sig": "c:da64f1259866613247ff",
-"date": "2026-12-04",
+"sig": "c:a07294f0483d8cb3a896",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/docspring-agent-playbook": {
-"sig": "c:3b767131fadd3dc8cfae",
-"date": "2026-12-04",
+"sig": "c:b5aa41bceac9bd3c1d3d",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/docx-editor-mcp-app": {
@@ -1585,8 +1590,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/dodo-payments": {
-"sig": "c:0fe3fe9e3176a1ef7272",
-"date": "2026-11-25",
+"sig": "c:905892798fe73e85f0f0",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/done-gate": {
@@ -1595,8 +1600,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/dopamine-talk": {
-"sig": "c:55210f27cb17a3af8a37",
-"date": "2026-12-03",
+"sig": "c:83ed892e58a5837deadf",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/dragdropdo-mcp": {
@@ -1610,13 +1615,13 @@
 "v": 2
 },
 "https://pickaplugin.com/p/droplinked": {
-"sig": "c:0bab735d2c14d5a2bee9",
-"date": "2026-12-03",
+"sig": "c:1c279f20daacc456bc27",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/dropthehassle": {
-"sig": "c:1bde4e60e49a81dfd1b7",
-"date": "2026-12-04",
+"sig": "c:e5c4b984f2cb395ca388",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/dryforge": {
@@ -1635,8 +1640,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/easybrandkit": {
-"sig": "c:5bc6f50d54a2cb93cc21",
-"date": "2026-12-01",
+"sig": "c:d4fbb7203f1ccfa6d5b0",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/edeka-shopping": {
@@ -1680,8 +1685,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/endostack": {
-"sig": "c:13b4bc84518f0f9a7494",
-"date": "2026-12-04",
+"sig": "c:cd055a88bdbc75632377",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/enhancv-mcp": {
@@ -1705,8 +1710,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/equibles": {
-"sig": "c:bc3cb06a026736c680e8",
-"date": "2026-11-25",
+"sig": "c:9bf4ea8bb33dc1f29fcf",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/erathos-mcp": {
@@ -1760,23 +1765,23 @@
 "v": 2
 },
 "https://pickaplugin.com/p/fair-value-calculator": {
-"sig": "c:3f8285077c9646959e01",
-"date": "2026-12-01",
+"sig": "c:839cdbae8715ce8bd56e",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/falsegreen-skill": {
-"sig": "c:1d2ff0ecd7403127530a",
-"date": "2026-11-25",
+"sig": "c:265c2c17423249c2dc11",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/fanout": {
-"sig": "c:aadf4ca07dc5c27e461d",
-"date": "2026-12-04",
+"sig": "c:c6ae0b479cd77e00fba5",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/fantasy-football-manager": {
-"sig": "c:a6c5b9e2552964e7da51",
-"date": "2026-11-28",
+"sig": "c:f4aa4c91d4045c2ce22a",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/feedmcp": {
@@ -1790,18 +1795,18 @@
 "v": 2
 },
 "https://pickaplugin.com/p/feraterra": {
-"sig": "c:a24d5661b5b48d6a2664",
-"date": "2026-12-06",
+"sig": "c:e195ba47df8dea982ad2",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/fetchproof": {
-"sig": "c:d54b85eb960263a66c08",
-"date": "2026-12-03",
+"sig": "c:f374868ccfb6f7b69f44",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/figma-maxxing": {
-"sig": "c:da4cedccda72e551ca5c",
-"date": "2026-12-01",
+"sig": "c:a4bbd94dca1a6575eb30",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/figureatlas": {
@@ -1835,8 +1840,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/flow-studio-power-automate": {
-"sig": "c:bf6d04368ea1aa946f15",
-"date": "2026-11-22",
+"sig": "c:243429659dbf6c0dda70",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/flowtrace": {
@@ -1860,8 +1865,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/foundry": {
-"sig": "c:cccb349b7ad9c398c112",
-"date": "2026-12-02",
+"sig": "c:f8178bc90046dbfd669f",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/frappe-agent": {
@@ -1870,8 +1875,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/frugal": {
-"sig": "c:a7a0d29843bf3758f425",
-"date": "2026-12-03",
+"sig": "c:94d55f9afa9e5e280147",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/fundry-cfo": {
@@ -1905,8 +1910,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/getyoutubetranscript": {
-"sig": "c:ca84dbc1221629eb1bc1",
-"date": "2026-12-05",
+"sig": "c:8592d44c202ccadb3beb",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/gguf-neuron-explorer": {
@@ -1965,23 +1970,23 @@
 "v": 2
 },
 "https://pickaplugin.com/p/graphify": {
-"sig": "c:8b13ffe8ef7a195078e2",
-"date": "2026-12-03",
+"sig": "c:fa1d917a00f3a3d58ca9",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/graymatter": {
-"sig": "c:ccb9a65723b799fc9fc8",
-"date": "2026-11-25",
+"sig": "c:9c009f17227fcca2378e",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/groundsocial": {
-"sig": "c:428a356b0e46f2190f45",
-"date": "2026-12-04",
+"sig": "c:7a05287d15e507bd36ac",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/growthrouter": {
-"sig": "c:5ec10cd54495dc594fd5",
-"date": "2026-12-01",
+"sig": "c:a5a66bba36084977efdc",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/gsc-mcp": {
@@ -1995,13 +2000,13 @@
 "v": 2
 },
 "https://pickaplugin.com/p/hera-agent-godot": {
-"sig": "c:a5295e6a3edc6004f171",
-"date": "2026-11-25",
+"sig": "c:d3ccd526cd59c961b0b9",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/hera-agent-unity": {
-"sig": "c:84d387e2111232974542",
-"date": "2026-12-03",
+"sig": "c:69f5dd57d0f390160b0f",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/herd-sdlc": {
@@ -2010,13 +2015,13 @@
 "v": 2
 },
 "https://pickaplugin.com/p/herdr-codex-subagents": {
-"sig": "c:fdb75a9b12f0a567e24b",
-"date": "2026-12-04",
+"sig": "c:da29ee4ac5fde5f914b8",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/hermes-tweet": {
-"sig": "c:4619df9b17b2dfb98d95",
-"date": "2026-12-02",
+"sig": "c:d68f251b0e5803c34993",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/hermoso": {
@@ -2025,23 +2030,23 @@
 "v": 2
 },
 "https://pickaplugin.com/p/hiway-kit": {
-"sig": "c:5064f93a751f654271cf",
-"date": "2026-12-04",
+"sig": "c:4500bf2087bbd541db9c",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/hol-guard-plugin": {
-"sig": "c:bb3b066e0f630cb28b3b",
-"date": "2026-11-25",
+"sig": "c:f2d7e5cdc5a9f44ca8a1",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/homie": {
-"sig": "c:acedbf6d83fb087118b0",
-"date": "2026-11-22",
+"sig": "c:a25451ea4650f3ee4162",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/honcho": {
-"sig": "c:983265b7b6010b1f4347",
-"date": "2026-11-26",
+"sig": "c:aae13a7f2d8239154db3",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/hookdeck-mcp": {
@@ -2065,8 +2070,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/host0": {
-"sig": "c:535b3463f637e2e20c2d",
-"date": "2026-12-04",
+"sig": "c:bec7cd007935a4cddb64",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/hotl-plugin": {
@@ -2160,7 +2165,7 @@
 "v": 2
 },
 "https://pickaplugin.com/p/iprwise": {
-"sig": "c:8c795fe7b390e9393827",
+"sig": "c:8cefc6c4a3d4cdd9f525",
 "date": "2026-12-07",
 "v": 2
 },
@@ -2245,13 +2250,13 @@
 "v": 2
 },
 "https://pickaplugin.com/p/keep-mac-awake": {
-"sig": "c:9138a6e2830ab87e06ce",
-"date": "2026-11-22",
+"sig": "c:48c5e90ed58c577476e3",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/kernel": {
-"sig": "c:a1c735afa0b49a5d4206",
-"date": "2026-12-04",
+"sig": "c:c3d2f2d6d90cf6b69973",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/keywright": {
@@ -2265,8 +2270,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/kin": {
-"sig": "c:a21c80fb24ee8d727b40",
-"date": "2026-12-01",
+"sig": "c:060e32f54a9b257068a1",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/kismet": {
@@ -2305,18 +2310,18 @@
 "v": 2
 },
 "https://pickaplugin.com/p/kreuzberg": {
-"sig": "c:8a402c89de021c7edea7",
-"date": "2026-11-23",
+"sig": "c:668bee55f50ec2b75180",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/kreuzberg-cloud": {
-"sig": "c:e27dde4c0a1442fe177f",
-"date": "2026-11-23",
+"sig": "c:cee1b003b2aa877f8fc2",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/kreuzcrawl": {
-"sig": "c:add70ce6cb9c31b87336",
-"date": "2026-11-30",
+"sig": "c:3416cbabdd1aa96b2ece",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/krexa": {
@@ -2335,8 +2340,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/kuudo-skills": {
-"sig": "c:2bb45357be8943f62a23",
-"date": "2026-12-01",
+"sig": "c:9ea5d7ac64f1f371a377",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/lacuna-music": {
@@ -2365,8 +2370,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/leeway": {
-"sig": "c:804bdbc147f2d4d3c06d",
-"date": "2026-12-03",
+"sig": "c:0783b28883e76c6216e4",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/left-unsaid": {
@@ -2390,13 +2395,13 @@
 "v": 2
 },
 "https://pickaplugin.com/p/liendeadline": {
-"sig": "c:59ba83b0071a5c1812f6",
-"date": "2026-12-03",
+"sig": "c:6b82e54d934011e38820",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/lightkeeper": {
-"sig": "c:6864ae06f4a3c8c78e29",
-"date": "2026-11-27",
+"sig": "c:f16a75ed3d04684deec0",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/lightningchart-mcp": {
@@ -2410,8 +2415,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/linkmcp": {
-"sig": "c:5598b09c7324a710b87f",
-"date": "2026-12-03",
+"sig": "c:54aefdd06eef0450de96",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/listen-notes-podcast-mcp": {
@@ -2425,13 +2430,13 @@
 "v": 2
 },
 "https://pickaplugin.com/p/llm-transpile": {
-"sig": "c:260bd290521b3d87cf05",
-"date": "2026-12-03",
+"sig": "c:5310aaca1e474fcd0056",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/llmslim": {
-"sig": "c:3648d10c9cf154e491c9",
-"date": "2026-12-05",
+"sig": "c:b76ef28d4696f8e98048",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/lmcp": {
@@ -2460,8 +2465,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/long-form-distribution": {
-"sig": "c:e50a210c5f23f7c8282f",
-"date": "2026-12-03",
+"sig": "c:af2bec51f640a1cd5d54",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/loom": {
@@ -2470,8 +2475,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/loomaly": {
-"sig": "c:d3fd3b7aa8d7c52dff88",
-"date": "2026-12-03",
+"sig": "c:c8e21b75e6cbd90fe492",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/looot": {
@@ -2485,18 +2490,18 @@
 "v": 2
 },
 "https://pickaplugin.com/p/loupe-code-review": {
-"sig": "c:4de99958d105e8bbe8e6",
-"date": "2026-11-28",
+"sig": "c:1fe084c4bf8df20ac1ce",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/lumioagentspec": {
-"sig": "c:4950f4b43abd9e146354",
+"sig": "c:7d64a60890a6df3f58b6",
 "date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/lurkapi": {
-"sig": "c:262b2475585a9123f673",
-"date": "2026-12-03",
+"sig": "c:53296453567109317011",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/lvtd-skills": {
@@ -2515,13 +2520,13 @@
 "v": 2
 },
 "https://pickaplugin.com/p/maestro": {
-"sig": "c:90317063a577bbe025b4",
-"date": "2026-11-22",
+"sig": "c:29e0aa8e5f5a0fd73a10",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/maestro-costguard": {
-"sig": "c:dff0f369997bbcbf5b5d",
-"date": "2026-11-22",
+"sig": "c:7f545ea0c7dce0d76f32",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/magents": {
@@ -2530,8 +2535,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/magic-hour": {
-"sig": "c:16d12b774d3d57109c9d",
-"date": "2026-12-03",
+"sig": "c:14f7148416820ff6e668",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/mailagent": {
@@ -2565,8 +2570,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/manuwright": {
-"sig": "c:58aa7b66cd9062ad64df",
-"date": "2026-11-30",
+"sig": "c:dd3c740995cca127da60",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/mapped": {
@@ -2575,13 +2580,13 @@
 "v": 2
 },
 "https://pickaplugin.com/p/maqami-travel": {
-"sig": "c:8f13b7a09bc38929ea9b",
-"date": "2026-11-25",
+"sig": "c:e6e2384f9944d91489e9",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/margincue": {
-"sig": "c:ac8ce1f34d92c1666c8c",
-"date": "2026-11-27",
+"sig": "c:ebdded5736034b98a58f",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/markdown-convert-mcp": {
@@ -2590,8 +2595,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/markdown-reader": {
-"sig": "c:917fda66a293052ced6d",
-"date": "2026-12-03",
+"sig": "c:6e21c40458da35fc64d1",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/marmalade": {
@@ -2625,18 +2630,23 @@
 "v": 2
 },
 "https://pickaplugin.com/p/memi": {
-"sig": "c:c8ade1d20a39ddaa9f98",
-"date": "2026-12-04",
+"sig": "c:f3778a4a7e9151452c02",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/memtomem": {
-"sig": "c:3ae7ed38b2cb55d9ca33",
-"date": "2026-12-03",
+"sig": "c:6a8824b8d881318908df",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/menso-mcp": {
 "sig": "c:c7931adc4d8e1587232e",
 "date": "2026-12-03",
+"v": 2
+},
+"https://pickaplugin.com/p/meridian-pmo": {
+"sig": "c:74d93a28c0c274144890",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/meta-box-skill": {
@@ -2645,13 +2655,13 @@
 "v": 2
 },
 "https://pickaplugin.com/p/metamask-agent-wallet": {
-"sig": "c:7d44570468349a3d27d2",
-"date": "2026-12-03",
+"sig": "c:a4742727258476428e69",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/metis-check": {
-"sig": "c:4def72825132756b91ca",
-"date": "2026-12-04",
+"sig": "c:a1564a39cca9ea05af88",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/migrate-post-quantum": {
@@ -2660,7 +2670,7 @@
 "v": 2
 },
 "https://pickaplugin.com/p/mimikflow": {
-"sig": "c:87f459575016840b399b",
+"sig": "c:ddee1ae0b3c05260def6",
 "date": "2026-12-07",
 "v": 2
 },
@@ -2680,13 +2690,13 @@
 "v": 2
 },
 "https://pickaplugin.com/p/ml-pipeline": {
-"sig": "c:25dba03678aef6782d1d",
-"date": "2026-12-01",
+"sig": "c:e444b2e91f3ae65fd21e",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/mnemoverse-memory": {
-"sig": "c:f3fb7f9d01c8d70c65e0",
-"date": "2026-12-03",
+"sig": "c:5eaadedcda2a2fc47310",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/mobazha": {
@@ -2720,8 +2730,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/moli-browser": {
-"sig": "c:541eb5e641eeba6fe5cb",
-"date": "2026-12-05",
+"sig": "c:2bc6a67f5afb2b3d2a03",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/moltnode-by-chord": {
@@ -2730,13 +2740,13 @@
 "v": 2
 },
 "https://pickaplugin.com/p/morningai": {
-"sig": "c:bc4a7588b7dcb07c3582",
-"date": "2026-12-04",
+"sig": "c:8b7d65d9433880d9d2c0",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/multi-llm": {
-"sig": "c:468ad434ecc7805d18b1",
-"date": "2026-12-03",
+"sig": "c:d761297957ba235351ed",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/mumro-mcp": {
@@ -2759,6 +2769,11 @@
 "date": "2026-11-22",
 "v": 2
 },
+"https://pickaplugin.com/p/nanolize": {
+"sig": "c:53a5aed779b01bf16f3e",
+"date": "2026-12-07",
+"v": 2
+},
 "https://pickaplugin.com/p/nanosite-mcp": {
 "sig": "c:1e0b93336c1fc13a5758",
 "date": "2026-12-05",
@@ -2770,7 +2785,7 @@
 "v": 2
 },
 "https://pickaplugin.com/p/neocore": {
-"sig": "c:e8e26dd192342253814d",
+"sig": "c:0c2969825232e74b7b41",
 "date": "2026-12-07",
 "v": 2
 },
@@ -2785,8 +2800,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/nia-teams-agent-bridge": {
-"sig": "c:86c92544f3de8241a5e9",
-"date": "2026-11-22",
+"sig": "c:527625b443c35967c670",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/nicodeen": {
@@ -2825,8 +2840,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/notibuddy": {
-"sig": "c:724f8a5d7266e4cc9015",
-"date": "2026-12-01",
+"sig": "c:48ab7295baaa9959ab64",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/npmscan": {
@@ -2850,8 +2865,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/off-the-wall": {
-"sig": "c:0442235652e35140b951",
-"date": "2026-12-03",
+"sig": "c:efb28ea02ba495476d2c",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/oh-my-cassette": {
@@ -2860,8 +2875,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/oh-my-openspec": {
-"sig": "c:5c1ed2c8524bb2a46e6a",
-"date": "2026-11-27",
+"sig": "c:4df828ac232705107d93",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/ojo-plugin": {
@@ -2875,8 +2890,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/okdata": {
-"sig": "c:bf7bcd162bf1210e580c",
-"date": "2026-12-03",
+"sig": "c:53ee90a8a3212fab3964",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/okzest-skill": {
@@ -2895,8 +2910,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/omniforge-launch-audit": {
-"sig": "c:3ceecaa51371c7a0bb95",
-"date": "2026-12-03",
+"sig": "c:958876d9284eddaf9215",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/omnigami-plugins": {
@@ -2915,13 +2930,18 @@
 "v": 2
 },
 "https://pickaplugin.com/p/open-dynamic-workflows": {
-"sig": "c:b7b8ccee7bf9c5d51075",
-"date": "2026-12-05",
+"sig": "c:90983994ee655032c87a",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/open-robotics-plugin": {
 "sig": "c:114baef043d9733763b5",
 "date": "2026-12-03",
+"v": 2
+},
+"https://pickaplugin.com/p/open-slideshow": {
+"sig": "c:65e364de0cfce277ed7f",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/openaeo": {
@@ -2930,8 +2950,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/openproject-codex": {
-"sig": "c:d0ab571b7c1de7b5976a",
-"date": "2026-12-03",
+"sig": "c:a1cee0e73b35c7d8fd3d",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/openpromoter": {
@@ -2945,8 +2965,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/option-desk": {
-"sig": "c:8091c9030efff908b8a7",
-"date": "2026-11-30",
+"sig": "c:db8ba9c2b7ff88400516",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/orbitpage-for-chatgpt": {
@@ -2955,7 +2975,7 @@
 "v": 2
 },
 "https://pickaplugin.com/p/ordewell": {
-"sig": "c:faa349e3b0d702db8a3f",
+"sig": "c:96c38db7081aedcf42cc",
 "date": "2026-12-07",
 "v": 2
 },
@@ -2965,8 +2985,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/osmo-phone-calls": {
-"sig": "c:c7d49ca94afc177d7d19",
-"date": "2026-12-01",
+"sig": "c:de210ca0e88922f9d68a",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/outstand-mcp": {
@@ -2985,8 +3005,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/panews-agent-toolkit": {
-"sig": "c:7d18fd8c4405b281f669",
-"date": "2026-12-03",
+"sig": "c:ef18f3d25074f14731aa",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/paper-mcp": {
@@ -2995,8 +3015,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/papersflow": {
-"sig": "c:3fd835eff2199a3cfe13",
-"date": "2026-12-03",
+"sig": "c:daf9046bfad5abb822aa",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/parlup": {
@@ -3025,13 +3045,13 @@
 "v": 2
 },
 "https://pickaplugin.com/p/perform-action-toolkit": {
-"sig": "c:0521fd0656b8959a3e2f",
-"date": "2026-11-23",
+"sig": "c:321c1f190addadb78015",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/personal-data-protection": {
-"sig": "c:f444466b083462a7b03d",
-"date": "2026-12-01",
+"sig": "c:783bda8b740490734afa",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/phishstats-mcp": {
@@ -3059,9 +3079,14 @@
 "date": "2026-12-02",
 "v": 2
 },
+"https://pickaplugin.com/p/pixelcore": {
+"sig": "c:072d6db0958c4837709a",
+"date": "2026-12-07",
+"v": 2
+},
 "https://pickaplugin.com/p/pixeltable": {
-"sig": "c:83c0e311a0ccfe1649e6",
-"date": "2026-12-02",
+"sig": "c:6a5b7842b7239ab761ad",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/placecall": {
@@ -3070,8 +3095,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/plinth": {
-"sig": "c:5de001b532edc21d3b1f",
-"date": "2026-12-04",
+"sig": "c:65c4fc841f790223be1f",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/plori": {
@@ -3085,8 +3110,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/plugin-stack": {
-"sig": "c:b681994575ac77dfc636",
-"date": "2026-11-22",
+"sig": "c:111370d5b5aaff36ac8e",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/pmc": {
@@ -3115,8 +3140,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/ponder": {
-"sig": "c:fdd8283fa5c24e283ef0",
-"date": "2026-11-30",
+"sig": "c:827d87f5ff5887bf9f1d",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/poptin-mcp": {
@@ -3125,8 +3150,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/post": {
-"sig": "c:86a2ae4ea21fdb3940fb",
-"date": "2026-12-02",
+"sig": "c:5e79c9adf3035940bbc8",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/posteverywhere": {
@@ -3150,8 +3175,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/praxis": {
-"sig": "c:6008bcfa5a7664ab6752",
-"date": "2026-12-02",
+"sig": "c:e2b80d5d644934ef8eda",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/precision-ai-os": {
@@ -3165,13 +3190,13 @@
 "v": 2
 },
 "https://pickaplugin.com/p/preview-lab": {
-"sig": "c:92839006d198f2e4680a",
-"date": "2026-12-05",
+"sig": "c:1837e0442fcc7c3316e4",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/prewalk": {
-"sig": "c:b1834e0ad725c6b7dc20",
-"date": "2026-11-22",
+"sig": "c:a3a5e49f86a09d2ce78e",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/pricewin": {
@@ -3180,13 +3205,13 @@
 "v": 2
 },
 "https://pickaplugin.com/p/pro-launch": {
-"sig": "c:dbcb1543df5f1be01c9b",
-"date": "2026-12-03",
+"sig": "c:83d7ebd428216ef75e01",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/pro-motion": {
-"sig": "c:1c1a1eafb16c6c4b98d0",
-"date": "2026-12-03",
+"sig": "c:cdc15e3023d4673c4d15",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/product-metrics-skills": {
@@ -3200,23 +3225,28 @@
 "v": 2
 },
 "https://pickaplugin.com/p/prompt-to-asset": {
-"sig": "c:e99dc4cfe0c2bca9acdd",
-"date": "2026-12-05",
+"sig": "c:49538f2e1f0272a39859",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/promptbill": {
-"sig": "c:a60c106f2d578382d63b",
-"date": "2026-12-05",
+"sig": "c:3d27cf1a5e6a814c4bed",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/pronounce": {
-"sig": "c:3df32c36c91ebe3c5284",
-"date": "2026-11-30",
+"sig": "c:bf69a0d01f5af8bce4fc",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/protegee-mcp": {
 "sig": "c:d708e3917eabb43ad80b",
 "date": "2026-12-05",
+"v": 2
+},
+"https://pickaplugin.com/p/proxiima": {
+"sig": "c:75442c4a8f57fbfac870",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/proxmox-writing-style": {
@@ -3225,8 +3255,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/publicrecords": {
-"sig": "c:4e420b860af7da6f276d",
-"date": "2026-12-02",
+"sig": "c:9b3a9baf5822bcd2e13e",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/publora-skills": {
@@ -3245,8 +3275,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/pushary": {
-"sig": "c:96168f5db7a6d1cd56ad",
-"date": "2026-11-28",
+"sig": "c:42ea65071bd11b841ea7",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/pushwing": {
@@ -3255,8 +3285,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/qatom": {
-"sig": "c:8f9b6d200b09509d108d",
-"date": "2026-11-25",
+"sig": "c:89f233ee661d3a8e4d69",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/qrstuff": {
@@ -3272,6 +3302,11 @@
 "https://pickaplugin.com/p/quantum-metric-codex": {
 "sig": "c:0faacda42f8c1c574a7f",
 "date": "2026-12-05",
+"v": 2
+},
+"https://pickaplugin.com/p/quantum-safe": {
+"sig": "c:a246bde1deac63aaac9d",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/questionpunk": {
@@ -3330,8 +3365,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/receipts-by-nueton": {
-"sig": "c:aeac8d65d0544749eee0",
-"date": "2026-12-03",
+"sig": "c:3fb8235068c32cd434e2",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/red-green-proof": {
@@ -3340,8 +3375,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/redfox-agent-plugins": {
-"sig": "c:e130ac21a19375a62df4",
-"date": "2026-12-03",
+"sig": "c:167bb29ad97496f743c2",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/redirection-io-mcp": {
@@ -3355,8 +3390,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/registry-broker": {
-"sig": "c:f81378c45442ea06ccd2",
-"date": "2026-12-03",
+"sig": "c:7cab507b38fee9aa417a",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/reimagine-it": {
@@ -3365,8 +3400,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/rekall": {
-"sig": "c:1efb562fdee279e25230",
-"date": "2026-12-04",
+"sig": "c:69e71861a44f2a980c87",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/release-lint": {
@@ -3390,8 +3425,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/renhua": {
-"sig": "c:94b8c7fd54d25fc142b2",
-"date": "2026-12-02",
+"sig": "c:497fe0cca456d38b186a",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/replica-skill": {
@@ -3400,8 +3435,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/repopilot": {
-"sig": "c:6f40c911cd797c17ff1c",
-"date": "2026-12-01",
+"sig": "c:ce83f862da9857ec61f2",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/research-agent-skills": {
@@ -3410,13 +3445,13 @@
 "v": 2
 },
 "https://pickaplugin.com/p/restosignals": {
-"sig": "c:1a27ec5449c3a27539c0",
-"date": "2026-12-01",
+"sig": "c:9e1083d9d9a14bd1b70b",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/resume-tailor": {
-"sig": "c:30fc8139994f69adfaed",
-"date": "2026-11-22",
+"sig": "c:b05f239ad849e33b5736",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/retailcrm": {
@@ -3435,8 +3470,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/revid": {
-"sig": "c:9ebc2c44304d8a66e297",
-"date": "2026-12-03",
+"sig": "c:9577d50ecd3dcd96db97",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/reviewable-html-workbench": {
@@ -3450,7 +3485,7 @@
 "v": 2
 },
 "https://pickaplugin.com/p/rhost": {
-"sig": "c:6a23be61b93f8735d4e2",
+"sig": "c:f2a85a53c0ffef93b018",
 "date": "2026-12-07",
 "v": 2
 },
@@ -3460,8 +3495,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/risk-desk": {
-"sig": "c:455e6499633de7eec112",
-"date": "2026-11-22",
+"sig": "c:89aa0c1af2918b10281a",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/river-review": {
@@ -3475,8 +3510,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/roadmapsmith": {
-"sig": "c:d1c62e83ef712f7242d7",
-"date": "2026-12-04",
+"sig": "c:1451315f9474cc52bafb",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/rockdesk": {
@@ -3490,8 +3525,13 @@
 "v": 2
 },
 "https://pickaplugin.com/p/roomcomm": {
-"sig": "c:4d38ac16a750806aaa37",
-"date": "2026-12-05",
+"sig": "c:0580c2de0169fc82cf20",
+"date": "2026-12-07",
+"v": 2
+},
+"https://pickaplugin.com/p/roomka": {
+"sig": "c:482b39aef42c7d3b61d9",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/royal-mcp": {
@@ -3515,13 +3555,13 @@
 "v": 2
 },
 "https://pickaplugin.com/p/runheed": {
-"sig": "c:3e588fdac66fc95c75a9",
-"date": "2026-12-03",
+"sig": "c:da27d1a3c6bf91c77595",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/runlater": {
-"sig": "c:24e2f54b790e52993337",
-"date": "2026-11-22",
+"sig": "c:798883d498ef45802a4b",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/runtype-skills": {
@@ -3530,8 +3570,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/rush": {
-"sig": "c:c090f1ea09f655ead928",
-"date": "2026-12-04",
+"sig": "c:54326075ce2226a694cc",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/rust-blender-mcp": {
@@ -3540,18 +3580,23 @@
 "v": 2
 },
 "https://pickaplugin.com/p/rust-reverse-engineering": {
-"sig": "c:15f50b773866eaea025b",
-"date": "2026-11-22",
+"sig": "c:2a53cee9aff26cfe9a13",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/s2f-agent": {
-"sig": "c:69d8af0a821956350e8f",
-"date": "2026-12-04",
+"sig": "c:317d6d0f4ce2968562c1",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/safe-anything": {
 "sig": "c:de6dd3fdb77205028095",
 "date": "2026-12-05",
+"v": 2
+},
+"https://pickaplugin.com/p/sagamail": {
+"sig": "c:c97d3e913d2795460ad4",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/sandbox-mcp": {
@@ -3570,17 +3615,17 @@
 "v": 2
 },
 "https://pickaplugin.com/p/scrape-ly": {
-"sig": "c:11f6e1e199ba684454b1",
-"date": "2026-12-01",
+"sig": "c:0ae0776566fa9a5995f9",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/scrapegraph-ai": {
-"sig": "c:75a60f53bfae0475586c",
-"date": "2026-12-01",
+"sig": "c:951f6635512e86ee1430",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/scrapingbee": {
-"sig": "c:acec3bea48e7ed3ee27f",
+"sig": "c:1c3f9c93da90f9f52e5a",
 "date": "2026-12-07",
 "v": 2
 },
@@ -3600,8 +3645,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/self-starter": {
-"sig": "c:e4f1a8fc84f425286da1",
-"date": "2026-12-03",
+"sig": "c:cb86e05468790b713a38",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/seltz": {
@@ -3620,18 +3665,18 @@
 "v": 2
 },
 "https://pickaplugin.com/p/sendpaper": {
-"sig": "c:9fc4604ca2c2498f0d51",
-"date": "2026-12-02",
+"sig": "c:f64312cf49bed3025320",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/sendsets": {
-"sig": "c:48711856432d9ae17b09",
-"date": "2026-11-28",
+"sig": "c:be0548eaaf6b42561854",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/seo-dungeon": {
-"sig": "c:7836297e02264ad6d96a",
-"date": "2026-12-04",
+"sig": "c:6ce1f35a9ec6a96cb4b0",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/seo-skills": {
@@ -3640,8 +3685,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/seonix": {
-"sig": "c:3a65dca27035517f7008",
-"date": "2026-12-04",
+"sig": "c:c09c4bcd3b6ede6f8b24",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/sequenzy": {
@@ -3650,8 +3695,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/serply": {
-"sig": "c:a3d681f5152926c63a96",
-"date": "2026-11-25",
+"sig": "c:ed407ad3cc0390396e27",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/session-orchestrator": {
@@ -3660,13 +3705,13 @@
 "v": 2
 },
 "https://pickaplugin.com/p/sfxmint": {
-"sig": "c:8af059204d331d6d7303",
-"date": "2026-12-01",
+"sig": "c:d64f31a793d8c3ea6f12",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/shellway": {
-"sig": "c:607d4b5195e17f3188cd",
-"date": "2026-12-04",
+"sig": "c:bb408eb5ad4601682efe",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/shipkey": {
@@ -3675,13 +3720,13 @@
 "v": 2
 },
 "https://pickaplugin.com/p/shopify-ai-seo-liquid": {
-"sig": "c:4704b7d8238bcc02ab89",
-"date": "2026-12-02",
+"sig": "c:41d13abad60ba73e70b4",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/shots": {
-"sig": "c:fbaa1f54c4bf4da0f029",
-"date": "2026-12-01",
+"sig": "c:6d23e60bf0436cf59f22",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/showtake": {
@@ -3690,18 +3735,18 @@
 "v": 2
 },
 "https://pickaplugin.com/p/silicon-valley-atlas": {
-"sig": "c:b177f31d57b17129573b",
-"date": "2026-12-01",
+"sig": "c:ba5c1874bfe1bbc00508",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/simple-man": {
-"sig": "c:aabed48a1e9ae1e1191b",
-"date": "2026-11-22",
+"sig": "c:33e5898d74ee88e39c4d",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/since-cutoff": {
-"sig": "c:c266e588e4e471a52433",
-"date": "2026-12-02",
+"sig": "c:d60b858338525d8d3609",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/sitemd": {
@@ -3720,8 +3765,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/skill-skill": {
-"sig": "c:34d40bdb2e0337d1d909",
-"date": "2026-12-02",
+"sig": "c:ee9ab9a50e65558ffdb5",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/skill-sync-publisher": {
@@ -3740,7 +3785,7 @@
 "v": 2
 },
 "https://pickaplugin.com/p/slatebox": {
-"sig": "c:82741bf5aec253da3af8",
+"sig": "c:7d288cdedcfc38983248",
 "date": "2026-12-07",
 "v": 2
 },
@@ -3750,13 +3795,13 @@
 "v": 2
 },
 "https://pickaplugin.com/p/slimepulse": {
-"sig": "c:1932089593b388a9b673",
+"sig": "c:bbf332cb5836f18c9e66",
 "date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/smart-glasses-skills": {
-"sig": "c:abbd397c1f94a96b8d3b",
-"date": "2026-11-25",
+"sig": "c:5702927f87f778466233",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/snaprender": {
@@ -3770,8 +3815,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/sofya": {
-"sig": "c:8a4ecd12a0ff6994bc60",
-"date": "2026-12-04",
+"sig": "c:3052e8ae5eb057c0f672",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/solar-icons": {
@@ -3780,8 +3825,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/solidping": {
-"sig": "c:b440f0e5f83bb3bbc6fe",
-"date": "2026-12-03",
+"sig": "c:5596f9d4796b55786a79",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/solidworks-gpt-plugin": {
@@ -3825,7 +3870,7 @@
 "v": 2
 },
 "https://pickaplugin.com/p/spellwarden-scanner": {
-"sig": "c:b76334737ff1315d7eac",
+"sig": "c:058650a94e6fb38131f5",
 "date": "2026-12-07",
 "v": 2
 },
@@ -3840,8 +3885,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/ssh-ops": {
-"sig": "c:c9340986e2217485897d",
-"date": "2026-12-04",
+"sig": "c:806c915d49b21f02fe73",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/stack-diagram": {
@@ -3860,13 +3905,13 @@
 "v": 2
 },
 "https://pickaplugin.com/p/stalkchain": {
-"sig": "c:b3de525d1631cc59bfb7",
-"date": "2026-12-03",
+"sig": "c:2bd403d3114e1c5e9293",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/stark": {
-"sig": "c:c4d3658ef4d5992b6d5c",
-"date": "2026-12-04",
+"sig": "c:a7dc9746f27c6c6b9dbd",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/starpop": {
@@ -3890,8 +3935,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/stickypane": {
-"sig": "c:e3b5934e31d9794a4450",
-"date": "2026-12-04",
+"sig": "c:81aa9b870ae3605ba2ca",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/stop-that-shit": {
@@ -3950,18 +3995,18 @@
 "v": 2
 },
 "https://pickaplugin.com/p/superpipelines": {
-"sig": "c:c2bd1c83a556f599aec7",
-"date": "2026-11-22",
+"sig": "c:48276e04693a562c4873",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/swapwallet": {
-"sig": "c:c337c9c76756b43ae2d8",
-"date": "2026-12-02",
+"sig": "c:a2b372b552514c26074e",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/swarmmemo": {
-"sig": "c:69ff28465af085017ecc",
-"date": "2026-11-23",
+"sig": "c:02d826e228048a13d864",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/swarms-skills": {
@@ -3970,8 +4015,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/sync-labs": {
-"sig": "c:cad02e00cc3e745a9ce1",
-"date": "2026-12-03",
+"sig": "c:e5edca31ed2889f06af1",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/synology-nas-cli": {
@@ -3980,8 +4025,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/synta-mcp": {
-"sig": "c:b831e399dbec5e082924",
-"date": "2026-12-03",
+"sig": "c:7b89c3242948909b415e",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/sysknife": {
@@ -4000,8 +4045,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/tailtest": {
-"sig": "c:2cb7d98b68075fc4980f",
-"date": "2026-11-24",
+"sig": "c:6ba8db50f72a0728d30b",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/taisly-agent-kit": {
@@ -4010,8 +4055,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/talivia-agent-kit": {
-"sig": "c:85e887c3b45f83765860",
-"date": "2026-12-03",
+"sig": "c:7c39ea1423a2734d19d0",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/tandem-workflow-architect": {
@@ -4025,23 +4070,23 @@
 "v": 2
 },
 "https://pickaplugin.com/p/taplio-for-linkedin": {
-"sig": "c:56b99ec298a8d7b9c834",
-"date": "2026-12-04",
+"sig": "c:36d2f40c17aac1e10e5e",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/tartiner-labs": {
-"sig": "c:a509773c50f48d903c66",
-"date": "2026-12-05",
+"sig": "c:0ee99da513d98847207f",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/task-scheduler": {
-"sig": "c:654973cb992cee545ee4",
-"date": "2026-12-03",
+"sig": "c:eb726007ab1572c163b7",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/taskhold": {
-"sig": "c:d11e661c11efde0ddeff",
-"date": "2026-12-01",
+"sig": "c:31c3416e93a0acc56cef",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/tau-scout": {
@@ -4065,7 +4110,7 @@
 "v": 2
 },
 "https://pickaplugin.com/p/telbox-ai": {
-"sig": "c:b0e01c7c1d1efa3b1803",
+"sig": "c:5fe0e32f0a252ad5ba74",
 "date": "2026-12-07",
 "v": 2
 },
@@ -4075,13 +4120,13 @@
 "v": 2
 },
 "https://pickaplugin.com/p/telegram-bot-ui": {
-"sig": "c:e7b9b2248a26b1b69c98",
-"date": "2026-11-23",
+"sig": "c:32dc63f7e38c6a00441c",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/tensorust": {
-"sig": "c:47794e3a66dccdf339fa",
-"date": "2026-11-25",
+"sig": "c:0cc0a6fe871d7633017b",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/teollimi": {
@@ -4090,8 +4135,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/termalin": {
-"sig": "c:fdde9eb3f5fec5b704b2",
-"date": "2026-12-04",
+"sig": "c:d3a55392bac51ba00ce1",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/termlet": {
@@ -4120,13 +4165,13 @@
 "v": 2
 },
 "https://pickaplugin.com/p/thalius-hippocampus": {
-"sig": "c:5c79788c38cbe9aadab1",
-"date": "2026-12-04",
+"sig": "c:31bc94668f8270216a0d",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/thermal-fluid-research-workflow": {
-"sig": "c:b7e4a5bfb1575dd8b39f",
-"date": "2026-11-22",
+"sig": "c:2c523add64c33ec374a9",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/thirdminute": {
@@ -4150,13 +4195,13 @@
 "v": 2
 },
 "https://pickaplugin.com/p/tmcra-local-memory": {
-"sig": "c:9e99b9e6599bdbff1723",
-"date": "2026-12-04",
+"sig": "c:b58a57775fb463095595",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/tnt-house-risk-data-api": {
-"sig": "c:8257d73217ac716b9855",
-"date": "2026-12-03",
+"sig": "c:47f4d7e07f9140a1f3af",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/token-harbor": {
@@ -4185,8 +4230,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/tool-advisor": {
-"sig": "c:37ae898b241bd6dc5b73",
-"date": "2026-12-01",
+"sig": "c:d73b56ab3d3a5ffff4bc",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/topopt": {
@@ -4195,8 +4240,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/tossithere": {
-"sig": "c:91c68984bcaa53852ec6",
-"date": "2026-12-02",
+"sig": "c:b9c2072e8d076aa715e5",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/tracebit-mcp": {
@@ -4210,13 +4255,13 @@
 "v": 2
 },
 "https://pickaplugin.com/p/tree-ring-memory": {
-"sig": "c:47b322f368564b50be10",
-"date": "2026-12-04",
+"sig": "c:5657769ebc8f124a5fc3",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/treza": {
-"sig": "c:45d6a40359053e7e8b67",
-"date": "2026-12-02",
+"sig": "c:2e886b88871308cd4ef1",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/tripsy-mcp": {
@@ -4245,8 +4290,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/tweetapi": {
-"sig": "c:98be6833d83d7bd14324",
-"date": "2026-11-25",
+"sig": "c:37e3fcc19af88c32b20e",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/twring": {
@@ -4270,18 +4315,18 @@
 "v": 2
 },
 "https://pickaplugin.com/p/unified-ai-system": {
-"sig": "c:b2e11dd59f8c2e87055c",
-"date": "2026-12-03",
+"sig": "c:45864d5266fe60cebe4a",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/unity-agent-workflows": {
-"sig": "c:0cf9de3ccd757367e1c2",
-"date": "2026-12-04",
+"sig": "c:3e254aed2800b04d93c9",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/universal-design-principles": {
-"sig": "c:3c67d4723d215b72bd6b",
-"date": "2026-11-30",
+"sig": "c:d269d00318b1a6789b36",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/unpolish-ai-writing": {
@@ -4292,6 +4337,11 @@
 "https://pickaplugin.com/p/unprompted": {
 "sig": "c:dd3ad22150d7e46739f0",
 "date": "2026-12-05",
+"v": 2
+},
+"https://pickaplugin.com/p/unrender": {
+"sig": "c:f771c453f8ec3c8f5a5d",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/unslop": {
@@ -4305,8 +4355,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/upwork-autopilot": {
-"sig": "c:ab555382954580220ebf",
-"date": "2026-12-01",
+"sig": "c:77081eeb8c75a4077620",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/usage-engineer": {
@@ -4355,8 +4405,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/variantgate-approvals": {
-"sig": "c:89936fa07cbe93f35266",
-"date": "2026-12-04",
+"sig": "c:c02a0098c88a08e68c5a",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/vast-agentic-giveaway": {
@@ -4365,8 +4415,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/velith": {
-"sig": "c:0a4d3a5dbf72da0ef41a",
-"date": "2026-12-01",
+"sig": "c:d49e0f51caf7cf8379e8",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/vi-engine": {
@@ -4385,18 +4435,18 @@
 "v": 2
 },
 "https://pickaplugin.com/p/vibeportrait": {
-"sig": "c:1317e706a996a6326d2e",
-"date": "2026-12-01",
+"sig": "c:268d6245f72be19eed63",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/vibestretch": {
-"sig": "c:9039436c055e350e7291",
-"date": "2026-11-27",
+"sig": "c:23a7607c89a6511220fb",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/vidbyte-memory": {
-"sig": "c:b06dd653fc3a028e2202",
-"date": "2026-12-03",
+"sig": "c:35f476d7b538948b67ef",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/viddo-mcp": {
@@ -4405,12 +4455,12 @@
 "v": 2
 },
 "https://pickaplugin.com/p/vidseeds-ai": {
-"sig": "c:1cd71c507c39d4f1be4c",
-"date": "2026-12-03",
+"sig": "c:94144d2e17249679adb5",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/viewlify-tiktok-data": {
-"sig": "c:f752d587f75eb5dfa680",
+"sig": "c:6ddccf61c066076d9e83",
 "date": "2026-12-07",
 "v": 2
 },
@@ -4425,8 +4475,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/voicemoat-skills": {
-"sig": "c:ee2532cf13eeebbe153d",
-"date": "2026-12-04",
+"sig": "c:14a978a9ff12bdc8cb04",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/vwatch": {
@@ -4450,8 +4500,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/wakewire": {
-"sig": "c:23990a506eef00467040",
-"date": "2026-11-22",
+"sig": "c:9343f08451bfb1c0b516",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/wapliss-chatgpt": {
@@ -4470,13 +4520,13 @@
 "v": 2
 },
 "https://pickaplugin.com/p/webly": {
-"sig": "c:9c19015960f83d92b480",
-"date": "2026-12-04",
+"sig": "c:01dab9ef470cdf9d3f6d",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/webmcp-gate": {
-"sig": "c:9b0b92004292557cecbf",
-"date": "2026-12-03",
+"sig": "c:e8a506a45d2b896947eb",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/webskan-mcp": {
@@ -4505,8 +4555,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/wiro-ai": {
-"sig": "c:b6c81caf74b1dabe310e",
-"date": "2026-12-03",
+"sig": "c:20524406894664759391",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/workflow-kit": {
@@ -4535,8 +4585,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/worktable": {
-"sig": "c:1a7aa96b133c1de54146",
-"date": "2026-12-03",
+"sig": "c:4703ed4a98a038aca411",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/worldagent": {
@@ -4545,8 +4595,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/writer-s-loop": {
-"sig": "c:6cbf93b39fc32341a86c",
-"date": "2026-11-26",
+"sig": "c:5d065b64eb96e83b70fd",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/wtfm": {
@@ -4570,7 +4620,7 @@
 "v": 2
 },
 "https://pickaplugin.com/p/xle": {
-"sig": "c:5038ab1d4bada6f406a2",
+"sig": "c:1ae8e1beb09b10a3302c",
 "date": "2026-12-07",
 "v": 2
 },
@@ -4600,13 +4650,13 @@
 "v": 2
 },
 "https://pickaplugin.com/p/yylo": {
-"sig": "c:cee425b3ea0c6921bb1f",
-"date": "2026-11-22",
+"sig": "c:f47b996ffc6ada2b8bfc",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/zcode-bridge": {
-"sig": "c:75486d2de0432ab6f65b",
-"date": "2026-12-05",
+"sig": "c:e5b71c64e19ac1b15d59",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/zenifra": {
