@@ -154,3 +154,13 @@ Re-check indexing on 2026-11-23 as planned, then again in early 2027.
 **Shipped (not a GSC-driven title change):** /blog/best-codex-plugins-december-2026 (the November roundup is the most-cited page in Bing AI answers). November page now links to it.
 **Bing Webmaster:** skipped (no connector, no browser this run).
 **Next:** Dec 7 Monday meeting; first pass/fail Dec 14 per state.md.
+
+## 2026-12-07 (Monday GSC meeting)
+
+**Source:** GSC connector (sc-domain:pickaplugin.com). Exports: launch/gsc-exports/2026-12-07-{Queries,Pages,Chart}.csv (Queries/Pages Nov 9–Dec 6, Chart Nov 23–Dec 6; Web, dataState all). No brand queries to remove.
+**Totals:** 0 clicks / 0 impressions every day Nov 23–Dec 6 (non-brand and total). The only impressions in the 4-week window are a handful from Nov 9–14 (4 queries, all 1 impression).
+**Index status (URL Inspection):** / Crawled - currently not indexed, last crawl Nov 10 (unchanged). /guides/vet-a-plugin Crawled - not indexed, last crawl Nov 11. /guides/install-mcp-server-claude-cursor-codex and /blog/best-codex-plugins-december-2026: URL is unknown to Google. Sitemap last downloaded Dec 5 3:27 AM CT, 320 submitted, 0 indexed, 0 errors.
+**Jobs 1/2/3:** no page has impressions in the last 7 days, so no quick wins, CTR titles or page-two pages. No title changes.
+**Bing Webmaster:** skipped (no connector; no browser in this run).
+**Shipped (not GSC-driven):** README enrichment for 288 more listings (commit 163a3d5, pushed, publishes with the next daily redeploy): 549 of 879 listings now pass the 60-word gate (was 261), sitemap 325 -> 613 URLs. Judge on Dec 14/Dec 21 whether Google starts crawling listing pages; if the indexing report worsens, revert 163a3d5.
+**Next:** Dec 14 meeting and cleanup pass/fail.
