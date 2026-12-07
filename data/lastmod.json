@@ -5,7 +5,7 @@
 "v": 2
 },
 "https://pickaplugin.com/about": {
-"sig": "776c7001744f0eaeb8ea",
+"sig": "8f1db4d3555587dd7eef",
 "date": "2026-12-07",
 "v": 2
 },
@@ -90,7 +90,7 @@
 "v": 2
 },
 "https://pickaplugin.com/c/review-testing": {
-"sig": "57de96db5be86ef48806",
+"sig": "6be7faca4da3c0f53997",
 "date": "2026-12-07",
 "v": 2
 },
@@ -105,7 +105,7 @@
 "v": 2
 },
 "https://pickaplugin.com/changelog": {
-"sig": "05ddeff16a64f77f7e88",
+"sig": "d646d65bcb7105f4cad0",
 "date": "2026-12-07",
 "v": 2
 },
@@ -220,7 +220,7 @@
 "v": 2
 },
 "https://pickaplugin.com/language/python": {
-"sig": "cc58331df2d206985ea3",
+"sig": "9458af4e7b16f6da2867",
 "date": "2026-12-07",
 "v": 2
 },
@@ -260,7 +260,7 @@
 "v": 2
 },
 "https://pickaplugin.com/license/mit": {
-"sig": "a47671680aa556b0e7f2",
+"sig": "54614f24e21ab8c2da57",
 "date": "2026-12-07",
 "v": 2
 },
@@ -1997,6 +1997,11 @@
 "https://pickaplugin.com/p/hawkscan-mcp": {
 "sig": "c:d0d9c9d13f17252b0ea3",
 "date": "2026-12-04",
+"v": 2
+},
+"https://pickaplugin.com/p/headron": {
+"sig": "c:7262bba107ccb1ab3a95",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/health-mcp": {
