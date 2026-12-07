@@ -5,8 +5,8 @@
 "v": 2
 },
 "https://pickaplugin.com/about": {
-"sig": "2d6fedf3e175c40bcfc3",
-"date": "2026-12-06",
+"sig": "f4f99f655473f178e926",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/advertise": {
@@ -75,8 +75,8 @@
 "v": 2
 },
 "https://pickaplugin.com/c/memory-context": {
-"sig": "4650d0ca853568328ad6",
-"date": "2026-12-05",
+"sig": "1b004be7b048c49846b0",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/c/messaging-remote": {
@@ -105,8 +105,8 @@
 "v": 2
 },
 "https://pickaplugin.com/changelog": {
-"sig": "7be55dd1397a9ec11676",
-"date": "2026-12-06",
+"sig": "60fa01188fa30f31e18b",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/christmas": {
@@ -4262,6 +4262,11 @@
 "https://pickaplugin.com/p/valuedge-mcp": {
 "sig": "c:75729d6823974228d5cc",
 "date": "2026-12-05",
+"v": 2
+},
+"https://pickaplugin.com/p/valutorio-sync": {
+"sig": "c:bd0257473877beb0bcc2",
+"date": "2026-12-07",
 "v": 2
 },
 "https://pickaplugin.com/p/varg": {
