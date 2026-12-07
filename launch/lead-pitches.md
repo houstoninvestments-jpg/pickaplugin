@@ -1204,3 +1204,51 @@ Not interested? Just reply "no" and I won't follow up.
 
 Aaron
 
+
+## 2026-12-07
+
+Drafts only. NOT SENT (cold featured pitching is paused; Aaron said no to sending the Dec 4 pitches). Free listings ship with the next daily redeploy.
+
+### 1. Appeeky, open-slideshow (score 4.3), NOT SENT
+To: hey@appeeky.com (listed on appeeky.com)
+Subject: open-slideshow is on PickAPlugin
+
+Hi Appeeky team,
+
+Saw open-slideshow go up this week. Keeping every image's license attached and blocking a post when nobody said you may use the image is a thoughtful touch, most content tools skip that. I added it to PickAPlugin as a free listing: https://pickaplugin.com/p/open-slideshow
+
+Being straight with you: the directory is young and traffic is still small. If you ever want extra placement, the featured spot (homepage plus the top of its category) is $49/mo and you can cancel anytime. Totally optional, the free listing stays either way.
+
+If anything on the page is off, reply and I'll fix it.
+
+Aaron, PickAPlugin
+
+### 2. Meridian, Meridian plugin (score 3.7), NOT SENT
+To: info@meridian4pm.com (listed in the plugin README)
+Subject: Meridian's Codex plugin is listed on PickAPlugin
+
+Hi Meridian team,
+
+Nice to see an official Agent Plugins 1.0 package for Meridian, with OAuth first and a clear token fallback. I listed it on PickAPlugin for free: https://pickaplugin.com/p/meridian-pmo
+
+Honest heads-up that we're a small, new directory. If more visibility is ever useful, a featured spot (homepage plus the top of Industry Tools) is $49/mo, cancel anytime. No pressure at all, the listing stays either way.
+
+Happy to change the description if you'd word it differently.
+
+Aaron, PickAPlugin
+
+### 3. Vohux, SagaMail (score 3.7), NOT SENT
+To: info@vohux.com (listed in the plugin README as publisher contact)
+Subject: SagaMail is listed on PickAPlugin
+
+Hi Vohux team,
+
+Found the SagaMail plugin. Keeping the bridge on 127.0.0.1 so mail never passes through your servers is a strong selling point for an email MCP. I put it on PickAPlugin as a free listing: https://pickaplugin.com/p/sagamail
+
+We're a young directory and traffic is modest, so I won't oversell it. If you ever want extra placement, the featured spot (homepage plus the top of Messaging & Remote) is $49/mo, cancel anytime. Completely optional, the free listing stays regardless.
+
+If anything on the page is wrong, just reply and I'll fix it.
+
+Aaron, PickAPlugin
+
+(Ties at 3.7 not drafted: Proxiima, info@aquilo-solutions.com, repo created today; pixelcore, no email; nanolize, NVIDIA research, unlikely buyer. Meridian and SagaMail picked as established paid products with a published contact.)
