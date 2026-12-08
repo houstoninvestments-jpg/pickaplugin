@@ -1,7 +1,7 @@
 {
 "https://pickaplugin.com/": {
-"sig": "c153631afebf7978d7f6",
-"date": "2026-12-07",
+"sig": "5ad28781c63ccb1d4270",
+"date": "2026-12-08",
 "v": 2
 },
 "https://pickaplugin.com/about": {
@@ -45,8 +45,8 @@
 "v": 2
 },
 "https://pickaplugin.com/c/agent-workflows": {
-"sig": "e4cd8e5c4b8e79c82dba",
-"date": "2026-12-07",
+"sig": "7a094c953f3a9a569c6f",
+"date": "2026-12-08",
 "v": 2
 },
 "https://pickaplugin.com/c/data-backend": {
@@ -60,43 +60,43 @@
 "v": 2
 },
 "https://pickaplugin.com/c/design-frontend": {
-"sig": "661e4089cd365ef909de",
+"sig": "ead0a9b7e1df5607b46c",
 "date": "2026-12-08",
 "v": 2
 },
 "https://pickaplugin.com/c/docs-content-seo": {
-"sig": "23e471b7753be3eb1c1b",
-"date": "2026-12-07",
+"sig": "725fecb7146096b6e5e5",
+"date": "2026-12-08",
 "v": 2
 },
 "https://pickaplugin.com/c/industry-tools": {
-"sig": "c47c62fc58efceef85d2",
-"date": "2026-12-07",
+"sig": "e8bef2c3239f539958ad",
+"date": "2026-12-08",
 "v": 2
 },
 "https://pickaplugin.com/c/memory-context": {
-"sig": "1e9f300541a95694b472",
-"date": "2026-12-07",
+"sig": "54ff0e34a5e5b2c66676",
+"date": "2026-12-08",
 "v": 2
 },
 "https://pickaplugin.com/c/messaging-remote": {
-"sig": "1d43277641e485fcce34",
-"date": "2026-12-07",
+"sig": "a5e9b963b3c79a9d8f41",
+"date": "2026-12-08",
 "v": 2
 },
 "https://pickaplugin.com/c/miscellany": {
-"sig": "e2f560ea6e3b2e30ea6a",
-"date": "2026-12-07",
+"sig": "fa2991040370aaec99c0",
+"date": "2026-12-08",
 "v": 2
 },
 "https://pickaplugin.com/c/review-testing": {
-"sig": "6be7faca4da3c0f53997",
-"date": "2026-12-07",
+"sig": "d921e33d9c35fb4b2195",
+"date": "2026-12-08",
 "v": 2
 },
 "https://pickaplugin.com/c/security-governance": {
-"sig": "3778140e6feaf4853e9a",
-"date": "2026-12-07",
+"sig": "7870be264d6f7eafc7f0",
+"date": "2026-12-08",
 "v": 2
 },
 "https://pickaplugin.com/c/usage-quotas": {
@@ -105,7 +105,7 @@
 "v": 2
 },
 "https://pickaplugin.com/changelog": {
-"sig": "66416a0dfaa2a9dbc43b",
+"sig": "4697d32e0877d818b6cd",
 "date": "2026-12-08",
 "v": 2
 },
@@ -215,28 +215,28 @@
 "v": 2
 },
 "https://pickaplugin.com/language/javascript": {
-"sig": "7de25393fe51140373c2",
-"date": "2026-12-07",
+"sig": "7bf2ccfdf1d660e86632",
+"date": "2026-12-08",
 "v": 2
 },
 "https://pickaplugin.com/language/python": {
-"sig": "9458af4e7b16f6da2867",
-"date": "2026-12-07",
+"sig": "32f8b5c3facb5385788b",
+"date": "2026-12-08",
 "v": 2
 },
 "https://pickaplugin.com/language/rust": {
-"sig": "248bc209ba55a9e62e4e",
-"date": "2026-12-07",
+"sig": "e020446ba51f0eabaa8c",
+"date": "2026-12-08",
 "v": 2
 },
 "https://pickaplugin.com/language/shell": {
-"sig": "14e27ab469f54c69791d",
-"date": "2026-12-07",
+"sig": "c425a435b51f67448fed",
+"date": "2026-12-08",
 "v": 2
 },
 "https://pickaplugin.com/language/typescript": {
-"sig": "8c1a4695d3b2a132086d",
-"date": "2026-12-07",
+"sig": "01a36fa8e33fa5d1aeee",
+"date": "2026-12-08",
 "v": 2
 },
 "https://pickaplugin.com/languages": {
@@ -245,13 +245,13 @@
 "v": 2
 },
 "https://pickaplugin.com/license/agpl-3-0": {
-"sig": "f89f93bc921a453fba71",
-"date": "2026-12-07",
+"sig": "2c7d7dc1ef90834c0576",
+"date": "2026-12-08",
 "v": 2
 },
 "https://pickaplugin.com/license/apache-2-0": {
-"sig": "5aa6e6ccb0858151c189",
-"date": "2026-12-07",
+"sig": "978a16e0db311826f14e",
+"date": "2026-12-08",
 "v": 2
 },
 "https://pickaplugin.com/license/gpl-3-0": {
@@ -260,8 +260,8 @@
 "v": 2
 },
 "https://pickaplugin.com/license/mit": {
-"sig": "54614f24e21ab8c2da57",
-"date": "2026-12-07",
+"sig": "24c7e7cbe1de15a80679",
+"date": "2026-12-08",
 "v": 2
 },
 "https://pickaplugin.com/licenses": {
@@ -1850,8 +1850,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/flowtrace": {
-"sig": "c:d2931053e453960cc514",
-"date": "2026-12-07",
+"sig": "c:58ec583020a4056a2326",
+"date": "2026-12-08",
 "v": 2
 },
 "https://pickaplugin.com/p/fluxcut": {
@@ -2475,8 +2475,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/logbrew": {
-"sig": "c:deef63cf9df02b00b962",
-"date": "2026-12-04",
+"sig": "c:52572502b1415181e72d",
+"date": "2026-12-08",
 "v": 2
 },
 "https://pickaplugin.com/p/long-form-distribution": {
@@ -4540,8 +4540,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/webmcp-gate": {
-"sig": "c:e8a506a45d2b896947eb",
-"date": "2026-12-07",
+"sig": "c:d6996b7048f1114da3e3",
+"date": "2026-12-08",
 "v": 2
 },
 "https://pickaplugin.com/p/webskan-mcp": {
