@@ -546,5 +546,13 @@
  },
  "zotero-research-tools": {
   "about": "Public Codex plugin for searching, reading, summarizing, citing, and organizing Zotero library items through Zotero MCP."
+ },
+ "b12-website-generator": {
+  "description": "B12's Website Generator plugin for ChatGPT drafts a website from a plain description of your business and hands you a link to B12, where you can edit it and publish it. It is a hosted app from B12, backed by the remote MCP server at https://mcp.b12.io/mcp, and B12 does not publish its source code. Drafting a site in ChatGPT is free. B12's free plan publishes a basic site on a b12sites.com subdomain, and a custom domain needs a paid plan.",
+  "about": "B12 Website Generator is a plugin for ChatGPT made by B12, the company behind the B12 website builder. In ChatGPT's plugin directory the listing is called \"Website Generator by B12\", with B12 as the developer, version 2.1.1 and Creativity as its category. The plugin page lists one MCP server, website-generator, at https://mcp.b12.io/mcp. On December 8, 2026 that endpoint answered an MCP initialize request and identified itself as b12-mcp-server version 1.26.0.\n\nHow it works: you describe your business or project in the chat, and the plugin puts together a draft site with copy, design and structure. It then gives you a link to B12. You sign up there, keep editing in B12's no-code editor or by chatting with B12's AI Agent, and publish when you're ready. B12's support pages say the plugin itself can't make more edits once the site is created, so later changes happen on B12.\n\nPricing: B12's support FAQ says a free plan lets you preview and publish a basic website. Free sites live on a b12sites.com subdomain. On December 8, 2026 the pricing page listed the Website plan at $24 a month, which adds a custom domain, 100 AI credits and up to 10 launched projects, and Website + Client Engagement at $78 a month. New users could try B12 for $1 for the first 7 days. The plugin has no public code repository, so treat it as a closed-source hosted product.\n\nPlugin page: https://chatgpt.com/plugins/plugin_asdk_app_694361dfee78819186aabf41a657510e\nSite: https://www.b12.io",
+  "install": "In ChatGPT, open the plugin page and connect it:\nhttps://chatgpt.com/plugins/plugin_asdk_app_694361dfee78819186aabf41a657510e\n\nRemote MCP server: https://mcp.b12.io/mcp\n\nB12's guide to its Website Generator: https://www.b12.io/gpts",
+  "homepage": "https://www.b12.io",
+  "docs": "https://www.b12.io/gpts",
+  "category": "Design & Frontend"
  }
 }

@@ -5,8 +5,8 @@
 "v": 2
 },
 "https://pickaplugin.com/about": {
-"sig": "8f1db4d3555587dd7eef",
-"date": "2026-12-07",
+"sig": "c166b96483c742c8666f",
+"date": "2026-12-08",
 "v": 2
 },
 "https://pickaplugin.com/advertise": {
@@ -60,8 +60,8 @@
 "v": 2
 },
 "https://pickaplugin.com/c/design-frontend": {
-"sig": "4fde16bce391a1fe4bbd",
-"date": "2026-12-07",
+"sig": "661e4089cd365ef909de",
+"date": "2026-12-08",
 "v": 2
 },
 "https://pickaplugin.com/c/docs-content-seo": {
@@ -105,8 +105,8 @@
 "v": 2
 },
 "https://pickaplugin.com/changelog": {
-"sig": "d646d65bcb7105f4cad0",
-"date": "2026-12-07",
+"sig": "66416a0dfaa2a9dbc43b",
+"date": "2026-12-08",
 "v": 2
 },
 "https://pickaplugin.com/christmas": {
@@ -742,6 +742,11 @@
 "https://pickaplugin.com/p/aymu": {
 "sig": "c:3a32059d846300689407",
 "date": "2026-12-07",
+"v": 2
+},
+"https://pickaplugin.com/p/b12-website-generator": {
+"sig": "c:16803089ddbfcadf2ad3",
+"date": "2026-12-08",
 "v": 2
 },
 "https://pickaplugin.com/p/b2b-market-lead-intelligence": {
