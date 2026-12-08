@@ -61,23 +61,13 @@ pre.code{background:#fffdf8;border:1px solid var(--rule);padding:8px;font:12px '
 .how .shelves{padding:4px 0 16px}
 .hero2 .mk{display:block;margin-top:18px;font-size:15px;color:var(--mute)}.hero2 .mk a{color:var(--acc)}
 .cmp{width:100%;border-collapse:collapse;font-size:15px;margin:8px 0 18px}.cmp th,.cmp td{border-bottom:1px solid var(--rule,#cfc6ad);padding:6px 8px;text-align:left;vertical-align:top}.cmp th{font-family:var(--font-code,monospace);font-size:11px;text-transform:uppercase;letter-spacing:.04em}
-@media(max-width:860px){.ear,.dl{display:none}.nav{justify-content:flex-start;overflow-x:auto;white-space:nowrap;gap:18px}.hero2{padding:36px 0 32px}.hero2 h1{font-size:38px}.hero2 p{font-size:18px}}
-.tl-strip{border-bottom:1px solid var(--ink);padding:8px 0;text-align:center;font-size:16px;line-height:1.35}
-.tl-strip p{margin:0 auto;max-width:40em}
-.tl-strip a{color:var(--acc)}
-@media(max-width:860px){.tl-strip{font-size:15px;padding:7px 0}}
-"""
+@media(max-width:860px){.ear,.dl{display:none}.nav{justify-content:flex-start;overflow-x:auto;white-space:nowrap;gap:18px}.hero2{padding:36px 0 32px}.hero2 h1{font-size:38px}.hero2 p{font-size:18px}}"""
 open(D+"/style.css","w").write(CSS)
-# TinyLaunch strip: hidden by default, shown only in the launch window by a tiny inline script.
-# Window: 2026-12-07T08:00:00Z (2:00 AM CT Mon) to 2026-12-08T18:00:00Z (noon CT Tue).
-TL_BANNER = """<aside id=tl-launch class=tl-strip hidden><div class=w><p>We're live on <a href="https://tinylaunch.com/launch/29724-pickaplugin">TinyLaunch</a> today. If you like the catalog, an upvote helps.</p></div></aside>
-<script>(function(){var n=Date.now();if(n>=Date.parse("2026-12-07T08:00:00Z")&&n<Date.parse("2026-12-08T18:00:00Z")){var el=document.getElementById("tl-launch");if(el)el.removeAttribute("hidden")}})();</script>
-"""
 def layout(title,body,depth=0,desc="An independent, hand-edited catalog of ChatGPT and Codex plugins.",robots=None,lean=False):
   r="../"*depth
   _rb=f'<meta name=robots content="{e(robots)}">' if robots else ""
   return f"""<!doctype html><html lang=en><head><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>{e(title)}</title>
-<meta name=description content="{e(desc)}">{_rb}<link rel=stylesheet href="{r}style.css">{"" if lean else '<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>'}</head><body>{TL_BANNER}<div class=w>
+<meta name=description content="{e(desc)}">{_rb}<link rel=stylesheet href="{r}style.css">{"" if lean else '<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>'}</head><body><div class=w>
 <header class=mast><div class="ear mono"><span>Independent · not affiliated with OpenAI</span><span>Hand-sorted, not ranked by an algorithm</span></div>
 <a class=wm href="{r}index.html">PickA<i>Plugin</i></a><p class=tag>A catalog of ChatGPT &amp; Codex plugins, sorted by people.</p>
 <div class="dl mono"><span>Issue No. 1</span><span>Updated {BUILD_S}</span><span>{len(P)} plugins catalogued</span></div>

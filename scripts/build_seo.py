@@ -81,7 +81,6 @@ def _sig(h,rel=""):
     _s=_pp.basename(rel)[:-5]; return "c:"+_chash(by[_s],ENR.get(_s))
   # Other pages: main content only. Drop site chrome (header/nav, classifieds belt,
   # newsletter box, footer) so a new listing elsewhere or an ad slot does not move lastmod.
-  h=_re.sub(r"(?is)<aside id=tl-launch.*?</aside>","",h)
   h=_re.sub(r"(?is)<header.*?</header>","",h)
   h=_re.sub(r'(?is)<section class=belt>.*?</section>',"",h)
   h=_re.sub(r'(?is)<section class=nl>.*?</section>',"",h)
