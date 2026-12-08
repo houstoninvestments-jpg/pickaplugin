@@ -5,7 +5,7 @@
 "v": 2
 },
 "https://pickaplugin.com/about": {
-"sig": "c166b96483c742c8666f",
+"sig": "404360ce7ccb8755763a",
 "date": "2026-12-08",
 "v": 2
 },
@@ -70,7 +70,7 @@
 "v": 2
 },
 "https://pickaplugin.com/c/industry-tools": {
-"sig": "e8bef2c3239f539958ad",
+"sig": "c26485d702d4504ff866",
 "date": "2026-12-08",
 "v": 2
 },
@@ -105,7 +105,7 @@
 "v": 2
 },
 "https://pickaplugin.com/changelog": {
-"sig": "4697d32e0877d818b6cd",
+"sig": "7b940d247bfd68bc027d",
 "date": "2026-12-08",
 "v": 2
 },
@@ -1842,6 +1842,11 @@
 "https://pickaplugin.com/p/fixlane": {
 "sig": "c:7b41d60b6121026fb56a",
 "date": "2026-12-05",
+"v": 2
+},
+"https://pickaplugin.com/p/flickdirect-movies": {
+"sig": "c:d00c0beeecfb5e0c72fd",
+"date": "2026-12-08",
 "v": 2
 },
 "https://pickaplugin.com/p/flow-studio-power-automate": {
