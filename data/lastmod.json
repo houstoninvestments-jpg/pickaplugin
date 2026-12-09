@@ -1,12 +1,12 @@
 {
 "https://pickaplugin.com/": {
-"sig": "f17af68ff98fdff68560",
-"date": "2026-12-08",
+"sig": "985ad8cb8e8d5870bf7a",
+"date": "2026-12-09",
 "v": 2
 },
 "https://pickaplugin.com/about": {
-"sig": "23c070ec15cf019fbd62",
-"date": "2026-12-08",
+"sig": "cf22b9937c760d0312e2",
+"date": "2026-12-09",
 "v": 2
 },
 "https://pickaplugin.com/advertise": {
@@ -45,13 +45,13 @@
 "v": 2
 },
 "https://pickaplugin.com/c/agent-workflows": {
-"sig": "edfc537cda81302b2ee9",
-"date": "2026-12-08",
+"sig": "a0313db2b0d3a2b4b630",
+"date": "2026-12-09",
 "v": 2
 },
 "https://pickaplugin.com/c/data-backend": {
-"sig": "16fa9d4c2b8eab3fe90e",
-"date": "2026-12-07",
+"sig": "4ea51234d95285bf34de",
+"date": "2026-12-08",
 "v": 2
 },
 "https://pickaplugin.com/c/deploy-devops": {
@@ -60,43 +60,43 @@
 "v": 2
 },
 "https://pickaplugin.com/c/design-frontend": {
-"sig": "d98952857050f756e3e5",
-"date": "2026-12-08",
+"sig": "ab1aded73b80d3261ec0",
+"date": "2026-12-09",
 "v": 2
 },
 "https://pickaplugin.com/c/docs-content-seo": {
-"sig": "fbaf096d314d52ea0cf5",
-"date": "2026-12-08",
+"sig": "e23a5e0e9add6b913a86",
+"date": "2026-12-09",
 "v": 2
 },
 "https://pickaplugin.com/c/industry-tools": {
-"sig": "98b09398fb86ffd78c30",
-"date": "2026-12-08",
+"sig": "751a8a8aa71838fc013d",
+"date": "2026-12-09",
 "v": 2
 },
 "https://pickaplugin.com/c/memory-context": {
-"sig": "890be3511d4bacb2711a",
-"date": "2026-12-08",
+"sig": "e605cfe35fd2a058ed48",
+"date": "2026-12-09",
 "v": 2
 },
 "https://pickaplugin.com/c/messaging-remote": {
-"sig": "ebe8524f9edb395fc2d1",
-"date": "2026-12-08",
+"sig": "a4e9940e7d386ba0ef19",
+"date": "2026-12-09",
 "v": 2
 },
 "https://pickaplugin.com/c/miscellany": {
-"sig": "c67ad3d9572b6aeac68e",
-"date": "2026-12-08",
+"sig": "9df702685f19a713af5c",
+"date": "2026-12-09",
 "v": 2
 },
 "https://pickaplugin.com/c/review-testing": {
-"sig": "c3a20ffcf1db945c37e6",
-"date": "2026-12-08",
+"sig": "42cbc1673b96b2b7adba",
+"date": "2026-12-09",
 "v": 2
 },
 "https://pickaplugin.com/c/security-governance": {
-"sig": "cee8869d61f65eebf3bf",
-"date": "2026-12-08",
+"sig": "04a3bb05042b7189f9cd",
+"date": "2026-12-09",
 "v": 2
 },
 "https://pickaplugin.com/c/usage-quotas": {
@@ -105,8 +105,8 @@
 "v": 2
 },
 "https://pickaplugin.com/changelog": {
-"sig": "1ff91dc736bc4bd8833b",
-"date": "2026-12-08",
+"sig": "0f103ed3a8040fad7f9a",
+"date": "2026-12-09",
 "v": 2
 },
 "https://pickaplugin.com/christmas": {
@@ -210,33 +210,33 @@
 "v": 2
 },
 "https://pickaplugin.com/language/html": {
-"sig": "4e2d7aab017aa312be00",
-"date": "2026-12-05",
+"sig": "1b19027cd36c699b1aa9",
+"date": "2026-12-09",
 "v": 2
 },
 "https://pickaplugin.com/language/javascript": {
-"sig": "28e703de994f183c2d96",
-"date": "2026-12-08",
+"sig": "19260d920efb1e5e6c35",
+"date": "2026-12-09",
 "v": 2
 },
 "https://pickaplugin.com/language/python": {
-"sig": "d89b4cc31f4c3d8b781f",
-"date": "2026-12-08",
+"sig": "0e799a4e14c11643c869",
+"date": "2026-12-09",
 "v": 2
 },
 "https://pickaplugin.com/language/rust": {
-"sig": "9352fa4e3d3bc443a2b9",
-"date": "2026-12-08",
+"sig": "372f101bcb230cfa1cbe",
+"date": "2026-12-09",
 "v": 2
 },
 "https://pickaplugin.com/language/shell": {
-"sig": "d7781ff487cd1fba3d71",
-"date": "2026-12-08",
+"sig": "73b18142a8f32d877a0a",
+"date": "2026-12-09",
 "v": 2
 },
 "https://pickaplugin.com/language/typescript": {
-"sig": "2bb6dda375c11bd186fd",
-"date": "2026-12-08",
+"sig": "ec3a95e85442a27262af",
+"date": "2026-12-09",
 "v": 2
 },
 "https://pickaplugin.com/languages": {
@@ -250,8 +250,8 @@
 "v": 2
 },
 "https://pickaplugin.com/license/apache-2-0": {
-"sig": "2166392a997b688043f3",
-"date": "2026-12-08",
+"sig": "9626c7c5706ecae0127f",
+"date": "2026-12-09",
 "v": 2
 },
 "https://pickaplugin.com/license/gpl-3-0": {
@@ -260,8 +260,8 @@
 "v": 2
 },
 "https://pickaplugin.com/license/mit": {
-"sig": "ceb7d0c3bd793c438961",
-"date": "2026-12-08",
+"sig": "18715134fe229b4984e0",
+"date": "2026-12-09",
 "v": 2
 },
 "https://pickaplugin.com/licenses": {
@@ -550,8 +550,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/allai-api": {
-"sig": "c:b49fecfbbc043b3b5952",
-"date": "2026-12-06",
+"sig": "c:1aed2d9ecd4e36155000",
+"date": "2026-12-09",
 "v": 2
 },
 "https://pickaplugin.com/p/allswap-mcp-server": {
@@ -795,8 +795,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/bestprice": {
-"sig": "c:f035b5e6fa9e0312d892",
-"date": "2026-12-07",
+"sig": "c:02b0b1ca2ae956ab2808",
+"date": "2026-12-09",
 "v": 2
 },
 "https://pickaplugin.com/p/bgs-modding-superpowers": {
@@ -1365,8 +1365,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/continuity-craft": {
-"sig": "c:31628d59d7016d5a306b",
-"date": "2026-12-05",
+"sig": "c:98302c29dda498e70635",
+"date": "2026-12-09",
 "v": 2
 },
 "https://pickaplugin.com/p/converter-studio": {
@@ -1559,6 +1559,11 @@
 "date": "2026-12-07",
 "v": 2
 },
+"https://pickaplugin.com/p/devplan-devplan-com": {
+"sig": "c:9e93910052b557888f54",
+"date": "2026-12-09",
+"v": 2
+},
 "https://pickaplugin.com/p/devrecap": {
 "sig": "c:09895ee82b2d9c839382",
 "date": "2026-12-07",
@@ -1684,6 +1689,11 @@
 "date": "2026-12-05",
 "v": 2
 },
+"https://pickaplugin.com/p/email-validation": {
+"sig": "c:9b533fe8cb2980cb09a7",
+"date": "2026-12-08",
+"v": 2
+},
 "https://pickaplugin.com/p/emulo": {
 "sig": "c:e96977f75b97d6ba9cd9",
 "date": "2026-12-05",
@@ -1732,6 +1742,11 @@
 "https://pickaplugin.com/p/ether-workspace": {
 "sig": "c:b02fa372fa5853b36370",
 "date": "2026-12-05",
+"v": 2
+},
+"https://pickaplugin.com/p/eventtia": {
+"sig": "c:a3d96bbc475df1fbfb12",
+"date": "2026-12-09",
 "v": 2
 },
 "https://pickaplugin.com/p/exa-web-search": {
@@ -1985,8 +2000,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/graymatter": {
-"sig": "c:9c009f17227fcca2378e",
-"date": "2026-12-07",
+"sig": "c:208a9fbdd01a1144f467",
+"date": "2026-12-09",
 "v": 2
 },
 "https://pickaplugin.com/p/groundsocial": {
@@ -2130,8 +2145,13 @@
 "v": 2
 },
 "https://pickaplugin.com/p/imagera": {
-"sig": "c:7bdd5ceb9f43f8804305",
-"date": "2026-12-03",
+"sig": "c:676b4782fce679b44e4d",
+"date": "2026-12-09",
+"v": 2
+},
+"https://pickaplugin.com/p/imba-wallet-agent-mcp": {
+"sig": "c:721b45b2205535eda41e",
+"date": "2026-12-09",
 "v": 2
 },
 "https://pickaplugin.com/p/imece": {
@@ -2302,6 +2322,11 @@
 "https://pickaplugin.com/p/kite": {
 "sig": "c:fab35281323d58783df1",
 "date": "2026-11-27",
+"v": 2
+},
+"https://pickaplugin.com/p/kleo": {
+"sig": "c:56bab6405382445f904a",
+"date": "2026-12-09",
 "v": 2
 },
 "https://pickaplugin.com/p/kling-ai": {
@@ -2699,6 +2724,11 @@
 "date": "2026-12-05",
 "v": 2
 },
+"https://pickaplugin.com/p/mint": {
+"sig": "c:c05b585d71c41d491461",
+"date": "2026-12-09",
+"v": 2
+},
 "https://pickaplugin.com/p/mission-kit": {
 "sig": "c:b4e61adbee31be615063",
 "date": "2026-12-04",
@@ -2937,6 +2967,11 @@
 "https://pickaplugin.com/p/omnigami-plugins": {
 "sig": "c:0c78154966db5390a668",
 "date": "2026-11-27",
+"v": 2
+},
+"https://pickaplugin.com/p/omophub-mcp": {
+"sig": "c:4d71bdff62ce84d68ec6",
+"date": "2026-12-09",
 "v": 2
 },
 "https://pickaplugin.com/p/onehaus-mcp": {
@@ -4199,6 +4234,11 @@
 "date": "2026-12-05",
 "v": 2
 },
+"https://pickaplugin.com/p/threadfox-lite": {
+"sig": "c:00809bcdafe1ba9c410d",
+"date": "2026-12-09",
+"v": 2
+},
 "https://pickaplugin.com/p/thunder-client-mcp": {
 "sig": "c:a8ca2c6b95a0610b94a0",
 "date": "2026-11-27",
@@ -4670,8 +4710,8 @@
 "v": 2
 },
 "https://pickaplugin.com/p/yylo": {
-"sig": "c:f47b996ffc6ada2b8bfc",
-"date": "2026-12-07",
+"sig": "c:8b7b3b3c32c3b8a49087",
+"date": "2026-12-09",
 "v": 2
 },
 "https://pickaplugin.com/p/zcode-bridge": {
