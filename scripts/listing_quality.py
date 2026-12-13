@@ -1,9 +1,8 @@
 """Content gate for /p/<slug> listing pages (2026-12-05 indexing fix).
 
-A listing is indexable only when its own README-derived text is substantial:
-at least THRESHOLD distinct words across description, about, install and the
-README enrichment in data/enrichment.json (summary, features, quick start,
-documented clients). Shared boilerplate (nav, footer, sibling rows, the
+A listing is indexable only when its own written copy is substantial: at least
+THRESHOLD distinct words across description and about (since 2026-12-13; README
+enrichment and install lines are shown on the page but no longer counted). Shared boilerplate (nav, footer, sibling rows, the
 generated comparison) is NOT counted, so a page cannot pass on template text.
 
 Below the gate the page is still built and linked, but carries
@@ -43,8 +42,19 @@ def text_of(p, enr=None):
 def unique_words(p, enr=None):
     return len(set(_WORD.findall(text_of(p, enr).lower())))
 
+def editorial_words(p):
+    """Distinct words in the listing's own written copy (description + about) only.
+    README extracts, install commands and client lists are NOT counted: they repeat
+    text that already lives on GitHub, so they don't make a page original."""
+    t = (p.get("description") or "") + " " + (p.get("about") or "")
+    return len(set(_WORD.findall(t.lower())))
+
+# 2026-12-13: the gate counts editorial copy only. Before this, README-derived text
+# (data/enrichment.json) and install lines let ~500 listings pass whose own copy is a
+# one-line description; Google kept them all "Crawled - currently not indexed" and
+# stopped crawling the site after Nov 10. Undo: return unique_words(p, enr) >= THRESHOLD.
 def indexable(p, enr=None):
-    return unique_words(p, enr) >= THRESHOLD
+    return editorial_words(p) >= THRESHOLD
 
 # ---- content hash for sitemap lastmod (step 6) ----
 # Only the listing's own substantive content. Excludes stars, stars_checked and

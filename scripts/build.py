@@ -324,7 +324,7 @@ for p in P:
 <dt class=mono>Listed via</dt><dd><a href="{e(p["source_url"])}">{e(p["source"])}</a></dd><dt class=mono>In our catalog since</dt><dd>{p["first_seen"]}</dd>{checked(p) if PREVIEW else ""}{ghfacts(p)}</dl>{installbox(p)}
 </aside></article>"""
   open(f'{D}/p/{p["slug"]}.html',"w").write(layout(f'{p["name"]} — PickAPlugin',b,1,p["description"][:155],robots="noindex, follow" if p["slug"] in THIN else None,lean=True))
-print(f"listings: {len(P)-len(THIN)} of {len(P)} indexable (gate: {_QT}+ unique README-derived words); {len(THIN)} noindex,follow")
+print(f"listings: {len(P)-len(THIN)} of {len(P)} indexable (gate: {_QT}+ distinct words of own description/about copy); {len(THIN)} noindex,follow")
 os.makedirs(D+"/c",exist_ok=True)
 # ---- best-of rankings + comparisons (real signals only: GitHub stars, editor's picks) ----
 def rankkey(p): return (p.get("archived") is True, -(1 if p["slug"] in PICKS else 0), -stars(p), p["name"].lower())

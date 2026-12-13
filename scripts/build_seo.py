@@ -4,8 +4,9 @@
 # Indexability rules (2026-11-21 thin-page cleanup). Do not reintroduce generated URL batches.
 # INDEX: home, /p/*, /c/* (category hubs; old /best/<cat> 301 here), guides, real tool pages,
 #   language/license pages that pass the gate, about, faq, research, blog articles, advertise,
-#   submit, featured, mcp-server, privacy, terms, changelog, badge, the /compare hub, the
-#   /alternatives directory page, languages, licenses, reports, newsletter, black-friday, christmas.
+#   submit, featured, mcp-server, privacy, terms, changelog, the /compare hub, the
+#   /alternatives directory page, languages, licenses, reports, newsletter.
+#   (2026-12-13: badge, black-friday, christmas moved to noindex,follow via _THIN_PAGES.)
 # NOINDEX (and omitted from the sitemap): thank-you/form pages (claimed, confirm, confirmed,
 #   subscribed, unsubscribed, form-error).
 # 301 via worker/index.js (and run_worker_first in wrangler.toml / upload_buckets.py):
@@ -101,9 +102,14 @@ DESCS={"index.html":"Hundreds of ChatGPT and Codex plugins are scattered across 
 _ORG={"@context":"https://schema.org","@type":"Organization","name":"PickAPlugin","url":SITE+"/","logo":SITE+"/og.png","sameAs":["https://x.com/PickAPlugin"]}
 _ogsrc=os.path.join(ROOT,"launch","graphics","header.png")
 if os.path.exists(_ogsrc): shutil.copy(_ogsrc,D+"/og.png")
+# 2026-12-13: seasonal/promo pages with little or no unique content stay live but noindex,follow
+# and out of the sitemap. Undo: empty this set.
+_THIN_PAGES={"black-friday.html","christmas.html","badge.html"}
 for f in sorted(_glob.glob(D+"/**/*.html",recursive=True)):
   rel=os.path.relpath(f,D); base=_pp.dirname(rel.replace(os.sep,"/")); url=_url(rel)
   h=open(f).read()
+  if rel in _THIN_PAGES and 'name=robots' not in h:
+    h=h.replace('<head>','<head><meta name=robots content="noindex, follow">',1)
   if 'name=robots content="noindex' not in h: URLS.append(url)
   h=_re.sub(r'href="([^"]*)"',lambda m:_fix(m,base),h)
   h=h.replace('href="../style.css"','href="/style.css"').replace('href="style.css"','href="/style.css"')
