@@ -611,7 +611,8 @@
   "pushed_at": "2026-12-07",
   "license": "Apache-2.0",
   "language": "Python",
-  "install": "claude plugin marketplace add exadel-inc/agentic-readiness-assessment"
+  "install": "claude plugin marketplace add exadel-inc/agentic-readiness-assessment",
+  "about": "Exadel's plugin that checks how ready a repository is for AI coding agents to work in on their own. It inspects the repo in place and scores weighted areas, such as agent guidance and navigation, reproducible environment setup, build and validation, tests and delivery prep, with evidence for each score and a prioritized list of fixes. It answers whether an agent could understand the code, find where to change it, build it, verify its work and ship a change. Install from its Claude plugin marketplace. Apache-2.0. The score is a guide for where to invest, not a certification."
  },
  {
   "slug": "agentic-ui",
@@ -724,7 +725,7 @@
   "first_seen": "2026-10-25",
   "featured": false,
   "homepage": "https://vishal2612200.github.io/agentpack",
-  "about": "Make AI coding work easier to understand, verify, and continue. Is the local, agent-neutral reliability layer for AI software development.",
+  "about": "AgentPack is a local, agent-neutral project layer for AI coding. It works out which files, tests, rules and skills matter for the current task and builds a compact context pack, cache-friendly for prompt caching, for Claude Code, Codex, Cursor or any MCP client. It also keeps visible workflow state, validation guidance, cited review evidence and memory across sessions in one local workspace that ties tasks to outcomes and project health. AGPL-3.0, Python. It's a fairly big system to adopt, best suited to long-running projects where agents keep losing the thread.",
   "stars": 26,
   "stars_checked": "2026-12-09",
   "archived": false,
@@ -826,7 +827,7 @@
   "source_section": "Community list",
   "first_seen": "2026-11-20",
   "featured": false,
-  "about": "Turn local AI coding sessions into a Markdown daily report with Grok Build, Claude Code, or Codex. If you work with multiple AI coding agents — Codex, Claude Code, Grok Build, Pi, OMP, DSH, or Antigravity — your day is scattered across dozens of sessions in half a dozen projects. Writing a daily standup report means digging through histories by hand.",
+  "about": "If your day is split across dozens of sessions in Codex, Claude Code, Grok Build, Pi or Antigravity, writing a standup means digging through histories. harness-daily collects those local session logs and has the writer CLI you choose, Grok Build, Claude Code or Codex, turn them into a Markdown daily report. Use the CLI directly or install it as an agent plugin. Session data stays on your machine, though the writing step sends summaries to whichever model you pick. Rust, MIT, English and Chinese docs. Formats and sources are configurable.",
   "stars": 24,
   "stars_checked": "2026-12-09",
   "archived": false,
@@ -1008,7 +1009,8 @@
   "pushed_at": "2026-11-23",
   "license": "Apache-2.0",
   "language": "Rust",
-  "install": "/plugin marketplace add epicsagas/plugins"
+  "install": "/plugin marketplace add epicsagas/plugins",
+  "about": "Your agent starts every session knowing nothing about your project. Alcove is a local server that gives Claude, Codex and other agents on-demand access to your private project docs, with hybrid keyword and vector search for precise retrieval and tree-sitter indexing so they understand the code's structure. It keeps docs out of public repos, avoids stuffing the whole context window, works across projects without per-agent setup and can lint documentation against team standards. Written in Rust, installed from its plugin marketplace. Apache-2.0, docs in many languages."
  },
  {
   "slug": "allai-api",
@@ -1318,7 +1320,8 @@
   "pushed_at": "2026-12-08",
   "license": "Apache-2.0",
   "language": "TypeScript",
-  "install": "claude mcp add apidrifter -- npx -y apidrifter serve"
+  "install": "claude mcp add apidrifter -- npx -y apidrifter serve",
+  "about": "Finds where your API has drifted from its OpenAPI spec. Run it against a live implementation and it reports every mismatch, each with two suggested fixes: one assuming the spec is right, one assuming the code is. The same engine diffs spec versions, flags breaking changes in APIs you depend on, writes changelogs and even snapshots and diffs MCP servers. It exits nonzero on findings so it fits CI, and outputs JSON, text or Markdown. An MCP server over stdio lets Claude Code, Cursor or Windsurf use it, started with npx. Apache-2.0. Point it at staging, not production, when requests have side effects."
  },
  {
   "slug": "apitally-mcp",
@@ -1876,7 +1879,8 @@
   "pushed_at": "2026-11-12",
   "license": null,
   "language": "JavaScript",
-  "install": "/plugin marketplace add GSkuza/BABOK_ANALYST"
+  "install": "/plugin marketplace add GSkuza/BABOK_ANALYST",
+  "about": "A business analysis agent built around the IIBA's BABOK v3 standard. It walks you through a staged process, starting with a project charter gate and ending with a business case and ROI, giving short conclusions backed by cited evidence and requiring your approval before moving to each next stage. Along the way it produces the project documentation an analyst would normally write by hand, with MCP tools to support the pipeline. It installs as a plugin in Claude Code, Codex and Copilot CLI, or works as plain system prompts in ChatGPT or other models. No license is listed in the repo."
  },
  {
   "slug": "ballast-mcp",
@@ -2026,7 +2030,8 @@
   "pushed_at": "2026-12-08",
   "license": "MIT",
   "language": "Python",
-  "install": "/plugin marketplace add BB-84C/bgs-modding-superpowers"
+  "install": "/plugin marketplace add BB-84C/bgs-modding-superpowers",
+  "about": "A toolkit for curating Bethesda game modpacks, think Skyrim, Fallout or Starfield, with an AI agent. It ships an xEdit MCP server that can find and read records and inspect plugin conflicts in depth, a knowledge-base server, an installer that lets the agent control Mod Organizer 2, plus BA2/BSA archive and Papyrus script tooling. Skills walk the agent through first-run setup, conflict audits, a dev log and release changelogs. Installs on OpenCode, Claude Code and Codex. MIT. You need xEdit and MO2 on Windows, and big load orders still need human judgment."
  },
  {
   "slug": "bifrost",
@@ -2230,7 +2235,8 @@
   "language": "Python",
   "install": "python -m pip install https://github.com/yulongwu-x/BriefCheck/releases/download/v0.5.0/briefcheck-0.5.0-py3-none-any.whl\n\ncodex mcp add briefcheck -- briefcheck mcp\nclaude mcp add briefcheck -- briefcheck mcp\n\nTry without installing: uvx --from git+https://github.com/yulongwu-x/BriefCheck briefcheck demo",
   "homepage": "https://yulongwu-x.github.io/BriefCheck/",
-  "docs": "https://github.com/yulongwu-x/BriefCheck"
+  "docs": "https://github.com/yulongwu-x/BriefCheck",
+  "about": "AI code reviews often cite file paths and line numbers that don't exist. BriefCheck checks every citation in a review from Claude Code, Codex, Cursor, Copilot or CodeRabbit against the real Git diff, and can also check a pull request against its GitHub issue's acceptance criteria. It comes as a Python CLI, a zero-dependency MCP server with deterministic tools, a Claude Stop hook that makes the agent fix bad line numbers, a GitHub Action needing no API key, and a browser playground that works on any public PR. MIT. It verifies references, not whether the review's judgment is right."
  },
  {
   "slug": "bring-your-ai-migration-auditor",
@@ -2804,7 +2810,8 @@
   "language": "TypeScript",
   "install": "npm install -g casita\ncasita skills add",
   "homepage": "https://www.npmjs.com/package/casita",
-  "docs": "https://github.com/igrigorik/casita"
+  "docs": "https://github.com/igrigorik/casita",
+  "about": "A Home Assistant CLI, MCP server and skill so an agent can ask your smart home what's on, what needs attention and why something changed, and get short structured answers. It mirrors only the entities you've exposed to Assist into a local SQLite database, so searches are fast, and built-in views catch low batteries, offline devices, pending updates and stale sensors. You can define your own SQL views, and it runs only scripts you've allowed, showing a preview first. Install from npm. MIT. Keep the Assist exposure list tight, since that's the agent's whole window into your home."
  },
  {
   "slug": "ccx",
@@ -2824,7 +2831,8 @@
   "pushed_at": "2026-12-09",
   "license": "MIT",
   "language": "Python",
-  "install": "/plugin install ccx --marketplace AaronWong1999/ccx"
+  "install": "/plugin install ccx --marketplace AaronWong1999/ccx",
+  "about": "Hit your usage limit halfway through a task? ccx hands the task, with its context, from one agent to another, then lets you switch back later. It moves sessions in any direction between Claude Code, Codex, Antigravity and now ZCode: import a Claude Code session into a Codex thread, keep two in sync, or get a second agent's take when the first is stuck instead of pasting the backstory by hand. Install from its Claude plugin marketplace. MIT, docs in English and Chinese. Context transfer isn't perfect, so skim the handed-over summary before continuing."
  },
  {
   "slug": "centricmem",
@@ -3251,7 +3259,8 @@
   "pushed_at": "2026-10-14",
   "license": "MIT",
   "language": "JavaScript",
-  "install": "/plugin marketplace add https://github.com/whit3rabbit/clean-room-skill.git"
+  "install": "/plugin marketplace add https://github.com/whit3rabbit/clean-room-skill.git",
+  "about": "A workflow for clean-room reimplementation with agents. One role reads authorized source code, or screenshots when no source exists, and writes behavioral specs; separate clean roles plan and write new code from those specs without seeing the original. It installs skills for Codex, Claude Code and other runtimes, role prompts and JSON schemas for durable artifacts, so the separation is documented. MIT. The author is clear it's a proof of concept for reducing engineering risk, not legal advice or a legal safe harbor, so involve a lawyer for anything commercial."
  },
  {
   "slug": "clean-your-phone",
@@ -3649,7 +3658,8 @@
   "pushed_at": "2026-12-07",
   "license": "MIT",
   "language": "Python",
-  "install": "npx skills add Phelan164/codex-howto --skill engineering-loop -g -a codex -y"
+  "install": "npx skills add Phelan164/codex-howto --skill engineering-loop -g -a codex -y",
+  "about": "Part tutorial, part plugin for getting real engineering work out of Codex. The guide walks from Codex's mental model and sandbox to advanced workflows, and the skills cover frontend, backend, DevOps, testing, security, review and bounded multi-agent orchestration. Each change runs through a baseline, implementation, tests, diff review and an evidence handoff, while limiting excess context, agent fan-out and retries. It includes experiments measuring whether a skill actually helped, and a dependency-free five-minute playground for newcomers. Install skills with npx skills add. MIT."
  },
  {
   "slug": "codex-image-plugin",
@@ -5735,7 +5745,8 @@
   "pushed_at": "2026-12-03",
   "license": "Apache-2.0",
   "language": "Rust",
-  "install": "/plugin marketplace add epicsagas/plugins"
+  "install": "/plugin marketplace add epicsagas/plugins",
+  "about": "A Claude Code plugin that boils dozens of commands down to three plus a set of skills that trigger automatically for TDD, checks, shipping, simplifying, debugging, performance and security. Its orbit pipeline takes work from spec to ship, a team mode runs multiple agents, and an evolve step mutates new skills from your own repeated failures. A web dashboard opens with your first session showing eval scores, tool stats and the evolution engine's state, including reward-hacking warnings. Apache-2.0, written in Rust. Self-evolving skills deserve a regular review so they don't drift somewhere odd."
  },
  {
   "slug": "epochal-mcp",
@@ -5804,7 +5815,7 @@
   "source_section": "Community list",
   "first_seen": "2026-10-25",
   "featured": false,
-  "about": "Lightweight workflows for Claude Code, Codex, OMP and Pi. Keep explanations, evidence and useful code comments, without repetitive reminders or automatic changes to your global settings.",
+  "about": "Espresso tries to make Claude Code, Codex, Pi and OMP answer more directly: smaller correct changes, less filler, while still keeping explanations, evidence and useful code comments. Version 2 dropped the repeated reminders the first version injected into every prompt, and it doesn't silently change your global settings. Optional RTK filtering trims noisy command output before it fills the context. The README is refreshingly careful about claims, noting overall session savings haven't been measured and quality still depends on the model. MIT, JavaScript.",
   "stars": 25,
   "stars_checked": "2026-12-09",
   "archived": false,
@@ -5914,7 +5925,8 @@
   "pushed_at": "2026-12-06",
   "license": "MIT",
   "language": "TypeScript",
-  "install": "claude mcp add --transport http excalidraw http://localhost:3779/mcp"
+  "install": "claude mcp add --transport http excalidraw http://localhost:3779/mcp",
+  "about": "A self-hosted Excalidraw that adds two things the regular editor lacks. Boards live in nested folders on your server as plain .excalidraw files, not browser storage, so there's nothing to export or lose. And an MCP endpoint lets Claude Code, Cursor, VS Code or other clients read and draw on those boards, with an open board updating live while the agent sketches. Start it with Docker; the first build takes a minute or two. MIT. Important: there's no login, so anyone who can reach the port can edit every board. Keep it local or behind a VPN."
  },
  {
   "slug": "exotic-car-rental-skills",
@@ -6493,7 +6505,7 @@
   "source_section": "Community list",
   "first_seen": "2026-10-25",
   "featured": false,
-  "about": "Frappe-agent is an AI coding assistant plugin for Frappe Framework, ERPNext, and the broader Frappe ecosystem. It gives Codex, Claude Code, Cursor, GitHub Copilot, and other assistant workflows Frappe-specific guidance for bench inspection, ERPNext customization, DocType design, SQL/ORM decisions, and ecosystem app development. About Codex supports repo marketplaces and local plugin installation.",
+  "about": "Skills that make coding agents useful on Frappe Framework and ERPNext projects. It gives Codex, Claude Code, Cursor, Copilot and others specific guidance on inspecting a bench, customizing ERPNext, designing DocTypes, choosing between SQL and the ORM, and building ecosystem apps, with coverage of Helpdesk, CRM, LMS, HRMS, Insights, Builder, Drive, Gameplan and Payments. Install from its Claude plugin marketplace. MIT. It's guidance rather than tooling, so the agent still needs access to your bench and you should test customizations on a staging site before production.",
   "stars": 27,
   "stars_checked": "2026-12-09",
   "archived": false,
@@ -6645,7 +6657,8 @@
   "language": null,
   "install": "npx skills add zhuyansen/geo-seo-skills (or add --skill <name> for one playbook).",
   "homepage": "https://jasonzhu.ai/en/skills",
-  "docs": "https://github.com/zhuyansen/geo-seo-skills#quick-install"
+  "docs": "https://github.com/zhuyansen/geo-seo-skills#quick-install",
+  "about": "A small library of skill playbooks for getting found in AI answers and search, written by Jason Zhu from audits of indie SaaS sites. They cover generative and answer engine optimization, knowledge graph entity disambiguation and technical SEO, with tasks like auditing entity gaps, validating llms.txt files and tracking ChatGPT referral traffic in GA4. Each was tested blind against sites with planted problems. They work in Claude Code, Cursor, Codex CLI, Windsurf and OpenSEO MCP via npx skills add, the plugin marketplace or a curl install. MIT. AI search behavior changes fast, so recheck advice regularly."
  },
  {
   "slug": "getyoutubetranscript",
@@ -7383,7 +7396,8 @@
   "pushed_at": "2026-07-06",
   "license": "MIT",
   "language": "Shell",
-  "install": "/plugin marketplace add yimwoo/hotl-plugin"
+  "install": "/plugin marketplace add yimwoo/hotl-plugin",
+  "about": "HOTL stands for human-on-the-loop: you stay informed and in charge without approving every keystroke. For feature work, refactors and risky changes, the plugin keeps the agent anchored to a design, an executable workflow, review checkpoints and proof of completion pulled from saved evidence rather than chat claims. It stays out of the way for simple questions and one-line fixes. Works with Codex, Claude Code and Cline, with adapter templates for Cursor and Copilot. MIT. Last updated in July, so check it against current agent versions."
  },
  {
   "slug": "hronaut-codex",
@@ -8902,7 +8916,8 @@
   "pushed_at": "2026-12-07",
   "license": "MIT",
   "language": "Python",
-  "install": "/plugin marketplace add Thanatos9404/llmslim"
+  "install": "/plugin marketplace add Thanatos9404/llmslim",
+  "about": "Long-term memory for agents with no model in the loop. LLMSlim stores what users and agents say word for word in a local SQLite file and, when asked a question, returns the stored passages that answer it within a token budget you set. Because there's no summarizing model, nothing gets paraphrased away and there are no extra API costs. Run it as an MCP server via uv with Python 3.10 or newer, as a Python library or as a small HTTP server. MIT. Verbatim storage means the database grows, and retrieval is only as good as how questions match stored text."
  },
  {
   "slug": "lmcp",
@@ -9142,7 +9157,8 @@
   "pushed_at": "2026-12-07",
   "license": "MIT",
   "language": "JavaScript",
-  "install": "claude plugin marketplace add LumioGames/LumioAgentSpec && claude plugin install lumio@lumioagentspec"
+  "install": "claude plugin marketplace add LumioGames/LumioAgentSpec && claude plugin install lumio@lumioagentspec",
+  "about": "From Lumio Games, a framework for switching between coding agents without losing your place. Project rules, context and progress live in a shared structure that Claude Code, Codex, Cursor, Grok and others all read, so you don't re-teach rules or re-explain the project after every switch. It adds spec-driven multi-agent development, adversarial review, methodology skills, knowledge management and lint gates. Install from its Claude plugin marketplace. MIT, English and Chinese docs, with the community mostly in QQ and Feishu groups. Expect some setup to fit it to your own project conventions."
  },
  {
   "slug": "lurkapi",
@@ -9311,7 +9327,8 @@
   "pushed_at": "2026-12-06",
   "license": "MIT",
   "language": "Python",
-  "install": "npx skills add magichourhq/skills --skill magic-hour-image-to-video"
+  "install": "npx skills add magichourhq/skills --skill magic-hour-image-to-video",
+  "about": "Skills for creating AI images and video with Magic Hour: animating a photo, placing yourself in a scene, face and body swaps, giving a character a performance, music, editing and finishing. They guide the creative choices, generate through Magic Hour's MCP server or API, inspect the result and save reusable files. Install individual skills with npx skills add. The skills are MIT, but every generation spends Magic Hour account credits, and the docs openly show a comparison where some runs failed, which is a useful reality check. Only use likeness features with people who've agreed."
  },
  {
   "slug": "mailagent",
@@ -9718,7 +9735,8 @@
   "pushed_at": "2026-12-09",
   "license": "Apache-2.0",
   "language": "Python",
-  "install": "claude plugin marketplace add memtomem/memtomem"
+  "install": "claude plugin marketplace add memtomem/memtomem",
+  "about": "Long-term memory for coding agents stored as Markdown files you own, searched with a mix of keyword and semantic matching. Your agent can save, recall and index project notes, and pick up from a handoff note that another session or agent left. By default there are no hooks, so memory only changes when you or the agent explicitly call it, which keeps it predictable. Plugins exist for Claude Code and Codex CLI, launched through uvx; you need uv and Python 3.12, plus the mm CLI. Apache-2.0, English and Korean docs."
  },
  {
   "slug": "menso-mcp",
@@ -9922,7 +9940,8 @@
   "pushed_at": "2026-12-06",
   "license": "Apache-2.0",
   "language": "TypeScript",
-  "install": "/plugin install agent-kit --marketplace agent-kit-startup/agent-kit"
+  "install": "/plugin install agent-kit --marketplace agent-kit-startup/agent-kit",
+  "about": "Mission Kit, published on npm as Agent Kit, gives your coding agent a disciplined way to run long projects. Describe a goal and it writes a plan with to-dos, executes one unit at a time, pauses at confirmation gates and keeps durable memory and handoff notes so a later session can continue. Its Git flow sends changes to staging first and never promotes to production without your explicit yes. Run it with npx from your project root; it needs Node.js 22.12 or newer and works best with Git. Apache-2.0. The gates slow things down on purpose, which is the point for real products."
  },
  {
   "slug": "mitigant-mcp",
@@ -10388,7 +10407,8 @@
   "pushed_at": "2026-12-09",
   "language": "Python",
   "archived": false,
-  "license": null
+  "license": null,
+  "about": "A hosted ecommerce data service with an MCP server and a large catalog of APIs for researching products, markets, keywords, competitors, suppliers, ads, creators and trademarks across Amazon, TikTok Shop, Shopify and other marketplaces, plus creative APIs for product images and video. The repo holds the documented API snapshots with request samples and cURL, JavaScript and Python clients. It's freemium: you need an API key and credits, with a trial allowance to start. Most tools only read data, but some management tools can change connected accounts you authorize. No license is listed."
  },
  {
   "slug": "nia-teams-agent-bridge",
@@ -11720,7 +11740,8 @@
   "stars": 26,
   "pushed_at": "2026-12-02",
   "license": "Apache-2.0",
-  "language": "TypeScript"
+  "language": "TypeScript",
+  "about": "A free MCP server that hands your coding agent a designer's toolbox: icons from Iconify's huge collection of sets like Lucide and Phosphor, fonts, stock images, components from shadcn/ui, React Bits and Motion Primitives, design tokens generated from a color, easing curves, contrast checks, SVG optimization and background patterns. Ask for a house icon in the header or softer card shadows and it finds and inserts them. It also points to official MCPs such as Figma or Supabase when those fit better. No API keys needed, though a free Pixabay key adds more images. Apache-2.0."
  },
  {
   "slug": "podchapters-mcp",
@@ -12010,7 +12031,7 @@
   "source_section": "Community list",
   "first_seen": "2026-11-20",
   "featured": false,
-  "about": "Let the frontier model make the one edit that matters — then hand the verified start to a cheaper executor.",
+  "about": "A two-phase way to cut agent costs. Your expensive frontier model, the planner, does the hard part: understanding the repository, writing a bounded plan and completing and verifying the first task. Then a cheaper executor model finishes the rest from that verified starting point, with durable checkpoints along the way. It shines when understanding the codebase is a big part of the job, like new features that must follow existing patterns. Works natively in two agent hosts. No license is listed. A weaker executor can still go off track, so review its later tasks.",
   "stars": 18,
   "stars_checked": "2026-12-09",
   "archived": false,
@@ -12139,7 +12160,8 @@
   "pushed_at": "2026-10-18",
   "license": "MIT",
   "language": "TypeScript",
-  "install": "claude mcp add prompt-to-asset -- p2a"
+  "install": "claude mcp add prompt-to-asset -- p2a",
+  "about": "Turns one brief into the assets an app needs, like icons, favicons, Open Graph images, logos, splash screens, SVGs and platform bundles, while trying free routes first: Cloudflare Workers AI, NVIDIA NIM, Hugging Face inference, Stable Horde, Pollinations, free trials and offline SVG generation. Use it from the command line or through its MCP server in Cursor, Claude Code, VS Code, Windsurf, Codex or Gemini CLI. Needs Node 20.11 or newer. MIT. Free tiers come with rate limits and uneven quality, so expect to regenerate a few times, and check each provider's usage terms."
  },
  {
   "slug": "promptbill",
@@ -12567,7 +12589,7 @@
   "source_section": "Community list",
   "first_seen": "2026-10-25",
   "featured": false,
-  "about": "AI-assisted pull-request reviews grounded in whole-repository context: hybrid search, a code graph, and inline comments anchored to changed lines. Requires Python 3.11–3.13 and external Voyage, PostgreSQL/ParadeDB, and Neo4j services. Publishing reviews also requires credentials for the selected version-control provider.",
+  "about": "An AI pull-request reviewer that looks beyond the diff. It indexes the whole repository with hybrid search and a code graph, so comments reflect how changed code connects to everything else, and posts inline comments anchored to the changed lines. The setup is heavier than most: Python 3.11 to 3.13, uv, Docker, PostgreSQL with ParadeDB, Neo4j, a Voyage API key for embeddings and a token for your Git host if it should read or publish reviews. There are routes to try it solo or deploy it for a team. MIT, docs in English and Russian. Embedding costs scale with repo size.",
   "stars": 20,
   "stars_checked": "2026-12-09",
   "archived": false,
@@ -13923,7 +13945,8 @@
   "pushed_at": "2026-12-02",
   "license": "Apache-2.0",
   "language": "Shell",
-  "install": "claude plugin marketplace add sendbird/sendbird-plugins"
+  "install": "claude plugin marketplace add sendbird/sendbird-plugins",
+  "about": "Sendbird's official plugin for adding its Chat, UIKit and Calls products to apps from Claude Code or Codex. It covers iOS with UIKit or SwiftUI, Android with Views or Compose, and React or React Native, writing setup and feature code from Sendbird's documentation and templates while reading the SDK version installed in your project, so it doesn't make up API names. Authentication and sessions are included, and a separate CLI plugin sits in the same marketplace. Apache-2.0. Sendbird is a paid platform with a free trial, so you'll need an account and app ID."
  },
  {
   "slug": "sendpaper",
@@ -15534,7 +15557,8 @@
   "pushed_at": "2026-10-01",
   "license": "MIT",
   "language": "JavaScript",
-  "install": "codex mcp add talivia --url https://talivia.com/mcp"
+  "install": "codex mcp add talivia --url https://talivia.com/mcp",
+  "about": "Talivia is website analytics built around revenue: which referrers, campaigns, pages, keywords and customer journeys turn into paying customers. This kit connects Codex, Claude Code, ChatGPT, OpenClaw, Hermes and other MCP clients to Talivia so your agent can do the setup properly: find or create the site, make a framework-specific install plan, add the tracker with its own coding tools, confirm real events arrive, and start a secure payment-provider connection for attribution. There's a free start, with paid plans beyond that. MIT. Update your privacy policy and cookie consent when adding any tracker."
  },
  {
   "slug": "tandem-workflow-architect",
@@ -15780,7 +15804,8 @@
   "pushed_at": "2026-12-03",
   "license": "MIT",
   "language": "Python",
-  "install": "/plugin install telegram-bot-ui --marketplace hlibsuslov/telegram-bot-ui"
+  "install": "/plugin install telegram-bot-ui --marketplace hlibsuslov/telegram-bot-ui",
+  "about": "An agent skill focused on making Telegram bots feel like well-designed products. It covers the whole bot interface: screen texts, keyboards and colored buttons, navigation and state, streaming AI replies, HTML widgets, Mini Apps, channel posts, premium emoji and bots run by agents, with an offline reference of the full Bot API that the author updates for each release. Claude Code gets the skill plus several subagents; other agents install through the GitHub CLI or a Python installer. MIT, docs in English, Ukrainian and Russian. Design guidance only, so you still host and run the bot yourself."
  },
  {
   "slug": "telegram-ads-mcp",
@@ -16013,7 +16038,8 @@
   "pushed_at": "2026-12-09",
   "license": "MIT",
   "language": "Python",
-  "install": null
+  "install": null,
+  "about": "A skill suite for mechanical engineering researchers working on heat transfer and fluid flow. Generic research agents can summarize papers; this one pushes the agent to check the physics, flagging invalid correlation use, questioning CFD validation, protecting uncertainty analysis and explaining mechanisms rather than just writing nice prose. It covers literature reviews, technical writing, data analysis, presentations, proposals, coding and ML tooling, with a coordinator routing tasks to small focused skills. MIT, docs in English and Chinese. It's a rigor aid, not a substitute for an advisor checking your assumptions."
  },
  {
   "slug": "thirdminute",
@@ -16516,7 +16542,7 @@
   "language": "TypeScript",
   "license": "Apache-2.0",
   "install": null,
-  "about": "Call the AI agents you already run from your phone, and let them call you back. Your agent keeps its own model, memory and tools.",
+  "about": "Twring adds a voice line to agents you already run. From your phone, press call and talk to Hermes, Claude Code, Codex, Gemini CLI or any agent with its own web address, keeping its usual model, memory and tools. It works the other way too: when a job finishes or needs your OK, the agent rings your phone, even if it's locked. You can run your own Twring server or connect through their hosted option, and telephony and speech services generally cost money either way. Apache-2.0, TypeScript. Handy for long jobs where you don't want to babysit a terminal.",
   "homepage": "https://twring.com"
  },
  {
@@ -17095,7 +17121,8 @@
   "pushed_at": "2026-04-08",
   "license": "MIT",
   "language": "HTML",
-  "install": "/plugin marketplace add dadwadw233/VibePortrait"
+  "install": "/plugin marketplace add dadwadw233/VibePortrait",
+  "about": "A fun one. VibePortrait reads your Claude Code and Codex history files locally, never uploading them, and generates a portrait page of you as a developer: a personality type with its own color theme, a capability radar, a tongue-in-cheek rating, famous people you resemble, communication style, a tech map and a work rhythm heatmap. It also writes a persona skill so you can tell an agent to think like you, and can sync portraits through a private GitHub repo. MIT, English and Chinese. Treat the personality analysis as entertainment, and it hasn't been updated since April."
  },
  {
   "slug": "vibestretch",
@@ -17541,7 +17568,8 @@
   "stars": 27,
   "pushed_at": "2026-12-04",
   "license": "MIT",
-  "language": "Python"
+  "language": "Python",
+  "about": "Wingbox builds a local code graph of your repository by static parsing, no model involved, so a coding agent can see dependencies, call flows, architecture layers and the blast radius of a change before editing. That helps it find every usage instead of missing a file, and the author's benchmarks claim lower token costs than the agent's own searching. It supports several languages and works as a skill in Claude Code, Codex, Gemini CLI, Cursor and Copilot, as an MCP server, or from the command line. Nothing leaves your machine. MIT. Dynamic languages can hide some links from static analysis."
  },
  {
   "slug": "wingman",
@@ -17663,7 +17691,8 @@
   "pushed_at": "2026-11-13",
   "license": "MIT",
   "language": "Python",
-  "install": "/plugin marketplace add workmagicio/workmagic-agent-plugin"
+  "install": "/plugin marketplace add workmagicio/workmagic-agent-plugin",
+  "about": "WorkMagic is a paid marketing measurement platform for ecommerce and DTC brands that combines multi-touch attribution, geo lift tests and media mix modeling across Meta, Google, TikTok and others. This open plugin lets Claude, ChatGPT, Codex, Cursor, Copilot or Gemini query your own WorkMagic account in plain language: attribution by channel and campaign, why a number moved, lift test results and budget plans. The plugin is MIT, but it's only useful if your brand already pays for WorkMagic. Treat model-written explanations of metric shifts as hypotheses to check."
  },
  {
   "slug": "workouter",
@@ -17861,7 +17890,7 @@
   "source_section": "Community list",
   "first_seen": "2026-10-25",
   "featured": false,
-  "about": "Набор навыков и серверов MCP для работы с Яндекс Директом из Claude Code и Codex. Агент с этим набором читает кабинет, собирает спрос в Wordstat и выдачу конкурентов, разбирает поисковые запросы и площадки РСЯ, готовит сборку кампаний и вносит правки в кабинет — только по вашему явному разрешению и с проверкой результата. Всё, что нужно для старта, — аккаунт Яндекса с доступом к Директу.",
+  "about": "A bundle of skills and MCP servers for running Yandex Direct ad accounts from Claude Code or Codex. The agent reads your account, gathers demand from Wordstat and competitor search results, reviews search queries and ad network placements, prepares campaign builds and applies changes only with your explicit permission, then checks the result. A Yandex account with Direct access is enough to start since authorization is built in; Metrika, Yandex Cloud, Roistat, amoCRM and Bitrix24 connect as needed. MIT. Docs are in Russian, and this touches real ad spend, so review every change.",
   "stars": 22,
   "stars_checked": "2026-12-09",
   "archived": false,
