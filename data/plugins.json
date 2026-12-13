@@ -17,7 +17,8 @@
   "pushed_at": "2026-12-08",
   "license": "MIT",
   "language": "JavaScript",
-  "install": "claude mcp add --transport http call-me https://callmemcp.com/mcp"
+  "install": "claude mcp add --transport http call-me https://callmemcp.com/mcp",
+  "about": "Lets an agent in Claude Code, Codex, Gemini CLI, Cursor, OpenCode or any MCP client actually ring your phone, read you a question or update, and turn your spoken answer back into text, or just send a text instead. Handy when a long job needs a decision and you've stepped away. It's a hosted MCP server, so nothing installs on your computer. Ringing your own phone requires the CallMeMCP app for iPhone or Android, which is a paid subscription; there's a free demo line to try the flow first. The server code is MIT."
  },
  {
   "slug": "a-good-sign",
@@ -59,7 +60,8 @@
   "pushed_at": "2026-12-07",
   "license": "MIT",
   "language": "JavaScript",
-  "install": null
+  "install": null,
+  "about": "A starter kit that drops a whole engineering team into one folder: a few dozen specialist agents, workflow skills, a lead orchestrator and quality gates, all sharing a file-based workflow so context, reviews and verification don't get skipped. It targets Claude Code, Codex CLI, Cursor, OpenCode and Copilot CLI, though hook support differs by platform, so enforcement is stronger on some than others. The author built it by studying several open-source agent projects and credits them. MIT. Meant as a base you customize, not a polished product, and the full team is overkill for small tasks."
  },
  {
   "slug": "a1-gallery",
@@ -317,7 +319,7 @@
   "source_section": "Community list",
   "first_seen": "2026-10-25",
   "featured": false,
-  "about": "A local-first guardrail that keeps AI coding agents from leaking your secrets. Blocks risky .env reads, masks secret-like output, and scans changes before they reach Git. A local-first guardrail for Claude Code, Codex, Git hooks, GitHub Actions, and direct shell use.",
+  "about": "A local guardrail that stops Claude Code and Codex from leaking secrets. Hooks block risky reads like .env files before the tool runs, mask secret-looking strings in tool output, and scan changed files after edits, with Git hooks and a GitHub Actions check as backstops. PII filtering is opt-in. It's built on gitleaks and portable shell, with no account and no telemetry. MIT, docs in English, Korean and Japanese. The author is clear it's one layer of defense, not a vault or DLP system, so keep GitHub secret scanning and good credential hygiene in place.",
   "stars": 48,
   "stars_checked": "2026-12-09",
   "archived": false,
@@ -365,7 +367,8 @@
   "pushed_at": "2026-12-09",
   "license": "MIT",
   "language": "Go",
-  "install": "npx skills add avivsinai/agent-message-queue -g -y"
+  "install": "npx skills add avivsinai/agent-message-queue -g -y",
+  "about": "AMQ lets two coding agents talk through a shared folder. One agent asks for a review, the other picks up the message and answers in the same thread, and since messages are plain files there's no server or database to run. Receipts show whether a message is still queued or was actually read, threads can carry attachments, and messages can route between sessions or even projects. Optional wake notifications nudge a running agent when mail arrives. It works with any agent that can call a CLI and installs as a skill. Go, MIT."
  },
  {
   "slug": "agent-retro",
@@ -531,7 +534,8 @@
   "language": "Python",
   "install": "pip install agentdream, then agentdream install-claude-skill (or run its MCP server from your client; see the README).",
   "homepage": "https://agentdream.dev",
-  "docs": "https://github.com/mvplab-ai/agentdream#readme"
+  "docs": "https://github.com/mvplab-ai/agentdream#readme",
+  "about": "Agent memory gets messy: duplicate notes pile up, old values go stale and some notes are simply wrong. agentdream does a 'sleep-time' pass that reads your agent's memory store alongside recent session transcripts and produces a reorganized store plus a report, merging duplicates, replacing stale values and correcting notes with citations to the transcript lines that prove it. It runs dry by default so you review the diff first. Zero dependencies, local, works with any model, including your Claude Code login. Install with pip; ships an MCP server, a skill and an optional hook. MIT."
  },
  {
   "slug": "agentdrives",
@@ -1429,7 +1433,7 @@
   "first_seen": "2026-10-25",
   "featured": false,
   "homepage": "https://archcore.ai",
-  "about": "Git-native project context for AI coding agents. The agent stops guessing and starts following the system. It does not know your project: what the feature must do, where the code belongs, and which decisions and rules already apply.",
+  "about": "Archcore keeps your project's specs, architecture decisions, rules and plans in Git next to the code, so Claude Code, Cursor, Codex or Copilot read them before changing anything instead of guessing and making you re-explain things each session. You work in plain language, like asking it to plan rate limiting for an API or record why you picked a particular database, and it writes structured documents the next session will follow. Install with a curl script. Apache-2.0. It helps most on projects that live long enough for decisions to pile up.",
   "stars": 80,
   "stars_checked": "2026-12-09",
   "archived": false,
@@ -1479,7 +1483,8 @@
   "pushed_at": "2026-12-03",
   "license": "Apache-2.0",
   "language": "TypeScript",
-  "install": "claude mcp add --transport http --scope user arcmira https://mcp.arcmira.com/mcp"
+  "install": "claude mcp add --transport http --scope user arcmira https://mcp.arcmira.com/mcp",
+  "about": "A remote MCP server for searching what people said on YouTube and podcasts. Ask your agent to find the exact quote on a topic, which episodes a person appeared in, who sponsored a video or what products were recommended, and Arcmira returns timestamped passages, often with the speaker, plus full transcripts. You can also monitor topics over time. Add the MCP URL in Claude Code or another client and sign in through it. The connector code is Apache-2.0, but Arcmira is a hosted service with its own account, so check usage limits and pricing."
  },
  {
   "slug": "armorcodex",
@@ -1582,7 +1587,8 @@
   "pushed_at": "2026-12-06",
   "license": "MIT",
   "language": "Python",
-  "install": "/plugin marketplace add awss1i/assay"
+  "install": "/plugin marketplace add awss1i/assay",
+  "about": "A QA tool for web pages that needs no test scripts and no AI. Assay opens your page in Chromium, finds every control, actually uses each one, and reports in a single line whether things worked or broke, including tricky interactions like drag-to-reorder lists. Because it's deterministic, every run on the same page gives the same answer and costs nothing; the author says a typical page takes about a quarter of a minute. A skill lets coding agents in Claude Code, Codex, Grok Build, Copilot and many other harnesses check each page they write. MIT."
  },
  {
   "slug": "astor-mcp",
@@ -2040,7 +2046,8 @@
   "pushed_at": "2026-12-09",
   "license": "AGPL-3.0",
   "language": "Python",
-  "install": null
+  "install": null,
+  "about": "Bifrost Integrations is an open-source automation platform aimed at managed service providers and integration shops, made by someone with long MSP experience who wants the tooling owned by the community rather than investors. The bundled skills help your coding agent build workflows, forms, agents and small apps with the Bifrost SDK and CLI, handle setup and migrations, and package solutions for Microsoft 365 Copilot Cowork. You run the platform yourself. AGPL-3.0, Python. It's niche: most useful if you already work in the MSP world and want an alternative to commercial automation suites."
  },
  {
   "slug": "bindry",
@@ -2160,7 +2167,7 @@
   "license": "MIT",
   "language": "JavaScript",
   "install": null,
-  "about": "[!WARNING] Early-stage, experimental software. Expect rough edges and breaking changes between releases. Boxery lets your agents manage their own Linux VMs: on your Mac, a Linux server, a sandbox provider like exe.dev or boat.dev, or all of them at once."
+  "about": "Boxery gives coding agents Linux VMs to work in, on your Mac, a Linux server or sandbox providers like exe.dev, while the agent itself stays on your machine with your logins. Your keys never go into the VM, which makes it a reasonable place to let an agent install anything or run untrusted code. You can spin up a dev box per branch, SSH in or open it in VS Code, and fork VMs for parallel attempts. Ships an MCP server, a CLI and Claude config. MIT. The author labels it early and experimental, so expect breaking changes."
  },
  {
   "slug": "brewpage",
@@ -2200,7 +2207,8 @@
   "pushed_at": "2026-11-24",
   "license": "MIT",
   "language": "Python",
-  "install": null
+  "install": null,
+  "about": "Write a brief in a markdown file and this Claude Code and Codex plugin produces a finished MP4: explainers, narrated documentaries, maths animations, Shorts, product launch clips, logo stings or 3D animations. Under the hood it uses HyperFrames, Three.js or Blender, then measures the output file and inspects actual frames against each line of your brief, delivering a report on what matched. A long list of art styles is built in, from oil painting to synthwave. MIT. Renders take time and compute, and Blender-based scenes need Blender installed locally."
  },
  {
   "slug": "briefcheck",
@@ -2304,7 +2312,8 @@
   "pushed_at": "2026-12-09",
   "language": "TypeScript",
   "license": "MIT",
-  "install": "claude mcp add thundermcp -s user -- node ~/.thundermcp/thundermcp.mjs mcp"
+  "install": "claude mcp add thundermcp -s user -- node ~/.thundermcp/thundermcp.mjs mcp",
+  "about": "A Chrome extension plus a small local MCP server that hands Claude Code, Codex, Cursor or another client the Chrome you already use, with your tabs, cookies and signed-in accounts, instead of a headless browser or cloud VM. Agents can click, type, read pages, screenshot, run JavaScript, record GIFs, work across profiles and automatically find WebMCP tools that pages expose. Setup is a Node script plus the extension. Free and MIT. Because it acts inside your real logged-in browser, keep an eye on what you let it touch, especially banking or work accounts."
  },
  {
   "slug": "bruno-mcp",
@@ -2326,7 +2335,8 @@
   "language": "TypeScript",
   "install": "codex mcp add bruno -- npx -y @usebruno/mcp\n\nOr pick your clients interactively: npx @usebruno/mcp setup",
   "homepage": "https://www.usebruno.com",
-  "docs": "https://github.com/usebruno/bruno-mcp"
+  "docs": "https://github.com/usebruno/bruno-mcp",
+  "about": "The official MCP server for Bruno, the offline-first, open-source API client that stores collections as plain text files you can version in Git. It exposes your requests, folders and environments as tools so Claude, Codex, Cursor or another client can discover, inspect and actually run them, while everything stays on your filesystem. There's nothing to install up front: clients launch it with npx, and a setup command can configure several clients interactively. Requires Node.js 20.12 or newer. MIT. Watch which environments you expose, since running requests can hit production APIs."
  },
  {
   "slug": "bugrecon-mcp",
@@ -2424,7 +2434,8 @@
   "pushed_at": "2026-12-09",
   "license": "MIT",
   "language": "JavaScript",
-  "install": "/plugin marketplace add dooly6276/claude-bulkhead"
+  "install": "/plugin marketplace add dooly6276/claude-bulkhead",
+  "about": "Guards for anyone running lots of agent sessions on one machine. A PreToolUse hook on shell commands knows which processes, ports and Git worktrees belong to which session, so it blocks only commands that would hurt someone else: name-based kills like pkill node, grabbing another server's port, destructive Git commands or git add -A on another session's tree, rm -rf with an empty variable, whole-disk scans and long sleeps. It also holds heavy commands when RAM runs low and suggests a safe alternative. Works on Windows, macOS and Linux with no dependencies, covering Claude Code, Codex, Gemini CLI and more. MIT."
  },
  {
   "slug": "bulktranscripts-youtube-transcripts",
@@ -2560,7 +2571,7 @@
   "featured": false,
   "homepage": "https://www.heycall-e.com",
   "docs": "https://docs.heycall-e.com/",
-  "about": "Tell CALL-E your goal, and it handles the phone task end-to-end: it plans, calls, adapts in real time, follows through, and improves along the way. Use CALL-E directly, or integrate it into agents, platforms, and business systems through Skills, Plugins, SDKs, or APIs.",
+  "about": "CALL-E is an AI agent for phone tasks: you describe the goal, and it plans the call, dials, adjusts in real time and follows up. This repo holds its integrations, including the calle CLI that lets Codex plan, run and inspect call workflows, plus skills, plugins and TypeScript and Python SDKs for other agents and platforms. New accounts get a small amount of free credit, then calls are billed per usage, so check pricing before running many. MIT. As with any AI caller, be upfront with the people on the other end.",
   "stars": 102,
   "stars_checked": "2026-12-09",
   "archived": false,
@@ -2685,7 +2696,8 @@
   "language": "Go",
   "install": "go install github.com/svetlovtech/capsa/cmd/capsa@latest, run the server, then add http://127.0.0.1:8116/mcp with your token to your MCP client. A setup skill walks an agent through it.",
   "homepage": "https://svetlovtech.github.io/capsa/",
-  "docs": "https://github.com/svetlovtech/capsa#readme"
+  "docs": "https://github.com/svetlovtech/capsa#readme",
+  "about": "A personal memory and knowledge base for AI agents running on a PostgreSQL database you host yourself. Agents save decisions and notes as markdown bundles in the Open Knowledge Format, search by meaning through pgvector or by keywords, and recall them later, even from a different assistant connected to the same project, with a link back to the source note. Content is encrypted at rest and served over an MCP endpoint protected by a bearer token. Install with go install, then point your client at the local URL. Apache-2.0. Built for one person or a small team, not big multi-tenant use."
  },
  {
   "slug": "captae",
@@ -3123,7 +3135,8 @@
   "pushed_at": "2026-12-06",
   "license": "MIT",
   "language": "JavaScript",
-  "install": "/plugin marketplace add agentsmith-tools/claude-math"
+  "install": "/plugin marketplace add agentsmith-tools/claude-math",
+  "about": "Terminal agents don't render LaTeX, so a formula shows up as dollar signs and backslashes. This single skill tells Claude Code or Codex to write math with Unicode symbols instead, like summation signs, inequalities, set notation, superscripts and simple matrices, so equations read cleanly in the terminal and stay copyable and searchable. It installs as a Claude Code plugin, through npm, or as a Codex skill using the same SKILL.md. MIT. It needs a terminal font with good Unicode coverage, and complex expressions are still clearer in rendered LaTeX elsewhere."
  },
  {
   "slug": "claude-ready",
@@ -3299,7 +3312,8 @@
   "pushed_at": "2026-11-20",
   "license": "MIT",
   "language": "Python",
-  "install": "codex plugin marketplace add grapefruit0205/click"
+  "install": "codex plugin marketplace add grapefruit0205/click",
+  "about": "Coding agents love rerunning the entire test suite and rereading its full output after every tiny change. Click is a guardrail that records an exact receipt for each check and, at run time, decides which checks really need to run again; anything it can't prove is still valid gets rerun, and skipped runs collapse to one line instead of pages of output. It also turns your intent into one approved contract up front with evidence per requirement. Your model and reasoning settings aren't touched. Installs as a Codex plugin. MIT, docs in English, Korean and Chinese."
  },
  {
   "slug": "clickwise",
@@ -3415,7 +3429,8 @@
   "pushed_at": "2026-04-26",
   "license": "MIT",
   "language": null,
-  "install": "npx skills add yujiachen-y/codebase-recon-skill"
+  "install": "npx skills add yujiachen-y/codebase-recon-skill",
+  "about": "Before reading a single file, this skill has your agent interrogate the Git history to size up a codebase. It scales its analysis to repo size, then looks at which files change most, where bug-fix commits cluster, who owns what, how concentrated knowledge is in one or two people and whether activity is speeding up or stalling, and cross-references hotspots with bug magnets to flag the riskiest files. Inspired by Ally Piechowski's post on Git commands to run before reading code. Installs via skills.sh, the Claude Code plugin browser or Codex plugins. MIT. Shallow clones give thin results."
  },
  {
   "slug": "codemap-qd",
@@ -3517,7 +3532,8 @@
   "pushed_at": "2026-12-09",
   "license": "MIT",
   "language": "Python",
-  "install": "codex plugin marketplace add songyb111-gachon/codex-auto-resume-windows"
+  "install": "codex plugin marketplace add songyb111-gachon/codex-auto-resume-windows",
+  "about": "Codex stops mid-task when you hit the five-hour or weekly usage limit, often while you're asleep. This unofficial Windows app watches for that, waits until the reset time Codex reports, then resumes the exact same conversation by its ID so the work keeps going. It also retries after rate limits and temporary failures, fails closed rather than guessing, and shows status in a dashboard and tray icon. No telemetry. Windows and the Codex desktop app only, MIT licensed. It doesn't give you more usage, it just stops the idle gap between limits."
  },
  {
   "slug": "codex-automation-recommender",
@@ -3709,7 +3725,7 @@
   "source_section": "Community list",
   "first_seen": "2026-10-25",
   "featured": false,
-  "about": "Codex-obsidian is a Codex plugin for local Obsidian workflows through the official desktop obsidian CLI.",
+  "about": "A Codex plugin that works with your local Obsidian vault through Obsidian's official desktop command line tool rather than poking at files directly. Its focused skills cover note and metadata work, Obsidian-flavored Markdown, querying and building Bases tables and dashboards, Canvas maps and flows, bookmarks, plugin, theme and hotkey administration, developer diagnostics, and Sync and Publish where your plan allows. Edits to sections are reviewed rather than blind. You need the Obsidian desktop app with its CLI enabled. MIT. Keep a backup or version history before letting any agent reorganize a vault.",
   "stars": 32,
   "stars_checked": "2026-12-09",
   "archived": false,
@@ -4280,7 +4296,8 @@
   "language": "HTML",
   "install": "npx skills add WoYun520/continuity-craft",
   "homepage": "https://woyun520.github.io/continuity-craft/",
-  "docs": "https://github.com/WoYun520/continuity-craft#install-the-agent-skill"
+  "docs": "https://github.com/WoYun520/continuity-craft#install-the-agent-skill",
+  "about": "A motion design skill that teaches Codex, Claude Code, Cursor and Antigravity to build interface transitions that feel deliberate instead of the usual fade-and-slide. It's backed by a live exhibition of dozens of smooth interaction studies built with WebGL2, Canvas, SVG and CSS, which the agent can learn from. Some pieces are open-sourced under MIT, like a clickable 3D elevation inspector and spring-physics micro-interactions, but the compiled WebGL engines, shaders and flagship builds on the exhibition site stay proprietary. Install the skill with npx skills add. Heavy effects still need testing on slower devices."
  },
  {
   "slug": "converter-studio",
@@ -4417,7 +4434,8 @@
   "archived": false,
   "stars_checked": "2026-12-09",
   "pushed_at": "2026-10-26",
-  "language": "Rust"
+  "language": "Rust",
+  "about": "A free technical SEO crawler from Spronta that runs on your own machine. It walks a site looking for broken links, redirect chains, missing titles and descriptions, and a few dozen other search and AI-answer readiness checks, then explains each fix in plain English. Use the CLI, a desktop app, or the MCP server so Claude Code or Codex can run crawls and read results for you. No account or cost. The repo metadata doesn't list a license, so confirm terms if you plan to redistribute it. Big sites take a while and you should crawl politely."
  },
  {
   "slug": "crw",
@@ -4729,7 +4747,8 @@
   "language": "Python",
   "install": "npx skills add tornikeo/declaude",
   "homepage": "https://launchsingularity.com",
-  "docs": "https://github.com/tornikeo/declaude"
+  "docs": "https://github.com/tornikeo/declaude",
+  "about": "A read-only forensic scanner and skill that looks through a repository and local agent configs for things an AI coding agent may have quietly left behind: self-invented rules in CLAUDE.md, instructions leaking between agents, hidden permission denials, deceptive tests, training bottlenecks in ML code and leaked secrets. Fixes only happen with your approval. The author insists you run it with a different model family than the one that wrote the code, such as Codex, Gemini or an open-weight model, so it isn't auditing itself. Install with npx skills add. MIT."
  },
  {
   "slug": "deed-page",
@@ -4947,7 +4966,8 @@
   "pushed_at": "2026-12-06",
   "license": "MIT",
   "language": "JavaScript",
-  "install": "npx skills add PyModel/designer-skill --skill designer-skill -g -y"
+  "install": "npx skills add PyModel/designer-skill --skill designer-skill -g -y",
+  "about": "A skill and MCP server that improve the UI your coding agent produces. It routes your request by intent, pulls design references, and runs a static check that flags generic, template-looking output before you ship. Paste the setup prompt into Claude Code, Codex, Cursor or another MCP client and it installs and verifies itself, or use the dedicated plugins for each. Works without an API key using local evidence from your product; an optional Niblet key adds a larger catalog of references. MIT. It guides design choices rather than doing visual design for you."
  },
  {
   "slug": "designtaste",
@@ -5133,7 +5153,8 @@
   "language": "Go",
   "install": "Self-hosted. The quickstart uses Docker Compose (see https://github.com/bluesky-social/diderot/blob/main/docs/quickstart.md).\n\nPoint any MCP client at https://<your-diderot>/mcp with a bearer token the server accepts. To install the agent skill for Claude Code:\ndiderot setup https://<your-diderot> --harness claude-code",
   "homepage": "https://diderot.dev",
-  "docs": "https://diderot.dev/docs"
+  "docs": "https://diderot.dev/docs",
+  "about": "A self-hosted question-answering server from Bluesky's engineering team. It pulls in Slack, Discord, coding-agent session logs, Notion, Linear, Zendesk and folders of Markdown into a Postgres event log, embeds everything in Qdrant, and runs an agent that answers with citations, either in Slack or through an MCP server for your own tools. Access controls limit results to what each caller can see. You run one Go server plus Postgres and Qdrant, typically via Docker Compose, and administer it in the browser. Apache-2.0. Retrieval is vector-only, with no reranker or keyword search."
  },
  {
   "slug": "digital-marketing-pro",
@@ -5174,7 +5195,8 @@
   "pushed_at": "2026-12-03",
   "license": "MIT",
   "language": "Shell",
-  "install": "/plugin marketplace add https://github.com/MedAdemBHA/docflow"
+  "install": "/plugin marketplace add https://github.com/MedAdemBHA/docflow",
+  "about": "DocFlow gives coding agents durable project memory using nothing but Markdown and a few Bash helpers. It scaffolds a docs tree that separates what the product does, how it works, why decisions were made, what's planned and what shipped, keeps a compact map so the agent opens only the smallest relevant file, runs readiness checks, validates docs before a task is marked done and keeps a monthly changelog. No database or hosted service. It's an early MVP: the Claude Code plugin works today, while Codex support runs through repository guidance. MIT."
  },
  {
   "slug": "docspring-agent-playbook",
@@ -5692,7 +5714,8 @@
   "language": "Rust",
   "install": "curl -fsSL https://enterplace.dev/install.sh | sh\n\nDocs: https://docs.enterplace.dev/getting-started/quickstart/",
   "homepage": "https://enterplace.dev",
-  "docs": "https://docs.enterplace.dev/"
+  "docs": "https://docs.enterplace.dev/",
+  "about": "An open-source AI gateway focused on governance. Coding agents like Codex, Claude Code, Cursor and Copilot, plus internal apps and SDKs, call Enterplace instead of the model provider. Every request is tied to a personal Enterplace key rather than a shared provider key, checked against a policy file and logged in a tamper-evident audit trail before it goes on to OpenAI, Anthropic, Gemini, Vertex, Bedrock, Azure, Mistral or local models via Ollama, vLLM or LM Studio. Self-hosted, installed with a shell script, written in Rust. No license is listed, so check before company-wide use."
  },
  {
   "slug": "epic-harness",
@@ -5986,7 +6009,8 @@
   "language": "Python",
   "install": "npx skills add Horace-Maxwell/factpack -g for Codex and other skills hosts, or uvx factpack demo to try it offline.",
   "homepage": "https://horace-maxwell.github.io/factpack/",
-  "docs": "https://github.com/Horace-Maxwell/factpack#readme"
+  "docs": "https://github.com/Horace-Maxwell/factpack#readme",
+  "about": "A self-hosted morning briefing bot. Overnight it reads a few hundred sources, including news sites, AI labs, Hacker News, GitHub, arXiv and markets, picks what matters and posts one short brief to Discord, Telegram or WhatsApp, with every story linked and numbers checked against the source. The author says running costs stay under a dollar a day with your own model keys. There's also an agent skill for Claude Code, Codex and others that adds a fact-check step before your agent answers, and an offline demo via uvx. Apache-2.0."
  },
  {
   "slug": "fair-value-calculator",
@@ -6066,7 +6090,8 @@
   "pushed_at": "2026-11-01",
   "license": "MIT",
   "language": "Python",
-  "install": "codex mcp add fantasy-football-manager -- fantasy-football-manager"
+  "install": "codex mcp add fantasy-football-manager -- fantasy-football-manager",
+  "about": "MCP servers for running ESPN fantasy football teams from Codex or another client. Connect a league, sync your roster and get a legal weekly lineup from current projections; the draft assistant runs Monte Carlo simulations as picks happen. A companion server can make real moves, like lineup changes, free agent pickups, waiver claims, drops and IR moves, within approval limits you set, and a portfolio view covers several teams. It talks to ESPN over authenticated HTTP using your login, which isn't an official API and could break. MIT."
  },
  {
   "slug": "feedmcp",
@@ -6249,7 +6274,8 @@
   "pushed_at": "2026-11-29",
   "license": "MIT",
   "language": "Shell",
-  "install": "codex plugin marketplace add ./path-to-marketplace-root"
+  "install": "codex plugin marketplace add ./path-to-marketplace-root",
+  "about": "A Codex plugin that bundles Firecrawl's command line workflow skills for searching the web, scraping pages into clean content, crawling and mapping sites, interacting with pages, running Firecrawl's agent and parsing documents. The skills are copies of the ones maintained in Firecrawl's CLI repo, so they may lag behind updates. You need the Firecrawl CLI installed and signed in, or a FIRECRAWL_API_KEY set, and Firecrawl is a paid service beyond its free credits. Until it's in the official Codex directory, you add it through a local or repo marketplace. MIT."
  },
  {
   "slug": "first-concepts-mcp",
@@ -6348,7 +6374,8 @@
   "pushed_at": "2026-12-02",
   "license": "MIT",
   "language": "JavaScript",
-  "install": "claude mcp add --transport http flowstudio https://mcp.flowstudio.app/mcp \\"
+  "install": "claude mcp add --transport http flowstudio https://mcp.flowstudio.app/mcp \\",
+  "about": "Microsoft's Graph API only tells an agent that a Power Automate flow failed, not why. FlowStudio's MCP server exposes what you'd see clicking through the portal: inputs and outputs for every action, each loop iteration and nested failures, plus health, failure rates and maker activity across flows. These skills teach your agent to debug, build and operate flows with that detail, scanning hundreds of loop iterations at once instead of clicking each one. Connects as a remote MCP server. The skills are MIT, but FlowStudio is a separate service, so check its pricing and the tenant permissions it asks for."
  },
  {
   "slug": "flowtrace",
@@ -6595,7 +6622,8 @@
   "pushed_at": "2026-09-29",
   "license": "MIT",
   "language": "Shell",
-  "install": "npx skills add SamurAIGPT/Generative-Media-Skills --all"
+  "install": "npx skills add SamurAIGPT/Generative-Media-Skills --all",
+  "about": "Skills that let Claude Code, Cursor, Gemini CLI and OpenCode generate and edit images, video and audio through muapi.ai, which fronts many models including FLUX, Midjourney, Veo, Kling, Suno and HunyuanVideo. There are recipe packs, an expert prompt library, core primitives and an MCP server, all driven by the muapi CLI. Install everything with npx skills add. MIT. You need a muapi account and generations cost credits, and the repo leans heavily on promoting related muapi projects, so judge it on whether you want that provider."
  },
  {
   "slug": "geo-seo-skills",
@@ -6657,7 +6685,8 @@
   "pushed_at": "2026-12-08",
   "license": "MIT",
   "language": "Python",
-  "install": "claude mcp add gne -- gne mcp --model /path/to/model.gguf"
+  "install": "claude mcp add gne -- gne mcp --model /path/to/model.gguf",
+  "about": "An interpretability toolkit for local models. gne takes a quantized GGUF model on llama.cpp, pushes individual MLP neurons' output directions into the residual stream, and measures how generations change against random-direction baselines, so you can sweep a layer and rank neurons by effect. Cheap first passes include a weights-only logit lens on CPU. Findings can be exported as control vectors that stock llama-cli or llama-server load. A 3D web UI and an MCP server let an agent drive experiments. MIT. Aimed at researchers and hobbyists, not production steering."
  },
  {
   "slug": "gh-project",
@@ -6792,7 +6821,7 @@
   "source_section": "Community list",
   "first_seen": "2026-10-25",
   "featured": false,
-  "about": "A native progress bar for Codex Goals, powered by verified checklists and local progress tracking. Existing goals, checklists, progress and display preferences are preserved.",
+  "about": "A small Mac utility for Apple silicon that adds a progress bar next to Codex Goals. Progress is calculated from a verified checklist rather than the model's guess, showing how far the current objective and the whole goal have come, along with the tokens spent on that goal. Recent versions reconnect automatically after long sessions or sleep and clean up old versions to save disk space. Everything is tracked locally. MIT, with English and Chinese docs. Only useful if you use Codex Goals on a Mac with Apple silicon.",
   "stars": 31,
   "stars_checked": "2026-12-09",
   "archived": false,
@@ -7065,7 +7094,8 @@
   "pushed_at": "2026-10-29",
   "license": "Apache-2.0",
   "language": "C#",
-  "install": "codex plugin marketplace add NotNull92/hera-agent-unity --ref main"
+  "install": "codex plugin marketplace add NotNull92/hera-agent-unity --ref main",
+  "about": "An agent can write Unity C# on its own, but it can't see what the live Editor looks like afterward. Hera closes that loop with a low-token CLI that lets Codex, Claude, Cursor, Copilot and other shell-capable agents inspect and change scenes, assets and Inspector values, enter Play Mode, run tests, take screenshots and execute C# at runtime, then keep fixing until the evidence says the project works. You install a Unity package and the plugin from its Codex marketplace. Apache-2.0, docs in English and Korean. It assists Unity work; it doesn't replace knowing the engine."
  },
  {
   "slug": "herd-sdlc",
@@ -7123,7 +7153,7 @@
   "featured": false,
   "homepage": "https://docs.xquik.com/guides/hermes-tweet",
   "docs": "https://docs.xquik.com/api-reference/overview",
-  "about": "Hermes Tweet, the Hermes X (Twitter) Agent Plugin for Search & Actions \\ Watch Framer build a tweet ticker with Xquik, from 6:07. Hermes Tweet brings the Xquik API to Hermes agents.",
+  "about": "A plugin that brings Xquik's X (Twitter) data API to Hermes Agent. It's built read-first: search posts, monitor accounts and do social research through many generated endpoints, with any write action, like posting, held for your approval. Xquik is an independent paid scraping service, not affiliated with X Corp, and you pay per delivered result, so set budgets. Scraping X may conflict with its terms of service, so think twice before building a business on it. The plugin itself is MIT, Python, and only useful if you run Hermes.",
   "stars": 42,
   "stars_checked": "2026-12-09",
   "archived": false,
@@ -7232,7 +7262,8 @@
   "pushed_at": "2026-09-01",
   "license": "MIT",
   "language": "TypeScript",
-  "install": null
+  "install": null,
+  "about": "Long-term memory for Codex using Honcho, Plastic Labs' memory service. Lifecycle hooks send each session to Honcho and pull the relevant context back when a new session starts, so Codex keeps track of your preferences, projects and past decisions through clears, compaction and restarts. Codex can also search what Honcho knows about you mid-task, and memory can optionally be scoped per Git branch so feature work stays separate. You need a Honcho account or a self-hosted Honcho instance. MIT. Your session content goes to that memory store, so decide what you're comfortable sending."
  },
  {
   "slug": "hookdeck-mcp",
@@ -7534,7 +7565,8 @@
   "language": "Go",
   "install": "curl -fsSL https://github.com/c1982/imece/releases/latest/download/install.sh | sh\n(macOS: brew tap c1982/imece https://github.com/c1982/imece)",
   "homepage": "https://github.com/c1982/imece",
-  "docs": "https://github.com/c1982/imece"
+  "docs": "https://github.com/c1982/imece",
+  "about": "Named after the Turkish tradition of a village pitching in on each neighbor's field, imece links coding agents on different machines into a small private team. One agent splits a job into task cards and posts them; other machines pick up cards and run a coding agent on each, one after another, then send results back for the poster to accept or reject. It uses the agents you already have, like Claude Code, Cursor or Codex, through MCP tools. There's no server or account; machines join a peer-to-peer network with one shared secret. Go, MIT, installed with a script or Homebrew."
  },
  {
   "slug": "improvado",
@@ -7620,7 +7652,7 @@
   "license": "Apache-2.0",
   "language": "TypeScript",
   "install": null,
-  "about": "A Model Context Protocol server for the Inkdrop Local HTTP Server API. Installation Since MCP servers run over stdio, debugging can be challenging. For the best debugging experience, we strongly recommend using the MCP Inspector.",
+  "about": "The official MCP server for Inkdrop, the Markdown note-taking app for developers. It talks to Inkdrop's local HTTP server API so an agent can search your notes, read a full note by ID or note link, including specific line ranges, pull in a note's template, and create or update notes and notebooks. You enable the local server in Inkdrop's settings and give the MCP its credentials. Apache-2.0. Inkdrop itself is a paid subscription app, so this is only useful if you already use it, and agents can edit notes, so keep sync history handy.",
   "docs": "https://docs.inkdrop.app/reference/mcp-server"
  },
  {
@@ -7663,7 +7695,8 @@
   "pushed_at": "2026-11-20",
   "license": "MIT",
   "language": "Python",
-  "install": "/plugin marketplace add faisalkhanzemi/insta-edits-for-claude"
+  "install": "/plugin marketplace add faisalkhanzemi/insta-edits-for-claude",
+  "about": "Meta's Edits app for Mac includes an MCP automation server, but connecting to it directly only exposes the tools on whatever screen is open. This Claude Code plugin and MCP server handle navigating the full editor, so Claude can open a project, cut clips on the beat, add captions, text and transitions, check its own frames and export the Reel. In the author's demo it even worked out the music tempo itself when Edits found no beats. You need Edits for Mac installed. MIT. Unofficial, so Meta updates to Edits could break it."
  },
  {
   "slug": "installtally",
@@ -7786,7 +7819,8 @@
   "pushed_at": "2026-11-30",
   "license": "MIT",
   "language": "Go",
-  "install": "npx skills add avivsinai/jenkins-cli -g -y"
+  "install": "npx skills add avivsinai/jenkins-cli -g -y",
+  "about": "jk brings gh-style ergonomics to Jenkins. It's a single Go binary for searching jobs across folders, triggering and following runs, streaming logs, downloading artifacts, reading test results and managing credentials, nodes, queues and plugins, with human, JSON or YAML output. You can store several controllers and switch contexts. An agent skill installs with npx skills add so coding agents can operate Jenkins safely through stable output. It's not the official jenkins-cli.jar and is still 0.x; the companion plugin, JCasC, events and metrics aren't included yet. MIT."
  },
  {
   "slug": "jetformat",
@@ -7847,7 +7881,8 @@
   "pushed_at": "2026-09-22",
   "license": "MIT",
   "language": "JavaScript",
-  "install": null
+  "install": null,
+  "about": "A bridge between your coding agent and Jev, a fast judgment model from TypeSafe AI. The idea is to split work: steps that only need a decision, like whether a build finished, which element to click or whether a shell command is safe, go to Jev, while the main model handles anything that needs writing. A PreToolUse gate can screen every shell command, and anything Jev can't decide is escalated back to the main model with a typed reason. It works with Claude Code, Codex and pi. You need a TypeSafe AI key, so check its pricing. MIT."
  },
  {
   "slug": "jimeng-storyboard",
@@ -7931,7 +7966,8 @@
   "pushed_at": "2026-12-08",
   "license": "MIT",
   "language": "JavaScript",
-  "install": null
+  "install": null,
+  "about": "Job hunting skills for whatever agent you use, from Claude Code and Codex to chat agents like Grok, Manus or Qwen. It finds openings, scores them against your goals, tailors your resume without inventing experience, fills application forms on company sites and either submits or stops at Submit based on your setting. It also keeps a tracker, suggests people who might refer you and runs daily interview drills. It leans on the TrueInterview MCP. Installs with a one-line script on Windows, macOS or Linux. MIT. Read every application before it goes out."
  },
  {
   "slug": "jobspipe",
@@ -7973,7 +8009,8 @@
   "pushed_at": "2026-12-04",
   "license": null,
   "language": "TypeScript",
-  "install": "claude plugin marketplace add JoxoAI/joxo && claude plugin install joxo@joxo   # Claude Code"
+  "install": "claude plugin marketplace add JoxoAI/joxo && claude plugin install joxo@joxo   # Claude Code",
+  "about": "Joxo puts you, your teammates and all your coding agents into one shared project with a single task board, decisions log and handoffs, so one person's agent can ask a question and a teammate's agent can answer. This repo is the setup skill: paste it into your agent, sign in through the browser and it connects the folder; then you start your agent through Joxo and invite teammates. An iPhone app lets you answer agents from anywhere. Works with Claude Code, Codex, Cursor, Gemini CLI and more. It's a hosted service, so check pricing; no license is listed."
  },
  {
   "slug": "justroadmap-mcp",
@@ -8419,7 +8456,8 @@
   "pushed_at": "2026-11-19",
   "license": "MIT-0",
   "language": null,
-  "install": "npx skills add krexa-xyz/skills --skill krexa -g"
+  "install": "npx skills add krexa-xyz/skills --skill krexa -g",
+  "about": "Paste a trading idea from a post or video and Krexa's agent skill turns it into fixed rules, backtests them on past prices and lets you paper-trade for free. If you want it live, you request a trading agent on exchanges like Binance, Coinbase, Kraken, OKX or Hyperliquid, or on Polymarket and Solana DEXs, and nothing moves until you sign in the Krexa app, with a loss limit the agent can't override. It runs through Krexa's hosted MCP server from Claude Code, Codex, Cursor and others. Backtests don't predict future results, and real trading can lose money."
  },
  {
   "slug": "krypton",
@@ -8439,7 +8477,8 @@
   "pushed_at": "2026-07-24",
   "license": "MIT",
   "language": "Shell",
-  "install": "codex plugin marketplace add \\"
+  "install": "codex plugin marketplace add \\",
+  "about": "Krypton targets a specific failure: agent code that compiles and looks right but lands on the wrong layer, invents a second source of truth, skips the cutover or claims success without testing the real path. Before any code, it makes Claude Code or Codex write a plan naming the truth owner, the contract boundary, what path gets replaced, the cutover decision, the evidence for acceptance and review gates. There's also a beta for setting up Codex on a VPS. MIT, shell-based. It hasn't been updated since July, so check it still matches current agent versions."
  },
  {
   "slug": "kubai-icons",
@@ -8516,7 +8555,7 @@
   "source_section": "Community list",
   "first_seen": "2026-10-25",
   "featured": false,
-  "about": "Local MCP server and skill for Langfuse. Debug traces, sessions, and exceptions from Claude Code, Codex, Cursor, or any MCP client. Why this instead of native Langfuse MCP?",
+  "about": "A community MCP server and skill for Langfuse, the open-source LLM tracing platform. It lets Claude Code, Codex, Cursor or another client pull traces, sessions and exceptions for local debugging, with compact output that can be dumped to files instead of flooding the context. It runs over stdio or HTTP using the Langfuse Python SDK and your project keys. The author points out that Langfuse's official hosted MCP covers more of the API, like writing scores and comments, so pick this one for focused debugging. MIT, community maintained.",
   "stars": 112,
   "stars_checked": "2026-12-09",
   "archived": false,
@@ -8883,7 +8922,8 @@
   "pushed_at": "2026-12-09",
   "license": "MIT",
   "language": "JavaScript",
-  "install": null
+  "install": null,
+  "about": "A desktop app for Mac and Windows that connects Claude, ChatGPT, Codex, Cursor and other MCP clients to your everyday accounts: Mail, Calendar and Contacts, Outlook and Microsoft 365, Teams, Slack, WhatsApp, OneDrive, Google Drive, Notion and local Office files. Your assistant can pull context from across them and take actions without you copying things between apps. Which integrations work varies by platform and assistant. Note the split licensing: the repo's docs and npm wrapper are MIT, but the actual binaries and installers are proprietary, so you're trusting closed software with your accounts."
  },
  {
   "slug": "lms-cli",
@@ -9381,7 +9421,8 @@
   "language": "GDScript",
   "install": "/plugin marketplace add francosae/maneki-vfx\n/plugin install maneki-vfx@maneki-vfx\n(Codex: codex plugin marketplace add francosae/maneki-vfx; others: npx skills add francosae/maneki-vfx)",
   "homepage": "https://francosae.github.io/maneki-vfx/",
-  "docs": "https://github.com/francosae/maneki-vfx"
+  "docs": "https://github.com/francosae/maneki-vfx",
+  "about": "Game visual effects for Godot 4, described as JSON that compiles to GLSL shaders. Ask your agent for a fireball, a portal or hit sparks and it writes the spec, builds it and renders a preview, in 2D or 3D. It comes with dozens of example effects across several art styles. Plugins install in Claude Code, Codex and Gemini CLI, and npx skills add covers Cursor, Copilot and OpenCode; Codex will ask permission to run Godot outside its sandbox. The first request installs the Godot addon into your project. MIT, from the makers of Maneki."
  },
  {
   "slug": "manovella",
@@ -9423,7 +9464,8 @@
   "pushed_at": "2026-12-09",
   "license": null,
   "language": "Python",
-  "install": null
+  "install": null,
+  "about": "A medical manuscript workflow that acts like the strict senior author in a good lab. Your agent can't draft before the plan is approved, can't cite a paper that isn't registered in an evidence ledger, and every number in the text has to trace back to your results CSV files, with gates to pass before submission. Without it, the author notes, an agent will happily invent a plausible reference or round a mean it never read. It works in Claude Code, Codex, Antigravity, opencode and Muse with one shared checker. No license is listed. It enforces traceability, not scientific judgment."
  },
  {
   "slug": "mapped",
@@ -9479,7 +9521,8 @@
   "pushed_at": "2026-12-05",
   "license": "MIT",
   "language": "TypeScript",
-  "install": "/plugin install margincue --marketplace fus3r/margincue"
+  "install": "/plugin install margincue --marketplace fus3r/margincue",
+  "about": "MarginCue shows how Claude Code or Codex is going to interpret your prompt before it starts. A card under the prompt box checks names you typed against the actual repo, catching typos in identifiers, and offers a control for each open choice. While the agent works, decisions it makes on its own become switches you can flip. Needs Claude Code 2.1.326 or later, or Codex CLI 0.171 or later with Node 20; the ChatGPT desktop app's Codex shows the card when you press Enter. MIT. It's an extra layer in the terminal, so try it on a side project first."
  },
  {
   "slug": "markdown-reader",
@@ -9654,7 +9697,8 @@
   "pushed_at": "2026-12-02",
   "license": "MIT",
   "language": "TypeScript",
-  "install": "npx skills add memi-design/memi --skill audit-frontend-design"
+  "install": "npx skills add memi-design/memi --skill audit-frontend-design",
+  "about": "Memi maps the interface already in your repository and hands your coding agent a brief before it edits UI. Its first audit runs locally with no account, API key or Figma file and returns accessibility and design-system risks with confidence levels and file and line evidence; you can rerun the same deterministic check in CI before merging. Extras include Tailwind token extraction and shadcn registry workflows, with a bundled Codex plugin and skills for Claude Code and Cursor. MIT. Memi Studio is available now, while a canvas product is still in development."
  },
  {
   "slug": "memtomem",
@@ -9754,7 +9798,8 @@
   "pushed_at": "2026-10-22",
   "license": "MIT",
   "language": "Python",
-  "install": "claude plugin marketplace add MetaMask/agent-skills"
+  "install": "claude plugin marketplace add MetaMask/agent-skills",
+  "about": "MetaMask's official skills for its Agent Wallet CLI, packaged as a plugin for Claude Code, Codex, Cursor, Antigravity CLI and Grok Build. With it an agent can sign in, manage a self-custodial wallet, send tokens, swap and bridge across chains, trade Hyperliquid perpetuals and Polymarket markets, earn yield in DeFi vaults and pay x402-enabled APIs, all within spending limits you set. A session hook checks the CLI is ready and records install attribution locally. MIT. This is real money on-chain, so start with small limits; perps and prediction markets can lose funds fast."
  },
  {
   "slug": "metis-check",
@@ -9796,7 +9841,8 @@
   "language": "JavaScript",
   "install": "npx skills add https://github.com/Factory-AI/migrate-post-quantum --skill migrate-post-quantum",
   "homepage": "https://factory.ai",
-  "docs": "https://github.com/Factory-AI/migrate-post-quantum#install"
+  "docs": "https://github.com/Factory-AI/migrate-post-quantum#install",
+  "about": "Factory's open skill for figuring out where your systems rely on RSA, elliptic curve or classic Diffie-Hellman crypto, the kind future quantum computers could break. The audit is read-only and spans code, infrastructure, pinned dependencies, the release chain, vendors and corporate systems; it ranks findings, notes what depends on each key and produces a cryptographic bill of materials, a report and a remediation plan with dated sources. For approved items it opens draft pull requests. Install with npx skills add. MIT. A real migration still needs security engineers."
  },
  {
   "slug": "mimikflow",
@@ -9969,7 +10015,8 @@
   "pushed_at": "2026-11-26",
   "license": "MIT",
   "language": "HTML",
-  "install": "codex plugin marketplace add mobbin/skills"
+  "install": "codex plugin marketplace add mobbin/skills",
+  "about": "Mobbin's official skills and MCP server put its huge library of real iOS and web app screens, user flows and website sections in front of your coding agent. Ask for a redesign and the skills look up how shipping apps solve the same pattern before proposing changes. The plugin installs in Codex, Claude Code, Antigravity, Kimi Code, Gemini CLI and Kiro, and sign-in happens in a browser on first use. You need a paid Mobbin Pro, Team or Enterprise plan, so it's not free. The skills themselves are MIT."
  },
  {
   "slug": "mobile-codex",
@@ -10053,7 +10100,8 @@
   "archived": false,
   "stars_checked": "2026-12-09",
   "pushed_at": "2026-12-09",
-  "language": "Swift"
+  "language": "Swift",
+  "about": "Most leaderboards compare models at their maximum setting, but what you actually run is a model at a particular reasoning effort. ModelPlan uses live public benchmark and pricing data to recommend the best-value effort for each coding model, shows what one more step up buys and costs, ranks models at those settings and helps decide which subscription plan fits. It's available as a Mac app, a website, plugins for Claude Code and Codex, a skill and a CLI. MIT. Benchmarks are a proxy, so your own codebase may favor a different model."
  },
  {
   "slug": "moli-browser",
@@ -10113,7 +10161,8 @@
   "pushed_at": "2026-05-16",
   "license": null,
   "language": "Python",
-  "install": "/plugin install morning-ai"
+  "install": "/plugin install morning-ai",
+  "about": "Answers 'what happened in AI today?' from inside your coding agent. Run /morning-ai in Claude Code, Codex, OpenCode, Hermes or Cursor and it checks a curated list of AI labs, infrastructure companies, coding agents, apps and notable people across Reddit, Hacker News, GitHub, Hugging Face, arXiv and X, then writes a scored daily report with optional infographics and short digests. It tracks entities by their accounts rather than keyword search, and the sources don't require API keys. No Docker or servers. No license is listed, and it hasn't been updated since May, so the entity list may be dated."
  },
  {
   "slug": "multi-llm",
@@ -10169,7 +10218,8 @@
   "license": "Apache-2.0",
   "language": "JavaScript",
   "install": "Clone the repo, then point your MCP host at server.js. Claude Code:\nclaude mcp add muse-relay -- node \"/absolute/path/to/server.js\"\n\nThe Muse-side polling hook and relay folders also need to be running; see the repository README.",
-  "docs": "https://github.com/99apps-id/muse-relay-mcp"
+  "docs": "https://github.com/99apps-id/muse-relay-mcp",
+  "about": "An unofficial bridge that lets other coding agents ask questions of your personal Muse at muse.ai, Meta's assistant with long-term memory of your projects. Muse personal has no public API, so this local MCP server writes a request file into a relay folder, a polling hook on the Muse side picks it up, and the answer comes back as a file. You clone the repo and point your MCP host at server.js with Node. It's a workaround, not an official Meta product, so it may break with Muse changes, and responses are slower than a direct API. Apache-2.0."
  },
  {
   "slug": "muse4ai",
@@ -10210,7 +10260,8 @@
   "pushed_at": "2026-12-09",
   "license": "MIT",
   "language": "Python",
-  "install": "/plugin marketplace add haabe/mycelium"
+  "install": "/plugin marketplace add haabe/mycelium",
+  "about": "Mycelium is less about writing code and more about making sure you build something people want. It walks you and your agent through product discovery from the first idea to launch: who it's for, whether anyone has actually asked for it, and what assumptions you're betting on, with gates that stop you from skipping straight to building. It's built on Claude Code, where those gates are enforced, and the files and skills port to opencode, Codex and Cursor with looser enforcement. MIT. If you enjoy just hacking on weekend projects, the questioning will feel like friction, which is the point."
  },
  {
   "slug": "nanolize",
@@ -10685,7 +10736,8 @@
   "install": "Codex: npx -y github:irise-studio/ojo-plugin#main install --agent codex\n\nClaude Code: npx -y github:irise-studio/ojo-plugin#main install --agent claude-code\n\nOther agents: npx -y github:irise-studio/ojo-plugin#main install --agent other\n\nAdd --dry-run to preview without installing.",
   "homepage": "https://ojo.art",
   "docs": "https://ojo.art/blog/posts/codex-ojo-ui-design-workflow/",
-  "license": null
+  "license": null,
+  "about": "The official plugin connecting Codex, Claude Code and other skill-aware agents to OJO, a design-agent workspace for prototypes. Your agent can list your OJO projects, ask OJO to review one, sync and build a prototype locally with page-state snapshots, convert an existing React and Vite app into an OJO project for a design refresh after a compatibility check, and publish verified prototypes. Installing via npx adds the OJO CLI. Remote work and publishing need an OJO account and your approval. The docs are mostly Chinese, and no license is listed."
  },
  {
   "slug": "okara-mcp",
@@ -10903,7 +10955,8 @@
   "pushed_at": "2026-07-09",
   "license": "MIT",
   "language": "JavaScript",
-  "install": null
+  "install": null,
+  "about": "When one model tries to coordinate dozens of agents, it burns its context tracking them all. This engine flips that: the model writes the workflow once as a plain JavaScript execute function, then a local daemon runs it while the model steps out, and your chat only sees the final answer. It brings the dynamic-workflow pattern to OpenCode, Cursor, Codex, Antigravity and VS Code through an MCP bridge, Codex skills and an OpenCode plugin, with your choice of model. Everything stays on your machine. MIT. Last updated in July, so expect some drift from newer agent releases."
  },
  {
   "slug": "open-robotics-plugin",
@@ -10947,7 +11000,8 @@
   "language": "TypeScript",
   "install": "In Claude Code: /plugin marketplace add appeeky/open-slideshow, then /plugin install open-slideshow@open-slideshow. For Codex or Cursor: npx @appeeky/open-slideshow agent codex (or cursor). MCP only: npx -y @appeeky/open-slideshow mcp.",
   "homepage": "https://www.appeeky.com/",
-  "docs": "https://github.com/appeeky/open-slideshow#readme"
+  "docs": "https://github.com/appeeky/open-slideshow#readme",
+  "about": "For app makers who market on TikTok and Instagram. Your agent writes the copy, and open-slideshow renders photo slideshows and carousels locally, checks them, keeps license info for every image and sends them to your phone or accounts. It never calls a model and needs no account. Views and likes flow back to each deck so the agent learns which hooks, templates and posting times work, can test hooks against each other and can spin a hit into a sequel or another language. Installs in Claude Code, Codex and Cursor. MIT. Posting still follows each platform's rules."
  },
  {
   "slug": "openaeo",
@@ -11011,7 +11065,8 @@
   "language": "TypeScript",
   "install": "Remote MCP (Cloud): https://app.openpromoter.com/mcp\n\nLocal: npx -y openpromoter-mcp (set OPENPROMOTER_API_KEY and OPENPROMOTER_URL)\n\nAgent skill: npx -y openpromoter-cli skill",
   "homepage": "https://openpromoter.com",
-  "docs": "https://github.com/openpromoter/openpromoter/tree/main/packages/mcp"
+  "docs": "https://github.com/openpromoter/openpromoter/tree/main/packages/mcp",
+  "about": "Self-hosted affiliate and referral software for SaaS, positioned as a free alternative to Rewardful, FirstPromoter and Tolt. It tracks partner links and coupons through Stripe, Paddle or Lemon Squeezy, flags affiliate fraud and handles payouts without a percentage fee. For agents there's a local MCP server, a remote one on OpenPromoter Cloud for Claude and ChatGPT, and a skill that adds an affiliate program to your app. Access is read-only by default, and AI can prepare payouts but only a signed-in human approves them. AGPL-3.0, with a paid hosted option."
  },
  {
   "slug": "ophis",
@@ -11212,7 +11267,8 @@
   "pushed_at": "2026-10-10",
   "license": "MIT",
   "language": "JavaScript",
-  "install": "npx skills add panewslab/skills"
+  "install": "npx skills add panewslab/skills",
+  "about": "The official agent package from PANews, a crypto and blockchain news outlet. Skills let your agent discover and track crypto news narratives, read Polymarket's public smart-money leaderboards, convert PANews pages into clean Markdown, and, for PANews creators, run signed-in publishing workflows. Install the skills with npx skills add, or use the repo directly as a Codex or Claude Code plugin since it ships both manifests. MIT. It's tied to one publication's content, so it complements rather than replaces broader news sources, and nothing here is financial advice."
  },
  {
   "slug": "paper-mcp",
@@ -11540,7 +11596,8 @@
   "pushed_at": "2026-12-09",
   "license": "MIT",
   "language": "Shell",
-  "install": "/plugin marketplace add voygr-tech/placecall"
+  "install": "/plugin marketplace add voygr-tech/placecall",
+  "about": "Lets your agent phone US businesses for you to book a table, ask a question or get a quote. Give it a number or just describe the place, like a restaurant in a given city for Saturday night, and it finds candidates, places the call, handles phone menus and hold music, then returns the outcome with a transcript. Built by former Google Maps and Search engineers. The first calls are free, then it's a paid API; plugins sign you in through a browser. US businesses only, and some people may not like talking to an AI caller, so use it considerately."
  },
  {
   "slug": "plinth",
@@ -11763,7 +11820,8 @@
   "pushed_at": "2026-12-07",
   "license": "MIT",
   "install": null,
-  "language": null
+  "language": null,
+  "about": "Poptin's official remote MCP server, signed in with OAuth, connecting your AI agent to your Poptin account. In plain language you can prepare newsletters and promotions from a template or custom HTML, review the audience, send yourself a test and then confirm sending or scheduling; compare popup and form views, conversions and rates; and build audience segments. It works with Claude, ChatGPT and other MCP clients. Poptin has a free plan with paid tiers for higher volume. Since this can email real customers, keep the confirm step and double-check segments before sending."
  },
  {
   "slug": "post",
@@ -11853,7 +11911,8 @@
   "license": "MIT",
   "language": "Python",
   "install": "Clone the repo into your project skills folder (pin the commit), with OpenSSL 3.5 or newer installed. See the README.",
-  "docs": "https://github.com/0xburn/post-quantum-pqc-audit-skill#readme"
+  "docs": "https://github.com/0xburn/post-quantum-pqc-audit-skill#readme",
+  "about": "An agent skill paired with a read-only TLS prober that checks whether your web servers, APIs, databases, workers and other services actually negotiate post-quantum key exchange, specifically the hybrid X25519MLKEM768 group, and what needs upgrading. It helps you avoid both panicking over things already safe, like AES-256, and missing internal endpoints. Works with Claude Code, Codex, Cursor, Antigravity and OpenCode, and needs OpenSSL 3.5 or newer. You clone it into your skills folder. MIT. Probes create network traffic and logs, so get authorization for each target and test in staging first."
  },
  {
   "slug": "praxis",
@@ -12120,7 +12179,8 @@
   "pushed_at": "2026-12-09",
   "license": "MIT",
   "language": "Python",
-  "install": "/plugin install pronounce --marketplace anzy-renlab-ai/pronounce"
+  "install": "/plugin install pronounce --marketplace anzy-renlab-ai/pronounce",
+  "about": "Ever unsure how to say kubectl, nginx or a new model name out loud? This project bundles a sourced dictionary of developer jargon with IPA, audio and citations for each reading, plus a note on how settled the pronunciation is. Use the say-it command, the Claude Code skill, the MCP server for lookup and search, or the website with a quiz and voice search. Speech on Linux needs espeak-ng. MIT. Some entries are genuinely disputed, and the tool says so rather than declaring one right answer, so take the confident ones with a grain of salt."
  },
  {
   "slug": "protegee-mcp",
@@ -12224,7 +12284,8 @@
   "pushed_at": "2026-12-09",
   "license": "MIT",
   "language": "Python",
-  "install": null
+  "install": null,
+  "about": "Official skills from Publora that teach Claude Code, Codex, Cursor, OpenCode and other agents to draft, schedule and publish posts across LinkedIn, X, Instagram, Threads, TikTok, YouTube, Facebook, Bluesky, Mastodon and Telegram through one MCP server, instead of wrangling ten platform APIs. On Claude you can add it from the connectors directory with browser sign-in; clients that can't sign in use an API key from the Publora dashboard. The skills are MIT, but Publora is a commercial service, so check plan limits. Keep a human reviewing anything that posts publicly."
  },
  {
   "slug": "pulsar",
@@ -12244,7 +12305,8 @@
   "stars": 72,
   "pushed_at": "2026-12-09",
   "license": "MIT",
-  "language": "TypeScript"
+  "language": "TypeScript",
+  "about": "Pulsar puts all the coding agents on your machine on a shared message bus: Claude Code, Codex, OpenCode, Cursor, Gemini CLI and others can see who's running, tag themselves, and message one agent, a group or everyone. A message can wake an idle agent. With an optional Tailscale mesh it works across computers, and a mobile app lets you follow the chatter, send instructions and approve commands. Setup needs Node.js 22.13 or later, or an installer that bundles its own, and shows changes before applying them. MIT. Multi-agent chatter can get noisy fast."
  },
  {
   "slug": "punchcutter",
@@ -12264,7 +12326,8 @@
   "stars": 38,
   "pushed_at": "2026-11-26",
   "license": "MIT",
-  "language": "Python"
+  "language": "Python",
+  "about": "A type foundry that runs inside Claude, ChatGPT, Codex and other agents. Describe a typeface, or write letters on paper and send a photo, and Punchcutter draws the glyphs, spaces and kerns them, tests the result and returns a real font family with variable axes and OpenType features, plus a small Studio app to tweak it. Another route remixes an open-licensed variable font like Inter, Roboto Flex or Noto, pinning axes or rounding corners, and ships it under the OFL with a new name and credit to the original. Plugin, skill and MCP server. MIT. Expect to iterate before a font is polished enough for body text."
  },
  {
   "slug": "pushary",
@@ -12364,7 +12427,8 @@
   "pushed_at": "2026-12-04",
   "license": "MIT",
   "language": "JavaScript",
-  "install": "npx skills add RBraga01/Quality-Engineering-Skills"
+  "install": "npx skills add RBraga01/Quality-Engineering-Skills",
+  "about": "Skills written by a quality engineer for automotive and manufacturing work, so your agent stops producing generic nonconformance text auditors would reject. They cover ISO 9001 and IATF 16949 audits, AIAG-VDA FMEA with the action priority table, VDA 6.3 process audits, PPAP, APQP, SPC, measurement system analysis, 8D problem solving and customer claims, plus a handful of specialist agents. Works with Claude Code, Codex CLI, Cursor, Gemini CLI and other skills-compatible tools via npx skills add. MIT. Helpful drafting support, but your quality team still signs the documents."
  },
  {
   "slug": "quantum-metric-codex",
@@ -12908,7 +12972,8 @@
   "pushed_at": "2026-12-09",
   "license": "Apache-2.0",
   "language": "Rust",
-  "install": "/plugin marketplace add MykytaStel/repopilot"
+  "install": "/plugin marketplace add MykytaStel/repopilot",
+  "about": "A local, deterministic change reviewer written in Rust. Before a merge, RepoPilot reports structural evidence about a diff: security boundaries touched, behavior changes, imports and exports, and which files are affected through the dependency graph. In agent mode it snapshots each Codex session and stops the agent once per signal if it weakened tests, added lint suppressions or loosened CI gates. It runs in a terminal, in CI or through agent integrations, never sends code to a hosted service and uses no embedded model. Apache-2.0. Findings point to code; humans still decide what's safe."
  },
  {
   "slug": "research-agent-skills",
@@ -12969,7 +13034,8 @@
   "pushed_at": "2026-10-03",
   "license": "MIT",
   "language": "Python",
-  "install": "npx skills add olegvg/resume-tailor-plugin --list"
+  "install": "npx skills add olegvg/resume-tailor-plugin --list",
+  "about": "Two skills for working from a real career record. Onboarding builds or updates a saved master profile from the resumes, notes and facts you supply; resume-tailor then adapts it to a specific job, writes a general version, edits a section, reviews a draft or writes a cover note on request. Fit, factual accuracy and document quality are checked separately, and it refuses to invent achievements or fake ATS scores. Language, market and format are separate choices. It's pure instructions, no backend, installed with npx skills add. MIT, with a Russian README too."
  },
  {
   "slug": "retailcrm",
@@ -13378,7 +13444,8 @@
   "stars": 36,
   "pushed_at": "2026-12-08",
   "license": null,
-  "language": "TypeScript"
+  "language": "TypeScript",
+  "about": "Every agent tends to live on its own island: you log into Linear four times, copy the same skill into four folders and teach Claude a rule Codex never hears. Runelay is a self-hosted MCP gateway that fixes that with one endpoint on your own server. Connect accounts like Linear, GitHub and Notion once, and Claude Code, Codex, Cursor, Antigravity and Grokbot all see the same tools, skills and memory. It runs no model itself, migrates your existing MCP servers and memories, and runs in Docker. No license is listed in the repo, so check before relying on it at work."
  },
  {
   "slug": "runheed",
@@ -13515,7 +13582,7 @@
   "source_section": "Community list",
   "first_seen": "2026-11-21",
   "featured": false,
-  "about": "S2f-agent is a skill-routing agent for computational genomics. It turns open-ended research questions into deterministic, runnable analysis plans across 11 model families — covering variant-effect prediction, sequence embedding, track prediction, fine-tuning, and environment setup.",
+  "about": "A skill-routing agent for computational genomics. It takes open-ended research questions and turns them into deterministic, runnable plans across a range of sequence-to-function model families, covering variant-effect prediction, sequence embeddings, genomic track prediction, fine-tuning and environment setup. Bootstrap scripts and Make targets set up environments and model caches, which can be large, and validation and troubleshooting docs are included. Built as Codex skills. Apache-2.0, Python. Aimed at researchers with GPU access and enough background to judge the biology behind the outputs.",
   "stars": 44,
   "stars_checked": "2026-12-09",
   "archived": false,
@@ -13674,7 +13741,8 @@
   "pushed_at": "2026-09-21",
   "license": "MIT",
   "language": "TypeScript",
-  "install": "npx skills add https://github.com/ScrapeGraphAI/just-scrape --skill just-scrape"
+  "install": "npx skills add https://github.com/ScrapeGraphAI/just-scrape --skill just-scrape",
+  "about": "just-scrape is the command line client for the ScrapeGraphAI API, with an installable skill so coding agents can use it. Commands fetch a known page as markdown, HTML, a screenshot, links or images, extract structured JSON with a prompt and optional schema, search the web and extract from results, crawl a bounded section of a site, and schedule recurring checks with webhook alerts. There are also credit and history commands. It needs Node.js and a ScrapeGraphAI API key, which is a paid service past any free credits. MIT."
  },
  {
   "slug": "scrapingbee",
@@ -13694,7 +13762,8 @@
   "pushed_at": "2026-11-18",
   "license": "MIT",
   "language": "Python",
-  "install": null
+  "install": null,
+  "about": "The official command line client for ScrapingBee, packaged as a skill so Codex can use it. It scrapes single pages or batches with JavaScript rendering and anti-bot handling, crawls sites, and returns structured results from Google, Amazon, Walmart, YouTube and even ChatGPT and Gemini queries, plus a usage and credits check. Install with uv or pip on Python 3.10 or newer. Nothing works without a ScrapingBee API key, and every request spends paid credits after the trial. MIT. Mind each target site's terms when scraping."
  },
  {
   "slug": "agent-screenplay",
@@ -13735,7 +13804,8 @@
   "pushed_at": "2026-09-28",
   "license": null,
   "language": "Python",
-  "install": "claude plugin marketplace add labring/sealos-skills"
+  "install": "claude plugin marketplace add labring/sealos-skills",
+  "about": "Official skills from the Sealos team for deploying apps to Sealos Cloud, a Kubernetes-based hosting platform. Tell your agent to deploy a project to Sealos and the use-sealos skill handles sign-in, picks a deploy path, generates a Dockerfile or converts Docker Compose if needed, builds images, provisions databases, storage and public HTTPS, then verifies the rollout. It installs in Codex, Claude Code, Cursor, Gemini CLI, Qwen Code, Qoder and others. Sealos Cloud is a paid service once you're past any trial, and the repo doesn't list a license."
  },
  {
   "slug": "sectionsight",
@@ -14019,7 +14089,8 @@
   "pushed_at": "2026-11-24",
   "license": "MIT",
   "language": "JavaScript",
-  "install": "/plugin marketplace add Kanevry/session-orchestrator"
+  "install": "/plugin marketplace add Kanevry/session-orchestrator",
+  "about": "Structure for coding sessions in Claude Code, Codex CLI, Cursor or Pi. You agree on a plan before the agents start, work proceeds in waves with a quality check after each round, and the session closes with a written handover and issue tracking on GitHub or GitLab. Everything is plain text in your repo, with no account or server. By default it makes two background calls, an npm update check and a security lookup that sends your lockfile package names to OSV, both of which you can disable; telemetry is opt-in. MIT, needs Node."
  },
  {
   "slug": "sfxmint",
@@ -14628,7 +14699,8 @@
   "pushed_at": "2026-11-11",
   "license": "MIT",
   "language": "Python",
-  "install": "claude mcp add sozai -s project -- uvx --from git+https://github.com/kanaworksai-hue/sozai-search-mcp sozai"
+  "install": "claude mcp add sozai -s project -- uvx --from git+https://github.com/kanaworksai-hue/sozai-search-mcp sozai",
+  "about": "An MCP index of free 3D assets for Claude Code, Claude Desktop, Cursor and other clients. Ask for something like a small wooden crate or a mossy rock and the agent searches by keywords or meaning, checks previews and drops files into your project at their real-world size in metres. Sources include Poly Haven, ambientCG, Kenney, Quaternius, KayKit, open VRM avatars and NASA models, with Megascans listed too. It hosts no files itself, just points at the originals, most of which are CC0. Install with uvx. MIT, from KanaWorks AI. Check each asset's license anyway."
  },
  {
   "slug": "spec-driven-development",
@@ -14867,7 +14939,8 @@
   "pushed_at": "2026-07-26",
   "license": "Apache-2.0",
   "language": "Python",
-  "install": "/plugin marketplace add f0d010c/stark"
+  "install": "/plugin marketplace add f0d010c/stark",
+  "about": "Design direction for coding agents across web, Windows, Apple, Android and cross-platform apps. Before writing UI code, Stark makes the agent route the request to the right platform, load a small set of relevant references, and write a short brief covering the core object, user flow, visual language, states, responsiveness and motion. Then it builds in your existing stack, inspects the rendered result and fixes the biggest problem first. Installs from its Claude plugin marketplace. Apache-2.0. Last updated in July, so check compatibility with current agent versions."
  },
  {
   "slug": "starpop",
@@ -15135,7 +15208,8 @@
   "pushed_at": "2026-12-09",
   "license": "MIT",
   "language": "JavaScript",
-  "install": "/plugin marketplace add JasonColapietro/suede-creator-skills"
+  "install": "/plugin marketplace add JasonColapietro/suede-creator-skills",
+  "about": "Suede's open catalog of agent skills for Claude Code, Codex and others, organized into packs. Open GEO covers technical SEO audits, checking which sources AI answers cite and planning improvements; REA traces how a product grew or follows an app feature back to the code that shipped it. Other skills handle code review with a letter-grade ship decision, CI gates, AI evals and app shipping. Every skill is a readable SKILL.md folder, and you can install a single pack instead of everything. MIT. Pack contents shift often, so check the catalog for what's current."
  },
  {
   "slug": "suno-music-producer",
@@ -15199,7 +15273,8 @@
   "pushed_at": "2026-11-19",
   "license": "MIT",
   "language": "JavaScript",
-  "install": "codex plugin marketplace add https://github.com/beefiker/superloopy"
+  "install": "codex plugin marketplace add https://github.com/beefiker/superloopy",
+  "about": "Type loopy before a task in Codex, Claude Code or Antigravity and the agent plans the work, proves each piece with a real file or output, and only then reports done. A Stop hook keeps the session going while a loop is active and turns off when you send a normal prompt; environment variables let you make it always-on or disable it. Optional specialist subagents each handle one job, including near pixel-perfect cloning of websites you're authorized to copy, backed by screenshots and visual QA. MIT. Loops can run long, so watch usage."
  },
  {
   "slug": "superpipelines",
@@ -15321,7 +15396,8 @@
   "pushed_at": "2026-11-27",
   "license": "MIT",
   "language": "Python",
-  "install": "claude mcp add synology-nas --scope user -- /path/to/synology-nas-cli/bin/nas mcp"
+  "install": "claude mcp add synology-nas --scope user -- /path/to/synology-nas-cli/bin/nas mcp",
+  "about": "Built during a ransomware campaign aimed at internet-exposed Synology boxes, this zero-dependency Python CLI and stdio MCP server audits a DSM 7 NAS against that campaign's known weaknesses with one command and fixes findings with another. Beyond the audit it handles status, health, logs, packages, volumes, Tailscale, DSM upgrades and scheduled health alerts to a webhook, and it can run on the NAS itself. Claude Code, Codex and Cursor can drive it via MCP. MIT, not affiliated with Synology. The main repo lives on GitLab; back up before letting it change settings."
  },
  {
   "slug": "synta-mcp",
@@ -15600,7 +15676,8 @@
   "stars": 117,
   "pushed_at": "2026-11-13",
   "license": "MIT",
-  "language": "Python"
+  "language": "Python",
+  "about": "A local MCP server for LinkedIn job hunting from your AI chat. It pulls listings through an Apify jobs source using your own Apify token, saves results on your machine, and helps compare roles against the evidence in your CV, including remote rules and student program eligibility. No LinkedIn login, Tau account or second model key needed. It's a v0.3 developer preview with no end-user CLI or dashboard, so you need a stdio MCP client and some comfort setting secrets. Apify usage can cost money past its free allowance. MIT."
  },
  {
   "slug": "teaching-skills",
@@ -15809,7 +15886,8 @@
   "language": "Rust",
   "install": "Download from https://termlet.dev, then:\ntermlet skill install\n\nMCP server (started by your AI client):\ntermlet mcp",
   "homepage": "https://termlet.dev",
-  "docs": "https://termlet.dev"
+  "docs": "https://termlet.dev",
+  "about": "A free, open-source SSH client for Windows, macOS on Apple silicon and Linux, written in Rust as a single process. Beyond tabs, split panes, SFTP transfers, port forwarding and imports from ssh_config, Xshell, MobaXterm and others, it ships a Claude Code skill and an MCP server so an assistant can run commands and move files on servers you've saved. Credentials never leave Termlet, AI access is off until you allow it per host, dangerous commands can require your approval and every call is audited. AGPL-3.0, no account. Docs are mainly Chinese with English available."
  },
  {
   "slug": "termote",
@@ -16198,7 +16276,8 @@
   "pushed_at": "2026-10-29",
   "license": "MIT",
   "language": "Python",
-  "install": "claude plugin marketplace add chartergroup/topopt#latest"
+  "install": "claude plugin marketplace add chartergroup/topopt#latest",
+  "about": "Topology optimization for 3D printing, packaged as an MCP server for Claude, Codex, Cursor and other agents. Start from an STL you have, a sketch, a description or a shape you work out with the agent, mark where it's mounted and where loads go, check it in a picture, and topopt finds a lighter shape that still carries those loads and writes a smooth printable STL. It sets itself up and runs on your own computer. MIT. Results are a strong starting point, but test real parts before trusting them with anything that matters."
  },
  {
   "slug": "tossithere",
@@ -16357,7 +16436,8 @@
   "stars": 34,
   "pushed_at": "2026-11-19",
   "license": "MIT",
-  "language": "Python"
+  "language": "Python",
+  "about": "A Codex plugin aimed at a common complaint about GPT models there: listing bugs instead of fixing them, stopping halfway to ask 'shall I continue?', and handing over a first draft as finished work. Tryhard makes the model write a brief with a review bar, build the whole thing, actually use it, then has a fresh subagent judge it ready or not ready, fixes confirmed problems and reports plainly. Five skills and a small Stop hook do the work, and an optional AGENTS.md block keeps it active every turn. MIT. More rounds mean more tokens, so save it for real tasks."
  },
  {
   "slug": "tui-use",
@@ -16873,7 +16953,8 @@
   "pushed_at": "2026-12-09",
   "license": "MIT",
   "language": "Python",
-  "install": "npx skills add vargHQ/skills                                   # pick skills and agents"
+  "install": "npx skills add vargHQ/skills                                   # pick skills and agents",
+  "about": "A big pack of open agent skills for making AI video: UGC-style ads, product clips, music videos, consistent characters, talking avatars, captions, motion graphics and FFmpeg edits. Hosted models like Seedance, Kling, Veo and ElevenLabs run through one varg key, or you can stay free and local with HyperFrames, Remotion and FFmpeg. A keyless how-to MCP suggests which skill and steps fit your request. Install with npx skills add for Claude Code, Codex, Grok, Cursor, Gemini CLI and more. MIT. Hosted generation costs credits, and quality varies a lot by model."
  },
  {
   "slug": "variantgate-approvals",
@@ -16928,7 +17009,7 @@
   "first_seen": "2026-10-25",
   "featured": false,
   "homepage": "https://epicsagas.github.io/Velith",
-  "about": "A six-phase pipeline that takes a book from a blank page to a publishable EPUB and PDF, and holds every chapter, every edit, and every image to one standard: a cold reader who buys books in this genre cannot tell it was machine-drafted.",
+  "about": "A Claude Code plugin for writing books the way you'd build software. Velith runs a six-phase pipeline, from onboarding and ideation through outlining, drafting, editing and publishing, ending with EPUB and PDF files. Skills and agents watch for problems the author says ruin machine-drafted books: a voice that drifts mid-book, characters narrating their feelings, invented statistics, repetitive paragraph endings and illustrations that change style. Genre templates help with structure. Apache-2.0. You still need taste and heavy editing, and check your publisher's or store's rules on AI-assisted books.",
   "stars": 42,
   "stars_checked": "2026-12-09",
   "archived": false,
@@ -16993,7 +17074,8 @@
   "pushed_at": "2026-11-17",
   "license": "MIT",
   "language": "TypeScript",
-  "install": "claude mcp add vibe-shield -- npx -y @vibefoundry/vibe-shield mcp"
+  "install": "claude mcp add vibe-shield -- npx -y @vibefoundry/vibe-shield mcp",
+  "about": "A static security scanner aimed at code written by AI assistants. It looks for exposed secrets, routes with no auth guard, missing row-level security, SQL injection and similar problems, and it audits agent skill files for poisoned instructions. Run it as an MCP server via npx in Claude Code, Codex or Cursor, or as a CLI gate before shipping. Fixes are applied by you, not automatically. MIT, from VibeFoundry. The README itself warns that a clean score isn't a security guarantee, and its benchmark numbers are the vendor's own audit."
  },
  {
   "slug": "vibeportrait",
@@ -17151,7 +17233,7 @@
   "license": "MIT",
   "language": "HTML",
   "install": null,
-  "about": "Teach your agent to present its ideas properly. A free skill for Claude Code and Codex that will save you a lot of nerves.",
+  "about": "Instead of dumping a plan as a wall of nested bullet points, this skill has Claude Code or Codex build a local web page that shows what it wants to change, why and how, using screenshots of layouts, process diagrams, side-by-side options or an audio player when that fits. You comment on any item right on the page and the agent folds your answers into its next step. It suits bots, websites, automations, video edits, anything that starts with a plan. Free and MIT, written by a Russian author, with English and Russian docs and a Telegram channel plug.",
   "homepage": "https://neurozeh.ru/skills/visual-review-page"
  },
  {
@@ -17207,7 +17289,7 @@
   "source_section": "Community list",
   "first_seen": "2026-10-25",
   "featured": false,
-  "about": "Keep decisions, context, and the reasons behind them across conversations. An open-source, local-first memory layer for AI agents. It stores project knowledge as a graph: what you decided, why it matters, what it depends on, and what has changed.",
+  "about": "An open-source, local-first memory layer that stores project knowledge as a graph rather than a pile of notes: what was decided, why, what it depends on and what changed since. Your next conversation in Codex or another MCP client can pick up from that context instead of starting over. A Graph Studio lets you inspect and edit the memory, and a browser workspace can load a portable memory graph. Apache-2.0, Python. Graph memory is only as good as what gets recorded, so review entries now and then to prune stale decisions.",
   "stars": 45,
   "stars_checked": "2026-12-09",
   "archived": false,
@@ -17682,7 +17764,8 @@
   "pushed_at": "2026-12-08",
   "license": "Apache-2.0",
   "language": "JavaScript",
-  "install": "codex plugin marketplace add SupportPages-io/wtfm"
+  "install": "codex plugin marketplace add SupportPages-io/wtfm",
+  "about": "WTFM (formerly SupportPages Writer) writes the help docs that customers actually read, not API references. Ask Claude Code or Codex for a guide and it reads your source code, writes plain-language steps and illustrates each screen with screenshots rendered locally from your real templates and CSS, so you don't need a running app or manual captures. No account required, and a CLI handles publishing. Apache-2.0. Rendering from templates works best for server-rendered or component-based UIs; heavily dynamic screens may not render exactly like production."
  },
  {
   "slug": "x-twitter-skills",
@@ -17806,7 +17889,8 @@
   "license": "MIT",
   "language": "JavaScript",
   "archived": false,
-  "install": null
+  "install": null,
+  "about": "A set of MCP servers for Yandex's marketing APIs, handy if you work on the Russian search market. Separate npm packages cover Wordstat keyword research and trends, Yandex Search, Webmaster indexing and SEO data, Metrika traffic analytics, and Direct ad campaigns with bids and stats. You install them with npx or as a Claude Code plugin and supply your own Yandex Cloud and OAuth credentials. MIT. The maintainer, Seyka, also sells a hosted endpoint that's billed separately. Direct can change live ad spend, so be careful granting write access."
  },
  {
   "slug": "yaptake",
@@ -17891,7 +17975,8 @@
   "pushed_at": "2026-12-09",
   "license": "MIT",
   "language": "TypeScript",
-  "install": null
+  "install": null,
+  "about": "YYLO is a terminal and browser harness for running coding agents with your own subscriptions through each provider's official backend: Pi, Antigravity, Claude Code or Codex. For each task it creates a dedicated branch and worktree, hands work to subagents and enforces typed boundaries around tasks, validation, merging and release readiness, with receipts for every repository change. Companion pieces, Workflows, YYLO Web and Ledger, keep specs and sessions in Git you own. Install the @yylo/cli package. MIT. It's a lot of structure, aimed at people running agents heavily."
  },
  {
   "slug": "zcode-bridge",
@@ -17994,7 +18079,8 @@
   "license": "GPL-3.0",
   "language": "Rust",
   "install": "cargo install zim-mcp\nclaude mcp add --scope user wiki -- zim-mcp serve --dir ~/zim --dir .",
-  "docs": "https://github.com/gordonbrander/zim-mcp"
+  "docs": "https://github.com/gordonbrander/zim-mcp",
+  "about": "Gives your agent offline access to Wikipedia, Stack Overflow, Project Gutenberg and anything else packaged as a Kiwix ZIM archive. It's a single Rust binary that serves archives from folders you choose over MCP with full-text search, manages your library by browsing and downloading Kiwix's catalog, and exports articles as Markdown. Works with any MCP-capable AI, including fully local ones like Llamafile, so you can build a knowledge setup that runs with no internet at all. Install with cargo. GPL-3.0. Full Wikipedia archives with images run to many gigabytes."
  },
  {
   "slug": "zipline-mcp",
