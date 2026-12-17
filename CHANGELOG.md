@@ -1,5 +1,9 @@
 # Release history
 
+## Sharing cards · 2026-12-17
+
+- Render a dedicated 1200 × 630 link preview with the current catalog and category counts. Use the exact listing count in the directory title, description and MCP page.
+
 ## Catalog CLI 1.0.0 · 2026-12-14
 
 - Search and validate both the source snapshot and the hosted JSON feed offline.

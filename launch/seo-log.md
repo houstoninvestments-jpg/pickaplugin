@@ -164,3 +164,8 @@ Re-check indexing on 2026-11-23 as planned, then again in early 2027.
 **Bing Webmaster:** skipped (no connector; no browser in this run).
 **Shipped (not GSC-driven):** README enrichment for 288 more listings (commit 163a3d5, pushed, publishes with the next daily redeploy): 549 of 879 listings now pass the 60-word gate (was 261), sitemap 325 -> 613 URLs. Judge on Dec 14/Dec 21 whether Google starts crawling listing pages; if the indexing report worsens, revert 163a3d5.
 **Next:** Dec 14 meeting and cleanup pass/fail.
+
+
+## 2026-12-17 · Catalog count
+
+Use the exact build count in the homepage title and description so social shares agree with the catalog. Check again on 2026-12-24.

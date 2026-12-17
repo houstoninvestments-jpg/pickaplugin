@@ -182,7 +182,7 @@ for p in P:
   if h2!=h:
     open(f,"w").write(h2); _enriched+=1
 # Compare hub: useful original text + links to kept category hubs. No child URL lists.
-_round=f"{len(P)//50*50}+"
+_catalog_size=f"{len(P):,}"
 _shelf=" · ".join(f'<a href="c/{slug(c)}.html">{e(c)}</a> ({sum(1 for p in P if p["category"]==c)})' for c in cats)
 # A few use-case shortlists, inlined on this one page (not their own URLs).
 _use_html=""
@@ -199,7 +199,7 @@ if "USE_PAGES" in dir() and USE_PAGES:
 _hb=f'''<div class=prose style="max-width:760px"><span class=mono style="color:var(--acc)">How to compare · public signals only</span>
 <h1>How to compare Codex plugins &amp; MCP servers</h1>
 <p style="font-size:19px">There is no single best plugin. The useful question is which one fits the job, the host you use, and how much you\'re willing to trust it with your machine.</p>
-<p>PickAPlugin lists about {_round} ChatGPT and Codex plugins, plus the MCP servers a lot of them ship with. We don\'t test or audit them, and we don\'t pick a winner. What we do show, on every listing, are facts you can check yourself:</p>
+<p>PickAPlugin lists {_catalog_size} ChatGPT and Codex plugins, plus the MCP servers a lot of them ship with. We don\'t test or audit them, and we don\'t pick a winner. What we do show, on every listing, are facts you can check yourself:</p>
 <ul class=where>
 <li><b>What the project says it does</b> — the description comes from the public source list or the maker, not from us.</li>
 <li><b>GitHub stars and last push</b> — stars measure attention, not quality. A recent push means someone is still touching the repo; an archived repo is read-only.</li>

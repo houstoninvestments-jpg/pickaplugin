@@ -38,8 +38,8 @@ _curl=f"""curl -s {MCP_URL} \\
   -H 'content-type: application/json' -H 'accept: application/json, text/event-stream' \\
   -d '{{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{{"name":"search_plugins","arguments":{{"query":"memory","limit":3}}}}}}'"""
 _GH="https://github.com/houstoninvestments-jpg/pickaplugin/tree/main/plugin"
-open(D+"/mcp-server.html","w").write(layout("PickAPlugin MCP server: search 500+ plugins from your agent — PickAPlugin",f"""<div class=prose><span class=mono style="color:var(--acc)">Free · read-only · no key needed</span><h1>The PickAPlugin MCP server</h1>
-<p style="font-size:19px">Ask your agent “find me a plugin for X” and it searches the PickAPlugin catalog: about {len(P)//50*50} ChatGPT, Codex and Claude plugins and MCP servers, sorted into {len(_cats)} categories. It's a remote MCP server, so there's nothing to install or run.</p>
+open(D+"/mcp-server.html","w").write(layout(f"PickAPlugin MCP server: search {len(P):,} plugins from your agent — PickAPlugin",f"""<div class=prose><span class=mono style="color:var(--acc)">Free · read-only · no key needed</span><h1>The PickAPlugin MCP server</h1>
+<p style="font-size:19px">Ask your agent “find me a plugin for X” and it searches the PickAPlugin catalog: {len(P):,} ChatGPT, Codex and Claude plugins and MCP servers, sorted into {len(_cats)} categories. It's a remote MCP server, so there's nothing to install or run.</p>
 <p><b>Endpoint:</b> <code>{MCP_URL}</code> <span class=mono>(Streamable HTTP, no auth)</span></p>
 <h3>Tools</h3><ul class=where>
 <li><code>search_plugins(query, category?, limit?)</code>: keyword search across names, descriptions, makers and categories.</li>
@@ -56,4 +56,4 @@ open(D+"/mcp-server.html","w").write(layout("PickAPlugin MCP server: search 500+
 <h3>ChatGPT</h3><p>With developer mode on: Settings → Apps &amp; Connectors → <b>Create</b>, paste <code>{MCP_URL}</code> and pick “No authentication”.</p>
 <h3>Try it with curl</h3>{_pre(_curl)}
 <h3>Good to know</h3><ul class=where><li>It's read-only and stores nothing about your queries beyond normal server logs.</li><li>The catalog updates daily. Descriptions are each project's own. We don't test or audit plugins, so check a project before you install it. <a href="guides/install-mcp-server-claude-cursor-codex.html">How to install an MCP server</a> in Claude Desktop, Cursor and Codex, and <a href="guides/check-mcp-server-safe.html">what to check first</a>.</li><li>Please keep it reasonable: up to 25 results per call. Need the whole catalog? It's at <a href="catalog.json">/catalog.json</a>.</li><li>Your plugin missing? <a href="submit.html">Submit it free</a>, then <a href="badge.html">add the badge</a>.</li></ul></div>""",0,
- "Free remote MCP server for Claude, Cursor, Codex, VS Code and ChatGPT: search 500+ AI plugins and MCP servers from your agent. Install snippets inside."))
+ f"Free remote MCP server for Claude, Cursor, Codex, VS Code and ChatGPT: search {len(P):,} AI plugins and MCP servers from your agent. Install snippets inside."))

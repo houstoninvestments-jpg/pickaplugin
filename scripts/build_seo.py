@@ -100,8 +100,9 @@ DESCS={"index.html":"Hundreds of ChatGPT and Codex plugins are scattered across 
  "advertise.html":"Advertise a ChatGPT or Codex plugin on PickAPlugin. Clearly labelled placements; paid spots never change the ranking order.",
  "submit.html":"Submit a ChatGPT or Codex plugin to the PickAPlugin catalog for free."}
 _ORG={"@context":"https://schema.org","@type":"Organization","name":"PickAPlugin","url":SITE+"/","logo":SITE+"/og.png","sameAs":["https://x.com/PickAPlugin"]}
-_ogsrc=os.path.join(ROOT,"launch","graphics","header.png")
-if os.path.exists(_ogsrc): shutil.copy(_ogsrc,D+"/og.png")
+from social_card import write_card
+_social_image = write_card(D, len(P), len(cats))
+_social_alt = f"PickAPlugin · {len(P):,} plugins for ChatGPT and Codex across {len(cats)} categories"
 # 2026-12-13: seasonal/promo pages with little or no unique content stay live but noindex,follow
 # and out of the sitemap. Undo: empty this set.
 _THIN_PAGES={"black-friday.html","christmas.html","badge.html"}
@@ -117,10 +118,12 @@ for f in sorted(_glob.glob(D+"/**/*.html",recursive=True)):
   if _dd: h=_re.sub(r'<meta name=description content="[^"]*">','<meta name=description content="'+_dd+'">',h,1)
   h=_apply_overrides(rel,h)
   t=_re.search(r"<title>(.*?)</title>",h).group(1); dm=_re.search(r'<meta name=description content="(.*?)">',h); d=dm.group(1) if dm else ""
-  img=SITE+"/og.png"
+  img=SITE+"/"+_social_image
   meta=(f'<link rel=canonical href="{url}"><meta property="og:type" content="website"><meta property="og:site_name" content="PickAPlugin">'
         f'<meta property="og:title" content="{t}"><meta property="og:description" content="{d}"><meta property="og:url" content="{url}">'
-        f'<meta property="og:image" content="{img}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:site" content="@PickAPlugin">'
+        f'<meta property="og:image" content="{img}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">'
+        f'<meta property="og:image:type" content="image/png"><meta property="og:image:alt" content="{_social_alt}"><meta name="twitter:image:alt" content="{_social_alt}">'
+        f'<meta name="twitter:card" content="summary_large_image"><meta name="twitter:site" content="@PickAPlugin">'
         f'<meta name="twitter:title" content="{t}"><meta name="twitter:description" content="{d}"><meta name="twitter:image" content="{img}">')
   if rel=="index.html":
     _pl=sorted(by.values(),key=lambda x:-(x.get("stars") or 0))[:50]

@@ -121,10 +121,10 @@ def preview_home():
   if not TOP: ads.append(cad("Classified · space available","The Top Spot","The lead story slot above, labelled as paid. $199/mo, one at a time.","advertise.html#top",True))
   ads.append(cad("Classified · always open","Verified by maker","Claim your listing and keep it current. $9/mo.","advertise.html#verified",True))
   rest=[s for s in PK if s!=p["slug"] and s not in others]
-  _round=f"{len(P)//50*50}+"
+  _catalog_size=f"{len(P):,}"
   _shelves=" · ".join(f'<a href="c/{slug(c)}.html">{e(c)}</a>' for c in cats)
   how=f"""<section class=how><h2>How to use this catalog</h2>
-<p>PickAPlugin is a free, independent directory of about {_round} ChatGPT and Codex plugins, plus the MCP servers a lot of them ship with. Most of these projects live in random GitHub repos. We collect them from public lists, sort them onto shelves, and show the facts we can actually check: last GitHub push, license, language, and the install command from the project's own README when we can find one.</p>
+<p>PickAPlugin is a free, independent directory of {_catalog_size} ChatGPT and Codex plugins, plus the MCP servers a lot of them ship with. Most of these projects live in random GitHub repos. We collect them from public lists, sort them onto shelves, and show the facts we can actually check: last GitHub push, license, language, and the install command from the project's own README when we can find one.</p>
 <p>A listing here is not a recommendation, except for the handful of editor's picks, and even those are just our opinion from reading the docs. We don't test or audit the plugins. Read the code before you install anything, especially tools that get shell access or credentials.</p>
 <p>If you're looking for something, start with a shelf rather than the whole list. <a href="c/agent-workflows.html">Agent workflows</a> is the biggest. <a href="c/security-governance.html">Security</a> is the one we'd open first if an agent is going to touch a real repo. <a href="c/review-testing.html">Review and testing</a> is useful before you merge an agent's work. Each shelf is ranked with editor's picks first, then GitHub stars, and archived repos at the bottom. Stars measure attention, not quality.</p>
 <p class=shelves><span class=mono>Shelves:</span> {_shelves}</p>

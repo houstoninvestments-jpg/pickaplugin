@@ -3,10 +3,10 @@
 # _TITLE_OVR: rel path -> new <title>. _INJECT: (rel path, mode, marker, html) with clean absolute hrefs.
 #   mode "before": insert html before the first occurrence of marker (plain string)
 #   mode "after_re": insert html after the first regex match of marker
-_ROUND=f"{len(P)//50*50}+"
+_CATALOG_SIZE=f"{len(P):,}"
 _TITLE_OVR={
  # 2026-11-09: home 190 impr, pos 7.9, CTR 0.53%. Query-first, count promise, year, brand last.
- "index.html":f"Codex & ChatGPT Plugin Directory (2026): {_ROUND} plugins — PickAPlugin",
+ "index.html":f"Codex & ChatGPT Plugin Directory (2026): {_CATALOG_SIZE} plugins — PickAPlugin",
  # 2026-11-09: "codex auto resume" 22 impr pos 8.6 (+ "codex autoresume", "codex-auto-resume")
  "p/codex-auto-resume.html":"Codex Auto Resume: continue Codex after usage limits reset (Windows) — PickAPlugin",
  # 2026-11-09: "data product builder" 33 impr pos 20.4
@@ -17,7 +17,7 @@ _TITLE_OVR={
  "guides/where-to-submit-mcp-server.html":"MCP server directory list (2026): where to submit your MCP server — PickAPlugin",
 }
 _DESC_OVR={
- "index.html":f"A free, independent directory of {_ROUND} Codex plugins, ChatGPT apps and the MCP servers they bundle, hand-sorted by category with last update, license and install command for each.",
+ "index.html":f"A free, independent directory of {_CATALOG_SIZE} Codex plugins, ChatGPT apps and the MCP servers they bundle, hand-sorted by category with last update, license and install command for each.",
 }
 _P_AFTER=r'<p class=d>.*?</p>(?:<p class=note>.*?</p>)?'
 _INJECT=[

@@ -18,10 +18,10 @@ HEAD="""<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@
 LOGO="""<div style="width:400px;height:400px;background:var(--ink);display:flex;align-items:center;justify-content:center;position:relative">
 <div style="width:300px;height:300px;border-radius:50%;border:3px solid var(--paper);display:flex;align-items:center;justify-content:center">
 <span class=f style="font-weight:800;font-size:230px;line-height:1;color:var(--paper);margin-top:-18px;letter-spacing:-.04em">P<i style="font-size:230px">.</i></span></div></div>"""
-HEADER="""<div style="width:1500px;height:500px;position:relative;overflow:hidden;border-bottom:6px double var(--ink)">
+HEADER=f"""<div style="width:1500px;height:500px;position:relative;overflow:hidden;border-bottom:6px double var(--ink)">
 <div style="position:absolute;inset:0;background:repeating-linear-gradient(0deg,transparent 0 47px,#e6dfd0 47px 48px)"></div>
 <div style="position:absolute;left:470px;right:70px;top:70px">
-<div class=mono style="font-size:20px;color:var(--mute);border-bottom:2px solid var(--ink);padding-bottom:12px;display:flex;justify-content:space-between"><span>Vol. 1 · The catalog</span><span>343 plugins · 12 shelves</span></div>
+<div class=mono style="font-size:20px;color:var(--mute);border-bottom:2px solid var(--ink);padding-bottom:12px;display:flex;justify-content:space-between"><span>Vol. 1 · The catalog</span><span>{len(P):,} plugins · {len(CATS)} shelves</span></div>
 <div class=f style="font-weight:800;font-size:148px;line-height:1;letter-spacing:-.03em;margin-top:26px">Pick<i>A</i>Plugin</div>
 <div class=f style="font-size:38px;margin-top:20px">An independent catalog of <i>ChatGPT &amp; Codex</i> plugins</div>
 <div class=mono style="font-size:24px;margin-top:30px;color:var(--acc);font-weight:500">pickaplugin.com →</div></div></div>"""
