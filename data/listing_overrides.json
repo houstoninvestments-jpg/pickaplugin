@@ -1197,5 +1197,53 @@
  },
  "magic-hour": {
   "about": "Skills for creating AI images and video with Magic Hour: animating a photo, placing yourself in a scene, face and body swaps, giving a character a performance, music, editing and finishing. They guide the creative choices, generate through Magic Hour's MCP server or API, inspect the result and save reusable files. Install individual skills with npx skills add. The skills are MIT, but every generation spends Magic Hour account credits, and the docs openly show a comparison where some runs failed, which is a useful reality check. Only use likeness features with people who've agreed."
+ },
+ "taskade": {
+  "about": "Taskade's official MCP server and agent plugin let Claude, ChatGPT, Codex, Grok Build or VS Code run a Taskade workspace from chat. You can plan a project, update tasks, ask one of your Taskade AI agents a question, create or kick off an automation, copy an App Kit, and edit a Taskade Genesis app or ask Taskade EVE, the builder inside Taskade, to make one. It's hosted and you sign in with OAuth, so there's nothing to run locally. It works on every Taskade plan, including Free, but each plan caps how many MCP calls a person can make per day. MIT licensed repo."
+ },
+ "feega": {
+  "about": "Feega is a free, open-source visual editor that works on your own codebase. Open your running app, click any element, and adjust size, spacing, color, type and layout from a design panel, a bit like editing in Figma. Feega traces the element back to its source and writes the change into your code as Tailwind classes or plain CSS, so every edit shows up as a normal diff. Visual edits don't call a model or spend credits. Use the VS Code extension (also for Cursor, Windsurf and VSCodium), run npx feega in any browser, or install the desktop app. Everything stays local with no account. Apache-2.0."
+ },
+ "microkit": {
+  "about": "MicroKit is a library of small UI interactions, the hover, press and feedback details that make a product feel polished. It offers dozens of interactive components, each with a live preview page and copy-ready source in JavaScript or TypeScript, styled with CSS or Tailwind. You add one with the shadcn CLI or paste the source by hand. The bundled agent skill audits a React interface for places where interactions give no feedback, then installs a fitting, accessible component from the MicroKit registry to fix each gap. MIT licensed. It's built around copy-and-adapt source rather than a package API."
+ },
+ "codenib": {
+  "about": "CodeNib helps you and your coding agent understand an unfamiliar repository with evidence. It indexes the code, groups it into areas and writes a Wiki page for each one, with a map and call paths drawn from a compiler-built index, so every arrow can be checked against the source. Wiki pages link to the issues and pull requests touching the code they explain. In the local Wiki you can select words to ask a question, request a change or leave a note, and your own Claude Code does the work beside the selection. codenib guard checks what a change could break and covers Go, Rust, JavaScript and TypeScript. Apache-2.0."
+ },
+ "trustabl": {
+  "about": "Trustabl's Agent Reliability Analyzer is an open-source scanner that looks for the things that make AI agents and MCP servers fail or behave unsafely, then suggests targeted fixes. It uses deterministic rules rather than an LLM, covers several agent SDKs and languages, and runs entirely on your machine with no account and no code upload. You can run it from the command line, through an MCP client, inside an agent built with an AI SDK, or as a VS Code extension that shows findings while you write. Apache-2.0, written in Go. Like any rule-based scanner, it can flag things that aren't real problems."
+ },
+ "tweakidea": {
+  "about": "TweakIdea gives you a second opinion on a startup idea. It runs a separate evaluator for each of 14 weighted dimensions, such as pain intensity and willingness to pay, and each one does its own targeted web search and cites sources. You get a scorecard with a GO, PIVOT or STOP verdict, a letter-graded evidence rating, a breakdown of what's strong, weak or untested, and an assumption ledger listing the claims you still need to validate. Reports come out as shareable HTML. Free and MIT licensed, in Python. It also tracks idea rewrites and diffs between runs. Treat the verdict as input, not proof."
+ },
+ "slashbooks": {
+  "about": "Slashbooks is a free, open-source bookkeeping engine that your AI agent runs for a small business. The math is done in code, so the same input always produces the same numbers, and the books are plain files on your own computer that you keep even if you stop using it. The agent sets up the books, imports bank and card activity or QuickBooks exports, sorts recurring transactions, closes the month, answers questions and exports the Excel or CSV files an accountant needs. You step in for odd transactions, missing documents and judgment calls. It doesn't sync back to QuickBooks. Apache-2.0, Python."
+ },
+ "echo": {
+  "about": "Echo builds a profile of how someone thinks, then applies it to your work. Name an engineer, designer, athlete or founder, and your agent researches their interviews, writing and decisions to capture their principles, the questions they ask and what they reject, with a source behind each point. Then you can have that profile review a pull request, critique a screen or pressure-test a launch plan, or export the principles as a brief for CLAUDE.md or another agent. It also works for people you know, like a tech lead, but only from material you supply and have permission to use, never web searches. MIT."
+ },
+ "cocomem": {
+  "about": "Claude Code, Codex and other agents already save every prompt, answer and tool call to disk, but rarely look back at them. cocomem indexes those local session logs and lets the agent search its own history with full-text search, so past decisions and fixes can be found again. It uses no model, needs nothing written down by hand, and runs on your machine. Search works through a CLI, an agent skill or a stdio MCP server, and supports Claude Code, Codex, Gemini CLI, opencode, Cursor and Antigravity. Apache-2.0, from the CocoIndex team. Keeping raw logs means your old session content stays searchable on disk."
+ },
+ "zabbix-ai-skills": {
+  "about": "A set of ready-made procedures from initMAX that tell an AI assistant how to do real Zabbix monitoring work through the Zabbix MCP Server: which tools to call, in what order, and how to present the answer. Type /zabbix-status for a health overview, ask what happened last night, list unsupported items that leave silent gaps in monitoring, or troubleshoot why writes are refused. Each skill is a SKILL.md that works in Claude Code, Codex, GitHub Copilot and Gemini CLI. You need Zabbix MCP Server 1.48 or newer, and it supports Zabbix 5.0 through 8.0. Apache-2.0."
+ },
+ "dsh-sw-cad": {
+  "about": "A plugin for Codex, Antigravity and dsh that lets an agent drive AutoCAD and SolidWorks, then proves the result. The agent can draw on an ISO sheet, model a part and export STEP, and the deliver command reads the output back: DXF dimensions, units and sheets, PDF page size and text layer, and STEP bounding boxes. A stricter mode also checks fits, material and surface finish against a standards table. It bundles pinned AutoCAD and SolidWorks MCP servers from upstream projects, plus its own skills and CLI. MIT. SolidWorks and AutoCAD automation relies on Windows COM, so expect to run it on Windows."
+ },
+ "browsercontrol": {
+  "about": "BrowserControl gives Claude, Codex, Cursor, VS Code or another MCP client a real Chromium or Firefox browser on your machine. After every action the agent gets a screenshot with a numbered box on each button, link and field, plus the same list as text, so clicking is as simple as asking for number 5 instead of guessing CSS selectors or coordinates. It keeps your logins and handles iframes and shadow DOM. You need uv installed; the browser and other pieces are set up on the first run. MIT, with docs in English and Spanish. Since it uses your signed-in browser, watch what you let it do."
+ },
+ "manuscript-skills": {
+  "about": "Skills from DNA Seq that help scientists get a paper ready for publication, for Claude Code and Codex. They review a draft, check references and figures, simulate the referees of a target journal, edit prose, help pick and prepare for a journal, and draft replies to referees after a decision. Start with manuscript-improve, which runs the relevant checks across the whole paper and ends with a corrected version and an HTML dashboard of findings, or use one of the focused skills for a single task. MIT licensed. You still decide which journal to pursue and how to handle uncertain reviewer requests."
+ },
+ "blue-pencil": {
+  "about": "Blue Pencil is an editing skill from the maker of Story Skills. It helps your agent edit prose while keeping your voice, and afterward checks whether the edit added or dropped any facts. It's built for light edits: in the author's example, a quick pass on an email to a boss changes only a capital letter and an apostrophe, keeping a hesitant phrase because cutting it would make the writer sound more certain, and leaving a casual 'lol' in place. Install it for Claude Code, Codex, Cursor, Gemini CLI and other agents that support Agent Skills. MIT licensed."
+ },
+ "vomo": {
+  "about": "The VOMO Connector is a hosted, read-only MCP server that lets AI assistants search and read the meeting notes and original transcripts already saved in your VOMO account. Add the remote server URL, sign in to VOMO through OAuth, and the assistant can list the notes you have access to, search them by keyword and open a note to read it, including timestamped transcripts. The access it requests is limited to reading notes, so it can't edit or delete them. The repo also packages the connector in the Agent Plugins 1.0 format. You need an existing VOMO account with saved notes. MIT."
+ },
+ "wunderlust": {
+  "about": "Wunderlust is a hand-picked collection of websites, skills, UI components, motion libraries, 3D tools and AI tools for design. Each card highlights one idea worth exploring, notes what to watch out for, and links to the maker. Through its free hosted MCP server and a skill, your coding agent can search the collection for something specific, like a site where scrolling drives an animation while one element stays pinned, and come back with an idea you can build. MIT licensed. It's a source of references and inspiration, not a component library you install into your project."
  }
 }
