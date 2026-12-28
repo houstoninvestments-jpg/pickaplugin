@@ -352,6 +352,7 @@ export default {
       return json({ error: "not found" }, 404);
     }
     const res = await env.ASSETS.fetch(req);
+    if (req.method === "GET" && (path === "/compare" || path.startsWith("/c/") || path === "/sitemap.xml")) return repairResponse(res,path);
     const ps = u.pathname.match(/^\/p\/([a-z0-9-]+?)(?:\.html)?\/?$/);
     if (ps && res.status === 200 && req.method === "GET" && env.STATS) return withViews(req, env, res, ps[1]);
     if (/^\/advertise(\.html|\/)?$/.test(u.pathname) && res.status === 200 && env.STATS) return withTotal(env, res);
@@ -367,3 +368,24 @@ export default {
     return res;
   }
 };
+// December 27 content repair. Keep existing assets, listings, bindings and paid placements.
+const comparisonSteps = `<section id="comparison-workflow"><h2>Compare two candidates for the same job</h2><p>A keyword match is not enough: a tool that mentions “UI” may manage a Kubernetes interface rather than design a website. Start with a category above, then record the same evidence for each candidate.</p><ol><li><strong>Write the task and expected output.</strong> For example, “query an existing PostgreSQL database without changing rows” is more useful than “data plugin.” Find that operation in the project’s own documentation.</li><li><strong>Check the host and setup.</strong> Confirm that your client supports the documented plugin or MCP connection. An MCP server and a client-specific plugin are different installation routes; the catalog’s mention of a host is not a compatibility test.</li><li><strong>Trace where data goes.</strong> Identify whether the process runs locally or connects to a hosted endpoint, which account it needs, and whether the documented tools read or modify data. Record anything the documentation does not answer as unknown.</li><li><strong>Check cost and reuse separately.</strong> A source-code license does not tell you whether an upstream API, hosted service or model call is free. Check both the repository license and the service’s pricing before connecting an account.</li><li><strong>Use maintenance signals as context.</strong> Compare the last push, archived status and issue responses. Stars measure attention; they do not establish that the tool is correct or suitable for your task.</li><li><strong>Try one bounded task.</strong> Use a disposable project and the smallest appropriate permissions. Compare the actual result with your expected output before relying on it for real work.</li></ol><h3>Keep a short comparison record</h3><p>For each candidate, note: task supported; host and version; local or hosted; required permissions; recurring costs; license; source URL; date checked; and unanswered questions. If the evidence is missing, keep it marked unknown instead of scoring it as a pass.</p><p>Use the <a href="/guides/vet-a-plugin">plugin safety check</a> and <a href="/guides/install-mcp-server-claude-cursor-codex">MCP installation guide</a> for the next step. These instructions replace automated keyword shortlists that could mix unrelated tasks; they are not product reviews.</p></section>`;
+function repairHtml(text,path){
+ if(path==='/compare'){
+  const start=text.indexOf('<h2>If you have a specific job</h2>');
+  const end=text.indexOf('<p style="color:var(--mute);font-size:14px">Data from GitHub',start);
+  if(start>=0&&end>start)text=text.slice(0,start)+comparisonSteps+text.slice(end);
+ } else if(path.startsWith('/c/')){
+  text=text.replace(/(<title>)Best ([\s\S]*?)(<\/title>)/,(_,a,b,c)=>a+b.replace(/\((\d+) ranked\)/,'($1 catalog listings)')+c);
+  text=text.replace(/(<meta[^>]*(?:property|name)="(?:og:title|twitter:title)"[^>]*content=")Best ([^"]*)/g,(_,a,b)=>a+b.replace(/\((\d+) ranked\)/,'($1 catalog listings)'));
+  text=text.replace(/(<h1[^>]*>[\s\S]*?<\/h1>)/,'$1<p class="category-evidence-note">This shelf groups public project descriptions. Placement and stars do not establish compatibility or a hands-on test. <a href="/compare#comparison-workflow">Compare two candidates by task, host, permissions and cost</a>.</p>');
+ }
+ text=text.replace(/data-size="flexible"/g,'data-size="compact"');
+ return text.replace('</head>','<style>.prose{min-width:0;overflow-wrap:anywhere}.nl>*{min-width:0;max-width:100%}</style></head>');
+}
+function repairSitemap(text){return text.replace(/<url>[\s\S]*?<\/url>/g,block=>{if(!/<loc>https:\/\/pickaplugin\.com\/(?:compare|c\/[^<]+)<\/loc>/.test(block))return block;return /<lastmod>/.test(block)?block.replace(/<lastmod>[^<]*<\/lastmod>/,'<lastmod>2026-12-27</lastmod>'):block.replace('</url>','<lastmod>2026-12-27</lastmod></url>');});}
+async function repairResponse(res,path){
+ if(path==='/sitemap.xml'&&res.status===200){const body=repairSitemap(await res.text()),headers=new Headers(res.headers);headers.delete('content-length');headers.delete('etag');return new Response(body,{status:200,headers});}
+ if(res.status!==200||!res.headers.get('content-type')?.includes('text/html'))return res;
+ const body=repairHtml(await res.text(),path),headers=new Headers(res.headers);headers.delete('content-length');headers.delete('etag');return new Response(body,{status:res.status,headers});
+}
