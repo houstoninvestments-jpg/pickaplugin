@@ -4,6 +4,8 @@ Search ChatGPT and Codex plugins, Claude integrations and MCP servers from a ter
 
 [Browse the directory](https://pickaplugin.com/) · [Download JSON](https://pickaplugin.com/catalog.json) · [Release notes](CHANGELOG.md) · [Contribute](CONTRIBUTING.md)
 
+Translation support for the open-source documentation: [![Translated with Transglot](https://api.transglot.ai/badge/pickaplugin/pickaplugin-open-source-documentation.svg)](https://transglot.ai)
+
 ## Try a search
 
 Run these commands from a checkout of this repository.
